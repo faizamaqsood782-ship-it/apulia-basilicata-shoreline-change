@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Large or third-party data (see README, "Not included")
+data/raw/orthophotos/
+data/processed/composites*/
+outputs/engine/**/*.jsonl
+outputs/models/*.pt
+outputs/logs/
+
+# Credentials and local settings
+.env
+*credentials*
+.claude/
+
+# Office and OS files
+~$*
+*.docx
+.DS_Store
+Thumbs.db

@@ -1,0 +1,111 @@
+sector,sensor,satellite,year,scenes,median_clear_views,p10
+Bari,Landsat,landsat_5,1990,73,31.0,14.0
+Bari,Landsat,landsat_5,1993,56,21.0,7.0
+Bari,Landsat,landsat_5,1998,68,25.0,12.0
+Bari,Landsat,landsat_7,2002,55,21.0,8.0
+Bari,Landsat,landsat_5,2009,53,19.0,9.0
+Bari,Landsat,landsat_8,2014,67,29.0,15.0
+Bari,Landsat,landsat_8,2018,69,35.0,14.0
+Bari,Landsat,landsat_9,2024,80,36.0,15.0
+BAT,Landsat,landsat_5,1990,44,14.0,12.0
+BAT,Landsat,landsat_5,1993,30,8.0,6.0
+BAT,Landsat,landsat_5,1998,48,14.0,11.0
+BAT,Landsat,landsat_7,2002,46,10.0,9.0
+BAT,Landsat,landsat_5,2009,27,12.0,10.0
+BAT,Landsat,landsat_8,2014,55,16.0,14.0
+BAT,Landsat,landsat_8,2018,57,16.0,14.0
+BAT,Landsat,landsat_9,2024,62,17.0,15.0
+Brindisi,Landsat,landsat_5,1990,61,15.0,13.0
+Brindisi,Landsat,landsat_5,1993,41,13.0,11.0
+Brindisi,Landsat,landsat_5,1998,51,14.0,12.0
+Brindisi,Landsat,landsat_7,2002,41,10.0,9.0
+Brindisi,Landsat,landsat_5,2009,41,10.0,8.0
+Brindisi,Landsat,landsat_8,2014,67,9.0,7.0
+Brindisi,Landsat,landsat_8,2018,69,13.0,11.0
+Brindisi,Landsat,landsat_9,2024,80,13.0,11.0
+Foggia,Landsat,landsat_5,1990,35,21.0,10.0
+Foggia,Landsat,landsat_5,1993,25,16.0,10.0
+Foggia,Landsat,landsat_5,1998,34,17.0,9.0
+Foggia,Landsat,landsat_7,2002,33,17.0,12.0
+Foggia,Landsat,landsat_5,2009,27,18.0,9.0
+Foggia,Landsat,landsat_8,2014,36,21.0,10.0
+Foggia,Landsat,landsat_8,2018,37,21.0,11.0
+Foggia,Landsat,landsat_9,2024,42,25.0,12.0
+Lecce,Landsat,landsat_5,1990,37,17.0,13.0
+Lecce,Landsat,landsat_5,1993,46,14.0,11.0
+Lecce,Landsat,landsat_5,1998,49,14.0,11.0
+Lecce,Landsat,landsat_7,2002,44,13.0,8.0
+Lecce,Landsat,landsat_5,2009,38,12.0,8.0
+Lecce,Landsat,landsat_8,2014,53,14.0,9.0
+Lecce,Landsat,landsat_8,2018,55,14.0,12.0
+Lecce,Landsat,landsat_9,2024,56,15.0,12.0
+Ionian Basilicata,Landsat,landsat_5,1990,37,28.0,22.0
+Ionian Basilicata,Landsat,landsat_5,1993,30,23.0,9.0
+Ionian Basilicata,Landsat,landsat_5,1998,34,25.0,13.0
+Ionian Basilicata,Landsat,landsat_7,2002,27,22.0,16.0
+Ionian Basilicata,Landsat,landsat_5,2009,27,20.0,12.0
+Ionian Basilicata,Landsat,landsat_8,2014,35,24.0,17.0
+Ionian Basilicata,Landsat,landsat_8,2018,36,25.0,14.0
+Ionian Basilicata,Landsat,landsat_9,2024,38,27.0,18.0
+Taranto,Landsat,landsat_5,1990,37,23.0,14.0
+Taranto,Landsat,landsat_5,1993,30,18.0,11.0
+Taranto,Landsat,landsat_5,1998,34,24.0,12.0
+Taranto,Landsat,landsat_7,2002,27,20.0,9.0
+Taranto,Landsat,landsat_5,2009,27,19.0,9.0
+Taranto,Landsat,landsat_8,2014,35,21.0,9.0
+Taranto,Landsat,landsat_8,2018,36,24.0,10.0
+Taranto,Landsat,landsat_9,2024,38,26.0,11.0
+Bari,Sentinel-2,sentinel_2,2016,30,13.0,7.0
+Bari,Sentinel-2,sentinel_2,2017,150,59.0,32.0
+Bari,Sentinel-2,sentinel_2,2018,212,79.0,39.0
+Bari,Sentinel-2,sentinel_2,2019,231,88.0,49.0
+Bari,Sentinel-2,sentinel_2,2020,254,98.0,47.0
+Bari,Sentinel-2,sentinel_2,2021,225,82.0,41.0
+Bari,Sentinel-2,sentinel_2,2022,225,90.0,45.0
+Bari,Sentinel-2,sentinel_2,2023,233,84.0,42.0
+Bari,Sentinel-2,sentinel_2,2024,230,80.0,38.0
+BAT,Sentinel-2,sentinel_2,2016,29,14.0,12.0
+BAT,Sentinel-2,sentinel_2,2017,142,65.0,54.0
+BAT,Sentinel-2,sentinel_2,2018,214,84.0,78.0
+BAT,Sentinel-2,sentinel_2,2019,226,93.0,87.0
+BAT,Sentinel-2,sentinel_2,2020,255,106.0,98.0
+BAT,Sentinel-2,sentinel_2,2021,222,86.0,79.0
+BAT,Sentinel-2,sentinel_2,2022,220,95.0,89.0
+BAT,Sentinel-2,sentinel_2,2023,231,96.0,79.0
+BAT,Sentinel-2,sentinel_2,2024,222,95.0,79.0
+Brindisi,Sentinel-2,sentinel_2,2016,48,16.0,12.0
+Brindisi,Sentinel-2,sentinel_2,2017,223,69.0,65.0
+Brindisi,Sentinel-2,sentinel_2,2018,332,81.0,74.0
+Brindisi,Sentinel-2,sentinel_2,2019,347,100.0,94.0
+Brindisi,Sentinel-2,sentinel_2,2020,379,101.0,94.0
+Brindisi,Sentinel-2,sentinel_2,2021,336,92.0,84.0
+Brindisi,Sentinel-2,sentinel_2,2022,346,93.0,86.0
+Brindisi,Sentinel-2,sentinel_2,2023,340,91.0,84.0
+Brindisi,Sentinel-2,sentinel_2,2024,345,87.0,76.0
+Foggia,Sentinel-2,sentinel_2,2016,78,5.0,4.0
+Foggia,Sentinel-2,sentinel_2,2017,350,32.0,28.0
+Foggia,Sentinel-2,sentinel_2,2018,529,41.0,37.0
+Foggia,Sentinel-2,sentinel_2,2019,576,47.0,42.0
+Foggia,Sentinel-2,sentinel_2,2020,616,51.0,46.0
+Foggia,Sentinel-2,sentinel_2,2021,564,42.0,37.0
+Foggia,Sentinel-2,sentinel_2,2022,564,48.0,42.0
+Lecce,Sentinel-2,sentinel_2,2016,98,42.0,15.0
+Lecce,Sentinel-2,sentinel_2,2017,292,127.0,71.0
+Lecce,Sentinel-2,sentinel_2,2018,435,157.0,81.0
+Lecce,Sentinel-2,sentinel_2,2019,458,174.0,96.0
+Lecce,Sentinel-2,sentinel_2,2020,469,180.0,99.0
+Lecce,Sentinel-2,sentinel_2,2021,453,164.0,82.0
+Lecce,Sentinel-2,sentinel_2,2022,474,184.0,97.0
+Lecce,Sentinel-2,sentinel_2,2023,455,164.0,81.0
+Ionian Basilicata,Sentinel-2,sentinel_2,2016,17,8.0,7.0
+Ionian Basilicata,Sentinel-2,sentinel_2,2017,69,33.0,27.0
+Ionian Basilicata,Sentinel-2,sentinel_2,2018,118,43.0,40.0
+Ionian Basilicata,Sentinel-2,sentinel_2,2019,114,51.0,47.0
+Ionian Basilicata,Sentinel-2,sentinel_2,2020,129,52.0,48.0
+Ionian Basilicata,Sentinel-2,sentinel_2,2021,114,44.0,40.0
+Ionian Basilicata,Sentinel-2,sentinel_2,2022,123,48.0,45.0
+Ionian Basilicata,Sentinel-2,sentinel_2,2023,115,42.0,35.0
+Ionian Basilicata,Sentinel-2,sentinel_2,2024,111,42.0,36.0
+Taranto,Sentinel-2,sentinel_2,2016,51,8.0,7.0
+Taranto,Sentinel-2,sentinel_2,2017,228,33.0,27.0
+Taranto,Sentinel-2,sentinel_2,2018,335,43.0,38.0

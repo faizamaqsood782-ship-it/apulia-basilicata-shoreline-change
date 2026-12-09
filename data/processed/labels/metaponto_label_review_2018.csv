@@ -1,0 +1,21 @@
+region_id,year,pixels,area_ha,categories,distance_to_study_coast_m,priority,row,col,nearest_municipality
+1,2018,4,0.36,inland_water,14400.781228808386,inland,71,169,Pisticci
+2,2018,5,0.45,inland_water,324.4996147917591,coast,94,701,Bernalda
+3,2018,5,0.45,inland_water,6884.330032762811,inland,116,439,Bernalda
+4,2018,5,0.45,inland_water,711.1961754677818,inland,311,555,Pisticci
+5,2018,49,4.41,"inland_water,land_in_sea",241.86773244895647,coast,320,564,Pisticci
+6,2018,27,2.43,reference_mismatch,67.0820393249937,coast,343,577,Pisticci
+7,2018,4,0.36,inland_water,7139.054559253627,inland,473,221,Scanzano Jonico
+8,2018,14,1.26,inland_water,67.0820393249937,coast,507,460,Pisticci
+9,2018,5,0.45,inland_water,10673.804382693173,inland,522,66,Scanzano Jonico
+10,2018,4,0.36,inland_water,7382.316709543149,inland,654,138,Scanzano Jonico
+11,2018,103,9.27,"inland_water,reference_mismatch",84.8528137423857,coast,764,347,Scanzano Jonico
+12,2018,32,2.88,inland_water,134.1640786499874,coast,790,348,Scanzano Jonico
+13,2018,40,3.6,inland_water,1106.752004741803,inland,804,312,Policoro
+14,2018,52,4.68,inland_water,1337.9461872586655,inland,799,305,Policoro
+15,2018,34,3.06,inland_water,67.0820393249937,coast,821,339,Policoro
+16,2018,12,1.08,reference_mismatch,84.8528137423857,coast,821,353,Policoro
+17,2018,19,1.71,inland_water,499.29950931279717,coast,822,325,Policoro
+18,2018,4,0.36,inland_water,5733.84687622542,inland,825,117,Policoro
+19,2018,7,0.63,inland_water,342.05262752974136,coast,1016,212,Policoro
+20,2018,4,0.36,inland_water,67.0820393249937,coast,1015,227,Policoro

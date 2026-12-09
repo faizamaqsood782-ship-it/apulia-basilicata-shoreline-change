@@ -1,0 +1,394 @@
+TransectID,ispra,ispra_detail,sand_fraction,imagery,coast_type,source,method
+1,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+2,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+3,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+4,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+5,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+6,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+7,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+8,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+9,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+10,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+11,river,Sponde del fiume,0.42857142857142855,not sandy,river,ISPRA 2006,canny_otsu
+12,river,Sponde del fiume,1.0,sandy,river,ISPRA 2006,canny_otsu
+13,river,Sponde del fiume,0.8571428571428571,sandy,river,ISPRA 2006,canny_otsu
+14,river,Sponde del fiume,1.0,sandy,river,ISPRA 2006,canny_otsu
+15,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+16,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+17,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+18,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+19,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+20,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+21,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+22,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+23,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+24,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+25,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+26,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+27,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+28,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+29,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+30,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+31,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+32,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+33,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+34,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+35,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+36,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+37,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+38,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+39,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+40,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+41,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+42,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+43,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+44,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+45,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+46,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+47,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+48,river,Sponde del fiume,1.0,sandy,river,ISPRA 2006,canny_otsu
+49,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+50,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+51,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+52,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+53,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+54,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+55,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+56,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+57,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+58,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+59,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+60,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+61,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+62,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+63,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+64,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+65,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+66,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+67,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+68,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+69,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+70,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+71,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+72,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+73,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+74,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+75,river,Sponde del fiume,0.5714285714285714,sandy,river,ISPRA 2006,canny_otsu
+76,river,Sponde del fiume,0.8571428571428571,sandy,river,ISPRA 2006,canny_otsu
+77,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+78,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+79,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+80,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+81,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+82,unknown,,0.2857142857142857,not sandy,rocky,imagery rule,canny_otsu
+83,unknown,,0.2857142857142857,not sandy,rocky,imagery rule,canny_otsu
+84,unknown,,0.42857142857142855,not sandy,rocky,imagery rule,canny_otsu
+85,unknown,,0.14285714285714285,not sandy,rocky,imagery rule,canny_otsu
+86,unknown,,0.7142857142857143,sandy,sandy,imagery rule,unet
+87,unknown,,0.42857142857142855,not sandy,rocky,imagery rule,canny_otsu
+88,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+89,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+90,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+91,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+92,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+93,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+94,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+95,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+96,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+97,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+98,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+99,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+100,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+101,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+102,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+103,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+104,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+105,river,Collegamento foce del fiume,1.0,sandy,river,ISPRA 2006,canny_otsu
+106,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+107,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+108,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+109,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+110,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+111,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+112,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+113,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+114,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+115,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+116,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+117,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+118,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+119,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+120,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+121,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+122,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+123,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+124,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+125,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+126,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+127,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+128,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+129,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+130,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+131,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+132,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+133,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+134,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+135,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+136,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+137,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+138,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+139,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+140,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+141,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+142,river,Collegamento foce del fiume,0.7142857142857143,sandy,river,ISPRA 2006,canny_otsu
+143,river,Collegamento foce del fiume,1.0,sandy,river,ISPRA 2006,canny_otsu
+144,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+145,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+146,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+147,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+148,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+149,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+150,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+151,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+152,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+153,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+154,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+155,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+156,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+157,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+158,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+159,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+160,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+161,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+162,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+163,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+164,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+165,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+166,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+167,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+168,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+169,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+170,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+171,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+172,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+173,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+174,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+175,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+176,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+177,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+178,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+179,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+180,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+181,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+182,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+183,river,Collegamento foce del fiume,1.0,sandy,river,ISPRA 2006,canny_otsu
+184,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+185,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+186,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+187,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+188,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+189,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+190,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+191,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+192,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+193,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+194,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+195,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+196,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+197,river,Collegamento foce del fiume,1.0,sandy,river,ISPRA 2006,canny_otsu
+198,river,Sponde del fiume,0.42857142857142855,not sandy,river,ISPRA 2006,canny_otsu
+199,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+200,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+201,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+202,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+203,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+204,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+205,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+206,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+207,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+208,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+209,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+210,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+211,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+212,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+213,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+214,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+215,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+216,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+217,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+218,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+219,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+220,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+221,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+222,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+223,river,Sponde del fiume,0.5714285714285714,sandy,river,ISPRA 2006,canny_otsu
+224,river,Sponde del fiume,0.2857142857142857,not sandy,river,ISPRA 2006,canny_otsu
+225,river,Sponde del fiume,1.0,sandy,river,ISPRA 2006,canny_otsu
+226,river,Sponde del fiume,0.14285714285714285,not sandy,river,ISPRA 2006,canny_otsu
+227,river,Sponde del fiume,0.14285714285714285,not sandy,river,ISPRA 2006,canny_otsu
+228,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+229,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+230,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+231,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+232,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+233,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+234,artificial,Opere di difesa costiera-Radente a gettata,1.0,sandy,artificial,ISPRA 2006,canny_otsu
+235,river,Sponde del fiume,1.0,sandy,river,ISPRA 2006,canny_otsu
+236,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+237,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+238,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+239,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+240,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+241,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+242,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+243,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+244,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+245,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+246,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+247,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.5714285714285714,sandy,artificial,ISPRA 2006,canny_otsu
+248,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.8571428571428571,sandy,artificial,ISPRA 2006,canny_otsu
+249,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,1.0,sandy,artificial,ISPRA 2006,canny_otsu
+250,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+251,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+252,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+253,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+254,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+255,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+256,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+257,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+258,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+259,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+260,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+261,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+262,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+263,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+264,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+265,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+266,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+267,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+268,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+269,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+270,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+271,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+272,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+273,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+274,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+275,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+276,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+277,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+278,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+279,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+280,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+281,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+282,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+283,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+284,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+285,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+286,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+287,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+288,river,Sponde del fiume,0.5714285714285714,sandy,river,ISPRA 2006,canny_otsu
+289,river,Sponde del fiume,0.7142857142857143,sandy,river,ISPRA 2006,canny_otsu
+290,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+291,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+292,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+293,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+294,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+295,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+296,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+297,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+298,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+299,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+300,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+301,river,Sponde del fiume,0.5714285714285714,sandy,river,ISPRA 2006,canny_otsu
+302,river,Sponde del fiume,0.42857142857142855,not sandy,river,ISPRA 2006,canny_otsu
+303,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+304,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+305,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+306,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+307,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+308,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+309,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+310,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+311,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+312,river,Sponde del fiume,0.2857142857142857,not sandy,river,ISPRA 2006,canny_otsu
+313,river,Sponde del fiume,0.8571428571428571,sandy,river,ISPRA 2006,canny_otsu
+314,river,Sponde del fiume,0.7142857142857143,sandy,river,ISPRA 2006,canny_otsu
+315,river,Sponde del fiume,0.5714285714285714,sandy,river,ISPRA 2006,canny_otsu
+316,river,Sponde del fiume,1.0,sandy,river,ISPRA 2006,canny_otsu
+317,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+318,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+319,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+320,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+321,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+322,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+323,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+324,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+325,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+326,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+327,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+328,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+329,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+330,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+331,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+332,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+333,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+334,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+335,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+336,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+337,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+338,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+339,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+340,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+341,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+342,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+343,river,Sponde del fiume,0.14285714285714285,not sandy,river,ISPRA 2006,canny_otsu
+344,river,Sponde del fiume,0.5714285714285714,sandy,river,ISPRA 2006,canny_otsu
+345,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+346,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+347,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+348,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+349,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+350,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+351,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+352,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+353,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+354,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+355,river,Sponde del fiume,1.0,sandy,river,ISPRA 2006,canny_otsu
+356,river,Sponde del fiume,0.8571428571428571,sandy,river,ISPRA 2006,canny_otsu
+357,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+358,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+359,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+360,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+361,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+362,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+363,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+364,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+365,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+366,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+367,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+368,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+369,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+370,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+371,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+372,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+373,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+374,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+375,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+376,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+377,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+378,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+379,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+380,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+381,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+382,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+383,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+384,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+385,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+386,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+387,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+388,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+389,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+390,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+391,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+392,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+393,no shoreline,,,unknown,rocky,imagery rule,canny_otsu

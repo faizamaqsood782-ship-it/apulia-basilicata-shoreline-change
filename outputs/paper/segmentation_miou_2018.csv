@@ -1,0 +1,8 @@
+sector,ndwi_otsu,canny_otsu,unet,deeplabv3plus
+Foggia,0.995,0.968,0.961,0.942
+BAT,0.99,0.961,0.962,0.947
+Bari,0.961,0.984,0.958,0.933
+Brindisi,0.982,0.984,0.957,0.931
+Lecce,0.956,0.963,0.958,0.931
+Taranto,0.985,0.985,0.968,0.943
+Ionian Basilicata,0.999,0.965,0.975,0.953

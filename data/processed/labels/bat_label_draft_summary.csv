@@ -1,0 +1,3 @@
+year,role,ndwi_otsu,mndwi_otsu,water_pct,nodata_pct,regions_total,regions_coast,coast_area_ha,coast_inland_water,coast_land_in_sea,coast_index_disagreement,coast_reference_mismatch,coast_low_views
+2024,train,0.24682509899139404,0.19003179669380188,51.48819997653858,0.0,46,29,2173.05,5,6,3,23,0
+2018,test,0.2395850419998169,0.13783082365989685,51.61617131095968,0.0,43,25,2347.6500000000005,4,5,1,21,1

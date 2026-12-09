@@ -1,0 +1,801 @@
+TransectID,ispra,ispra_detail,sand_fraction,imagery,coast_type,source,method
+1,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+2,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+3,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+4,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+5,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+6,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+7,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+8,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+9,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+10,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+11,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+12,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+13,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+14,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+15,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+16,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+17,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+18,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+19,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+20,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+21,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+22,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+23,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+24,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+25,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+26,artificial,Opere Portuali,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+27,artificial,Opere Portuali,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+28,artificial,Opere Portuali,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+29,artificial,Opere Portuali,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+30,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+31,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+32,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+33,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+34,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+35,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+36,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+37,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+38,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+39,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+40,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+41,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+42,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+43,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+44,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+45,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+46,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+47,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+48,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+49,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+50,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+51,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+52,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+53,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+54,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+55,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+56,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+57,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+58,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+59,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+60,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+61,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+62,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+63,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+64,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+65,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+66,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+67,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+68,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+69,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+70,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+71,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+72,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+73,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+74,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+75,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+76,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+77,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+78,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+79,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+80,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+81,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+82,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+83,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+84,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+85,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+86,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+87,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+88,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+89,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+90,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+91,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+92,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+93,rocky,Rocciosa Bassa,1.0,sandy,rocky,ISPRA 2006,canny_otsu
+94,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+95,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+96,artificial,Opere Portuali,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+97,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+98,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+99,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+100,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+101,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+102,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+103,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+104,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+105,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+106,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+107,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+108,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+109,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+110,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+111,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+112,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+113,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+114,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+115,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+116,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+117,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+118,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+119,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+120,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+121,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+122,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+123,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+124,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+125,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+126,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+127,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+128,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+129,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+130,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+131,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+132,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+133,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+134,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+135,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+136,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+137,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+138,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+139,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+140,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+141,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+142,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+143,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+144,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+145,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+146,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+147,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+148,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+149,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+150,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+151,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+152,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+153,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+154,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+155,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+156,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+157,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+158,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+159,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+160,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+161,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+162,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+163,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+164,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+165,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+166,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+167,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+168,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+169,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+170,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+171,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+172,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+173,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+174,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+175,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+176,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+177,artificial,Opere di difesa costiera-Pennelli obliqui emersi,0.5714285714285714,sandy,artificial,ISPRA 2006,canny_otsu
+178,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+179,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+180,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+181,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+182,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+183,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+184,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+185,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+186,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+187,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+188,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+189,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+190,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+191,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+192,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+193,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+194,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+195,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+196,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+197,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+198,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+199,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+200,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+201,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+202,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+203,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+204,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+205,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+206,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+207,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+208,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+209,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+210,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+211,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+212,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+213,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+214,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+215,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+216,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+217,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+218,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+219,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+220,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+221,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+222,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+223,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+224,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+225,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+226,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+227,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+228,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+229,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+230,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+231,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+232,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+233,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+234,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+235,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+236,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+237,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+238,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+239,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+240,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+241,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+242,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+243,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+244,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+245,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+246,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+247,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+248,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+249,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+250,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+251,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+252,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+253,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+254,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+255,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+256,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+257,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+258,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+259,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+260,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+261,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+262,rocky,Rocciosa Bassa,0.8571428571428571,sandy,rocky,ISPRA 2006,canny_otsu
+263,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+264,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+265,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+266,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+267,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+268,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+269,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+270,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+271,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+272,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+273,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+274,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+275,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+276,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+277,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+278,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+279,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+280,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+281,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+282,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+283,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+284,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+285,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+286,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+287,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+288,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+289,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+290,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+291,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+292,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+293,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+294,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+295,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+296,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+297,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+298,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+299,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+300,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+301,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+302,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+303,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+304,rocky,Rocciosa Bassa,1.0,sandy,rocky,ISPRA 2006,canny_otsu
+305,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+306,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+307,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+308,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+309,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+310,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+311,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+312,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+313,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+314,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+315,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+316,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+317,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+318,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+319,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+320,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+321,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+322,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+323,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+324,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+325,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+326,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+327,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+328,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+329,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+330,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+331,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+332,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+333,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+334,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+335,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+336,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+337,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+338,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+339,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+340,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+341,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+342,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+343,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+344,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+345,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+346,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+347,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+348,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+349,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+350,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+351,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+352,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+353,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+354,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+355,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+356,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+357,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+358,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+359,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+360,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+361,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+362,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+363,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+364,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+365,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+366,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+367,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+368,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+369,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+370,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+371,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+372,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+373,rocky,Rocciosa Bassa,0.7142857142857143,sandy,rocky,ISPRA 2006,canny_otsu
+374,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+375,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+376,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+377,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+378,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+379,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+380,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+381,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+382,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+383,artificial,Opere di difesa costiera-Opere miste,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+384,artificial,Opere di difesa costiera-Opere miste,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+385,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+386,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+387,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+388,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+389,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+390,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+391,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+392,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+393,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+394,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+395,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+396,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+397,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+398,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+399,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+400,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+401,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+402,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+403,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+404,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+405,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+406,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+407,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+408,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+409,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+410,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+411,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+412,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+413,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+414,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+415,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+416,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+417,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+418,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+419,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+420,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+421,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+422,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+423,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+424,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+425,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+426,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+427,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+428,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+429,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+430,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+431,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+432,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+433,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+434,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+435,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+436,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+437,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+438,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+439,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+440,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+441,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+442,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+443,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+444,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+445,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+446,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+447,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+448,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+449,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+450,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+451,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+452,rocky,Rocciosa Alta,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+453,rocky,Rocciosa Alta,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+454,rocky,Rocciosa Alta,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+455,rocky,Rocciosa Alta,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+456,rocky,Rocciosa Alta,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+457,rocky,Rocciosa Alta,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+458,rocky,Rocciosa Alta,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+459,rocky,Rocciosa Alta,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+460,rocky,Rocciosa Alta,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+461,rocky,Rocciosa Alta,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+462,rocky,Rocciosa Alta,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+463,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+464,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+465,artificial,"Altro (lidi, pontili, ecc.)",0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+466,artificial,"Altro (lidi, pontili, ecc.)",0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+467,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+468,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+469,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+470,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+471,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+472,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+473,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+474,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+475,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+476,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+477,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+478,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+479,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+480,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+481,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+482,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+483,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+484,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+485,artificial,Opere di difesa costiera-Scogliere emerse senza varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+486,artificial,Opere di difesa costiera-Scogliere emerse senza varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+487,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+488,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+489,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+490,artificial,Opere di difesa costiera-Radente a gettata,0.5714285714285714,sandy,artificial,ISPRA 2006,canny_otsu
+491,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+492,artificial,Opere di difesa costiera-Radente a gettata,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+493,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+494,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+495,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+496,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+497,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+498,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+499,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+500,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+501,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+502,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+503,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+504,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+505,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+506,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+507,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+508,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+509,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+510,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+511,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+512,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+513,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+514,rocky,Rocciosa Bassa,0.7142857142857143,sandy,rocky,ISPRA 2006,canny_otsu
+515,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+516,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+517,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+518,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+519,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+520,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+521,rocky,Rocciosa Bassa,0.8571428571428571,sandy,rocky,ISPRA 2006,canny_otsu
+522,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+523,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+524,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+525,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+526,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+527,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+528,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+529,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+530,rocky,Rocciosa Bassa,0.8571428571428571,sandy,rocky,ISPRA 2006,canny_otsu
+531,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+532,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+533,artificial,"Altro (lidi, pontili, ecc.)",0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+534,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+535,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+536,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+537,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+538,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+539,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+540,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+541,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+542,rocky,Rocciosa Bassa,0.8571428571428571,sandy,rocky,ISPRA 2006,canny_otsu
+543,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+544,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+545,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+546,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+547,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+548,artificial,"Altro (lidi, pontili, ecc.)",0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+549,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+550,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+551,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+552,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+553,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+554,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+555,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+556,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+557,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+558,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+559,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+560,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+561,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+562,artificial,Opere Portuali,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+563,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+564,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+565,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+566,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+567,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+568,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+569,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+570,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+571,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+572,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+573,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+574,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+575,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+576,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+577,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+578,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+579,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+580,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+581,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+582,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+583,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+584,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+585,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+586,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+587,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+588,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+589,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+590,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+591,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+592,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+593,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+594,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+595,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+596,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+597,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+598,artificial,Opere Portuali,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+599,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+600,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+601,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+602,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+603,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+604,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+605,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+606,no shoreline,,,unknown,rocky,imagery rule,canny_otsu
+607,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+608,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+609,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+610,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+611,artificial,Opere di difesa costiera-Foci armate,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+612,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+613,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+614,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+615,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+616,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+617,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+618,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+619,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+620,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+621,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+622,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+623,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+624,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+625,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+626,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+627,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+628,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+629,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+630,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+631,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+632,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+633,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+634,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+635,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+636,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+637,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+638,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+639,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+640,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+641,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+642,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+643,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+644,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+645,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+646,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+647,artificial,Opere di difesa costiera-Foci armate,0.5714285714285714,sandy,artificial,ISPRA 2006,canny_otsu
+648,rocky,Rocciosa Bassa,0.8571428571428571,sandy,rocky,ISPRA 2006,canny_otsu
+649,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+650,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+651,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+652,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+653,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+654,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+655,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+656,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+657,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+658,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+659,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+660,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+661,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+662,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+663,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+664,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+665,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+666,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+667,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+668,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+669,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+670,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+671,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+672,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+673,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+674,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+675,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+676,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+677,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+678,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+679,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+680,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+681,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+682,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+683,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+684,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+685,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+686,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+687,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+688,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+689,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+690,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+691,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+692,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+693,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+694,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+695,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+696,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+697,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+698,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+699,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+700,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+701,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+702,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+703,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+704,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+705,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+706,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+707,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+708,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+709,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+710,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+711,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+712,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+713,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+714,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+715,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+716,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+717,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+718,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+719,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+720,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+721,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+722,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+723,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+724,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+725,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+726,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+727,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+728,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+729,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+730,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+731,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+732,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+733,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+734,artificial,Opere di difesa costiera-Radente a gettata,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+735,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+736,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+737,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.8571428571428571,sandy,artificial,ISPRA 2006,canny_otsu
+738,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+739,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+740,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+741,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+742,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.7142857142857143,sandy,artificial,ISPRA 2006,canny_otsu
+743,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+744,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+745,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+746,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+747,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+748,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+749,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+750,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+751,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+752,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+753,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+754,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+755,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+756,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+757,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+758,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+759,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+760,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+761,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+762,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+763,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+764,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+765,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+766,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+767,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+768,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+769,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+770,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+771,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+772,artificial,Opere di difesa costiera-Radente a gettata,0.8571428571428571,sandy,artificial,ISPRA 2006,canny_otsu
+773,artificial,Opere di difesa costiera-Radente a gettata,0.7142857142857143,sandy,artificial,ISPRA 2006,canny_otsu
+774,artificial,Opere di difesa costiera-Radente a gettata,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+775,artificial,Opere di difesa costiera-Radente a gettata,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+776,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+777,artificial,Opere di difesa costiera-Radente a gettata,1.0,sandy,artificial,ISPRA 2006,canny_otsu
+778,artificial,"Altro (lidi, pontili, ecc.)",0.7142857142857143,sandy,artificial,ISPRA 2006,canny_otsu
+779,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+780,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+781,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+782,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+783,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+784,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+785,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+786,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+787,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+788,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+789,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+790,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+791,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+792,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+793,artificial,Opere di difesa costiera-Foci armate,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+794,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+795,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+796,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+797,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+798,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+799,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+800,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu

@@ -1,0 +1,183 @@
+{
+ "items": [
+  {
+   "id": "2024-19",
+   "year": 2024,
+   "region_id": 19,
+   "role": "training",
+   "area_ha": 5.6,
+   "municipality": "Policoro",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree"
+   ],
+   "draft_water_pct": 94,
+   "draft_land_pct": 6,
+   "lat": 40.20444,
+   "lon": 16.72771,
+   "image": "2024_19.png"
+  },
+  {
+   "id": "2024-4",
+   "year": 2024,
+   "region_id": 4,
+   "role": "training",
+   "area_ha": 4.5,
+   "municipality": "Pisticci",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.33854,
+   "lon": 16.81289,
+   "image": "2024_4.png"
+  },
+  {
+   "id": "2024-12",
+   "year": 2024,
+   "region_id": 12,
+   "role": "training",
+   "area_ha": 4.0,
+   "municipality": "Scanzano Jonico",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.22103,
+   "lon": 16.73889,
+   "image": "2024_12.png"
+  },
+  {
+   "id": "2024-15",
+   "year": 2024,
+   "region_id": 15,
+   "role": "training",
+   "area_ha": 3.1,
+   "municipality": "Scanzano Jonico",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.213,
+   "lon": 16.73375,
+   "image": "2024_15.png"
+  },
+  {
+   "id": "2024-6",
+   "year": 2024,
+   "region_id": 6,
+   "role": "training",
+   "area_ha": 2.6,
+   "municipality": "Pisticci",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.33293,
+   "lon": 16.81733,
+   "image": "2024_6.png"
+  },
+  {
+   "id": "2024-13",
+   "year": 2024,
+   "region_id": 13,
+   "role": "training",
+   "area_ha": 2.6,
+   "municipality": "Scanzano Jonico",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.21976,
+   "lon": 16.73339,
+   "image": "2024_13.png"
+  },
+  {
+   "id": "2018-11",
+   "year": 2018,
+   "region_id": 11,
+   "role": "test",
+   "area_ha": 9.3,
+   "municipality": "Scanzano Jonico",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.22048,
+   "lon": 16.73076,
+   "image": "2018_11.png"
+  },
+  {
+   "id": "2018-5",
+   "year": 2018,
+   "region_id": 5,
+   "role": "test",
+   "area_ha": 4.4,
+   "municipality": "Pisticci",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 98,
+   "draft_land_pct": 2,
+   "lat": 40.33922,
+   "lon": 16.81238,
+   "image": "2018_5.png"
+  },
+  {
+   "id": "2018-15",
+   "year": 2018,
+   "region_id": 15,
+   "role": "test",
+   "area_ha": 3.1,
+   "municipality": "Policoro",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.20439,
+   "lon": 16.73088,
+   "image": "2018_15.png"
+  },
+  {
+   "id": "2018-12",
+   "year": 2018,
+   "region_id": 12,
+   "role": "test",
+   "area_ha": 2.9,
+   "municipality": "Scanzano Jonico",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.213,
+   "lon": 16.73357,
+   "image": "2018_12.png"
+  },
+  {
+   "id": "2018-6",
+   "year": 2018,
+   "region_id": 6,
+   "role": "test",
+   "area_ha": 2.4,
+   "municipality": "Pisticci",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.33293,
+   "lon": 16.81751,
+   "image": "2018_6.png"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+# Study configuration. Copy this file for another Apulia or Basilicata coast.
+study:
+  name: Metropolitan City of Bari
+  extent: Molfetta to Monopoli
+  tide_station: Bari
+  region_code: 16
+  metropolitan_or_province_code: 272
+  municipalities: [Molfetta, Giovinazzo, Bari, Mola di Bari, Polignano a Mare, Monopoli]
+  crs: EPSG:32633
+  processing_buffer_m: 8000
+  # Provisional box used only to screen imagery: [west, south, east, north].
+  screening_bbox: [16.50, 40.85, 17.45, 41.28]
+
+earth_engine:
+  project: "827614670517"
+
+composite:
+  months: [1, 12]
+  reducer: median
+  qa_mask: no_dilation
+  # Shoreline is omitted where the clear_obs band is below this value in the listed year.
+  exclude_below_clear_views:
+    1993: 3
+
+labels:
+  train_year: 2024
+  test_year: 2018
+  index: ndwi
+  threshold: otsu
+  # NDWI is unstable over very dark sea, so pixels below this NIR reflectance are water.
+  dark_water_nir: 0.05
+
+training:
+  architectures: [unet, deeplabv3plus]
+  encoder: resnet34
+  encoder_weights: imagenet
+  bands: [blue, green, red, nir, swir1, swir2]
+  tile_size: 512
+  tile_stride: 128
+  # Tiles with less valid (non-nodata) area than this are skipped.
+  min_valid_fraction: 0.5
+  # Tiles are ordered along the coast (west to east) and cut into equal groups; the listed groups
+  # (0-based) are validation. Training tiles that overlap any validation tile are dropped, so the
+  # two sets share no pixels. Group 4 of 5 is the east end (Polignano a Mare - Monopoli for Bari).
+  split_groups: 5
+  validation_groups: [4]
+  batch_size: 8
+  max_epochs: 20
+  learning_rate: 1.0e-4
+  reduce_lr: {factor: 0.5, patience: 3, min_lr: 1.0e-5}
+  early_stopping_patience: 5
+  augmentation: {rotation_deg: 15, hflip: 0.5, vflip: 0.5, brightness: [0.8, 1.2]}
+  seed: 42
+
+# Independent shoreline check: waterline clicked on high-resolution photos at evenly spaced points.
+checkpoints:
+  orthophoto_service: http://webapps.sit.puglia.it/arcgis/rest/services/BaseMaps/Ortofoto2019/ImageServer
+  photo_year: 2019
+  count: 100
+  min_coast_part_m: 1000
+  chip_size_m: 500
+  chip_size_px: 1000
+  transect_half_length_m: 250
+  tangent_half_window_m: 150
+  side_test_m: 100
+  pause_s: 0.5
+
+shoreline_extraction:
+  method: canny_otsu
+  # Contours are kept within this distance of the study (ISTAT) coastline; ISTAT is at most ~190 m off.
+  zone_buffer_m: 1000
+  # Shorter contour pieces are dropped (noise, boats, small rocks).
+  min_piece_m: 200
+  # Annual composites have no single date; DSAS gets mid-year (month/day).
+  date_month_day: "07/01"
+
+dsas:
+  # Offshore baseline about 1 km seaward of every shoreline, as in the paper.
+  baseline_offset_m: 1000
+  # Trim the baseline where it would wrap round the ends of the study coastline.
+  baseline_end_margin_m: 50
+  transect_spacing_m: 100
+  transect_length_m: 3000
+  # Transect directions are averaged over this length of baseline (DSAS "smoothing distance").
+  smoothing_m: 1000
+  # DSAS uses the intersection closest to the baseline (seaward-most) for each shoreline.
+  intersection: seaward
+  confidence: 0.95
+  shoreline_threshold: 2
+  # DSAS 6.2 project made by the user (outside this folder) and the transect layer cast in it.
+  project_path: C:/Users/faiza/Desktop/Projects/bari_dsas_project.gpkg
+  transect_layer: bari_transects
+
+sentinel2:
+  years: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+  pixel_m: 10
+  cloud_score_min: 0.6
+  max_scene_cloud: 80
+  # Only blocks within this distance of the study coastline are downloaded.
+  zone_buffer_m: 1500
+  # Shoreline omitted where a composite has fewer clear views than this.
+  min_clear_views: 3
+  # Geolocation: Sentinel-2 L1C absolute geolocation is better than 11 m (2 sigma).
+  georeferencing_error_m: 11.0
+  # Spread (SD) of the 2019 Sentinel-2 Canny-Otsu shoreline errors at the 100 checkpoints on 2019 orthophotos.
+  pixel_error_m: 12.0
+
+figures:
+  # Close-ups on the shoreline map: centre in UTM metres.
+  shoreline_zooms:
+    - {name: Molfetta port, center: [633400, 4563800]}
+    - {name: Bari port, center: [656500, 4555500]}
+    - {name: Bari south (Torre a Mare), center: [667540, 4550700]}
+    - {name: Mola di Bari, center: [675730, 4547840]}
+    - {name: Polignano a Mare, center: [685310, 4541760]}
+    - {name: Monopoli, center: [695620, 4534430]}
+
+uncertainty:
+  tidal_range_m: 0.43
+  tidal_range_source: ISPRA harmonic constituents, Bari, 2001-2014, 95th percentile of daily range
+  foreshore_slope: 0.02
+  foreshore_slope_source: Assumption taken from Khurram et al. (2025); replace when measured values are available
+  pixel_error_m: 25.0
+  pixel_error_source: Spread (SD) of Canny-Otsu 2018 shoreline errors at 99 checkpoints on 2019 orthophotos (was 15 m, half a pixel, in the paper)
+  georeferencing_error_m:
+    landsat_5: 50.0
+    landsat_7: 50.0
+    landsat_8: 12.0
+    landsat_9: 12.0
+
+shorelines:
+  - {year: 1990, sensor: landsat_5}
+  - {year: 1993, sensor: landsat_5}
+  - {year: 1998, sensor: landsat_5}
+  - {year: 2002, sensor: landsat_7}
+  - {year: 2009, sensor: landsat_5}
+  - {year: 2014, sensor: landsat_8}
+  - {year: 2018, sensor: landsat_8}
+  - {year: 2024, sensor: landsat_9}

@@ -1,0 +1,48 @@
+{
+ "decisions": {
+  "2024-19": {
+   "decision": "keep",
+   "decided_utc": "2026-11-25T13:22:19+00:00"
+  },
+  "2024-4": {
+   "decision": "keep",
+   "decided_utc": "2026-11-25T13:22:26+00:00"
+  },
+  "2024-12": {
+   "decision": "keep",
+   "decided_utc": "2026-11-25T13:22:27+00:00"
+  },
+  "2024-15": {
+   "decision": "keep",
+   "decided_utc": "2026-11-25T13:22:28+00:00"
+  },
+  "2024-6": {
+   "decision": "keep",
+   "decided_utc": "2026-11-25T13:22:29+00:00"
+  },
+  "2024-13": {
+   "decision": "keep",
+   "decided_utc": "2026-11-25T13:22:29+00:00"
+  },
+  "2018-11": {
+   "decision": "keep",
+   "decided_utc": "2026-11-25T13:22:30+00:00"
+  },
+  "2018-5": {
+   "decision": "keep",
+   "decided_utc": "2026-11-25T13:22:30+00:00"
+  },
+  "2018-15": {
+   "decision": "keep",
+   "decided_utc": "2026-11-25T13:22:30+00:00"
+  },
+  "2018-12": {
+   "decision": "keep",
+   "decided_utc": "2026-11-25T13:22:31+00:00"
+  },
+  "2018-6": {
+   "decision": "keep",
+   "decided_utc": "2026-11-25T13:22:32+00:00"
+  }
+ }
+}

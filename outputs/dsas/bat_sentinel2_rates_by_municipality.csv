@@ -1,0 +1,6 @@
+municipality,transects,mean_LRR,median_LRR,mean_NSM,min_LRR,max_LRR,pct_erosion,pct_accretion,pct_no_change
+Barletta,108.0,0.07,-0.13,-2.31,-3.08,3.4,19.44,22.22,58.33
+Bisceglie,71.0,-0.23,-0.18,-3.87,-1.25,1.68,4.23,0.0,95.77
+Margherita di Savoia,110.0,-0.42,-0.22,-5.27,-3.83,2.1,20.0,3.64,76.36
+Trani,86.0,-0.19,-0.21,-3.9,-1.21,1.13,6.98,2.33,90.7
+All,375.0,-0.19,-0.19,-3.84,-3.83,3.4,13.87,8.0,78.13

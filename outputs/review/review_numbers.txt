@@ -1,0 +1,160 @@
+
+=== 2. Shoreline vectors scored at the 350 checkpoints (positive = seaward of the photo) ===
+Sanity, Landsat 2018 vector vs raster Canny-Otsu: n=344, median |diff| 2.3 m, within 1 m 47%, within 15 m 90%
+         method coast_type   n  no_crossing  bias   sd  mae  medae  within30  within15
+   Landsat 2018 artificial  60            2  42.0 62.7 53.0   31.7      44.8      22.4
+   Landsat 2018      rocky 151            4  36.5 32.3 37.3   33.0      46.3      17.0
+   Landsat 2018      sandy 139            0  13.5 15.4 16.7   14.8      87.8      50.4
+Sentinel-2 2018 artificial  60            3  12.5 28.3 14.7    6.5      89.5      82.5
+Sentinel-2 2018      rocky 151            4  12.7 27.8 14.8    9.3      91.2      73.5
+Sentinel-2 2018      sandy 139            0   0.7 10.2  7.6    6.0      98.6      89.9
+Sentinel-2 2019 artificial  60            3  14.8 28.4 16.5    8.4      86.0      75.4
+Sentinel-2 2019      rocky 151            4  14.9 27.9 16.4    9.8      89.1      71.4
+Sentinel-2 2019      sandy 139            0   2.1  8.8  6.3    4.9      98.6      92.8
+   Landsat 2018        all 350            6  28.1 36.6 31.6   24.3      62.8      31.4
+Sentinel-2 2018        all 350            7   7.8 23.2 11.9    7.2      93.9      81.6
+Sentinel-2 2019        all 350            7   9.7 23.1 12.3    7.2      92.4      80.8
+Paired |S2 2019| - |Landsat 2018| (m), 95% bootstrap CI:
+  sandy      n=139 mean -10.4 [-12.4, -8.4]
+  rocky      n=147 mean -20.9 [-25.7, -16.2]
+  artificial n=56 mean -35.1 [-48.4, -23.8]
+  all        n=342 mean -19.0 [-22.3, -15.9]
+  S2 2019 bari      n=100 bias +12.9 MAE 13.4 <=30 m 90%
+  S2 2019 bat       n=49 bias +0.7 MAE 6.5 <=30 m 98%
+  S2 2019 brindisi  n=49 bias +8.3 MAE 13.0 <=30 m 86%
+  S2 2019 foggia    n=50 bias +4.6 MAE 8.8 <=30 m 98%
+  S2 2019 lecce     n=49 bias +9.5 MAE 11.4 <=30 m 96%
+  S2 2019 taranto   n=46 bias +19.7 MAE 20.1 <=30 m 89%
+
+=== 1. Composite sensor offsets (positive = first sensor seaward) ===
+Landsat 8/9 minus Sentinel-2, same-year composites, median [IQR]:
+  Foggia             2018 +14.6 [+0.0, +29.2] (n=1407)   2024 +15.4 [+0.0, +27.4] (n=1408)
+  BAT                2018 +21.5 [+14.5, +30.2] (n=370)   2024 +21.2 [+13.7, +28.6] (n=371)
+  Bari               2018 +20.5 [+11.2, +30.3] (n=658)   2024 +20.1 [+10.5, +29.1] (n=657)
+  Brindisi           2018 +20.0 [+10.0, +30.0] (n=616)   2024 +17.4 [+7.7, +26.1] (n=620)
+  Lecce              2018 +19.7 [+7.9, +30.4] (n=1762)   2024 +15.6 [+7.4, +26.0] (n=1743)
+  Taranto            2018 +0.0 [-10.1, +10.3] (n=829)   2024 +0.0 [-9.1, +11.7] (n=831)
+  Ionian Basilicata  2018 +14.0 [+0.0, +35.5] (n=290)   2024 +8.3 [+0.0, +28.6] (n=286)
+  Region             2018 +15.5 [+0.7, +28.8] (n=5932)   2024 +14.7 [+2.4, +25.2] (n=5916)
+  coast sandy        both years +13.3 [+0.0, +22.4] (n=5389)
+  coast rocky        both years +17.1 [+7.1, +29.3] (n=5590)
+  coast artificial   both years +21.0 [+9.9, +31.8] (n=691)
+Composite TM/ETM+ -> OLI step c (joint fit with trend, 8 dates), median [IQR], % transects with c>0:
+  Foggia             +9.8 [+0.0, +22.8] (n=1486)  c>0: 81%
+  BAT                +3.9 [-0.6, +16.8] (n=426)  c>0: 69%
+  Bari               +8.1 [+0.0, +21.8] (n=568)  c>0: 89%
+  Brindisi           +9.3 [+0.0, +21.4] (n=668)  c>0: 90%
+  Lecce              +18.1 [+4.1, +32.5] (n=1611)  c>0: 91%
+  Taranto            +6.1 [+0.0, +19.3] (n=825)  c>0: 85%
+  Ionian Basilicata  +31.2 [+12.9, +50.7] (n=333)  c>0: 90%
+  Region             +11.7 [+0.0, +25.3] (n=5917)  c>0: 86%
+  coast sandy        +9.7 [+0.0, +22.8] (n=2762)  c>0: 84%
+  coast rocky        +12.8 [+0.0, +27.0] (n=2650)  c>0: 88%
+  coast artificial   +19.2 [+2.0, +30.6] (n=431)  c>0: 84%
+Landsat 7 (2002) minus Landsat-5 line, median [IQR]:
+  Foggia             +0.0 [+0.0, +6.6] (n=1486)
+  BAT                +2.3 [+0.0, +10.0] (n=426)
+  Bari               +0.0 [-0.0, +1.3] (n=568)
+  Brindisi           +0.0 [-0.6, +6.7] (n=668)
+  Lecce              +0.0 [+0.0, +6.9] (n=1611)
+  Taranto            +0.0 [-0.0, +0.5] (n=825)
+  Ionian Basilicata  -7.1 [-15.1, -0.6] (n=333)
+  Region             +0.0 [-0.3, +5.4] (n=5917)
+A 1 m seaward step at 2014 gives an 8-date LRR of +0.0363 m/yr per metre of step
+  -> regional median step +11.7 m gives +0.43 m/yr
+
+=== 3. Sector rate from the yearly sector-mean anomaly (shared yearly error included) ===
+               series            sector  transects_complete  mean_LRR_main  sector_rate  ci95  shared_year_sd_m
+ Sentinel-2 2016-2024            Foggia                1415          -0.05        -0.05  0.38              1.24
+ Sentinel-2 2016-2024               BAT                 375          -0.19        -0.19  0.68              2.23
+ Sentinel-2 2016-2024              Bari                 669          -0.09        -0.09  0.47              1.54
+ Sentinel-2 2016-2024          Brindisi                 626          -0.03        -0.03  0.55              1.80
+ Sentinel-2 2016-2024             Lecce                1780          -0.23        -0.23  0.23              0.76
+ Sentinel-2 2016-2024           Taranto                 836           0.40         0.40  0.48              1.57
+ Sentinel-2 2016-2024 Ionian Basilicata                 290          -1.98        -1.98  1.61              5.29
+ Sentinel-2 2016-2024            Region                5991          -0.15        -0.15  0.23              0.75
+Landsat 5/7 1990-2009            Foggia                1530           0.01         0.01  0.56              2.66
+Landsat 5/7 1990-2009               BAT                 453           0.02         0.02  0.53              2.50
+Landsat 5/7 1990-2009              Bari                 590          -0.13        -0.13  0.30              1.43
+Landsat 5/7 1990-2009          Brindisi                 683          -0.32        -0.32  0.47              2.23
+Landsat 5/7 1990-2009             Lecce                1834          -0.04        -0.04  0.45              2.14
+Landsat 5/7 1990-2009           Taranto                 882          -0.05        -0.05  0.32              1.53
+Landsat 5/7 1990-2009 Ionian Basilicata                 340          -1.29        -1.29  2.12             10.02
+Landsat 5/7 1990-2009            Region                6312          -0.13        -0.13  0.38              1.82
+
+=== 4. Variant median and stricter robustness ===
+               series            sector    n  main  variant_median   min   max  ero_current  ero_sig_ge4  ero_sig_all7  acc_current  acc_sig_ge4  acc_sig_all7
+Landsat 5/7 1990-2009            Foggia 1530  0.01            0.28 -0.00  0.36         2.88         2.55          2.09         2.35         2.09          1.50
+Landsat 5/7 1990-2009               BAT  453  0.02            0.14  0.02  0.33         8.17         7.73          7.06         7.51         6.62          4.42
+Landsat 5/7 1990-2009              Bari  725 -0.08            0.15 -0.08  0.38         0.69         0.14          0.00         0.00         0.00          0.00
+Landsat 5/7 1990-2009          Brindisi  689 -0.32           -0.10 -0.33  0.01         1.31         0.58          0.44         0.29         0.29          0.15
+Landsat 5/7 1990-2009             Lecce 1834 -0.04            0.13 -0.07  0.20         1.20         0.93          0.55         0.87         0.38          0.05
+Landsat 5/7 1990-2009           Taranto  883 -0.05            0.24 -0.09  0.33         0.23         0.11          0.00         0.68         0.45          0.11
+Landsat 5/7 1990-2009 Ionian Basilicata  341 -1.32           -0.89 -1.32 -0.33        24.05        21.70         18.77         1.76         1.76          1.47
+Landsat 5/7 1990-2009            Region 6455 -0.13            0.11 -0.14  0.24         3.11         2.65          2.18         1.55         1.25          0.79
+ Sentinel-2 2016-2024            Foggia 1415 -0.05           -0.07 -0.10 -0.03         9.12         8.55          6.78         7.42         5.37          3.39
+ Sentinel-2 2016-2024               BAT  375 -0.19           -0.19 -0.46 -0.06        12.00         8.80          6.40         7.47         7.47          2.93
+ Sentinel-2 2016-2024              Bari  669 -0.09           -0.17 -0.24 -0.06         1.79         0.75          0.45         0.30         0.30          0.00
+ Sentinel-2 2016-2024          Brindisi  626 -0.03           -0.16 -0.18 -0.03         3.19         2.56          1.92         0.96         0.48          0.16
+ Sentinel-2 2016-2024             Lecce 1780 -0.23           -0.17 -0.23 -0.15         9.27         6.35          4.66         0.84         0.51          0.39
+ Sentinel-2 2016-2024           Taranto  836  0.40            0.35  0.26  0.40         1.67         1.32          1.20        11.96         8.37          3.83
+ Sentinel-2 2016-2024 Ionian Basilicata  290 -1.98           -0.91 -1.98 -0.50        38.28        34.83         25.86         2.76         4.48          1.03
+ Sentinel-2 2016-2024            Region 5991 -0.15           -0.13 -0.15 -0.07         8.28         6.68          5.06         4.41         3.36          1.70
+
+=== 5. Threshold vs median position, raw and detrended ===
+  BAT                Sentinel-2   n=9 r=+0.43  detrended r=+0.48 (p=0.228)
+  Taranto            Sentinel-2   n=9 r=+0.43  detrended r=+0.40 (p=0.327)
+  Ionian Basilicata  Sentinel-2   n=9 r=+0.85  detrended r=+0.86 (p=0.006)
+  Ionian Basilicata  Landsat 5/7  n=5 r=+0.82  detrended r=+0.67 (p=0.330)
+
+=== 6. Leave-one-date-out, Landsat 5/7 1990-2009 (main method, significant shares) ===
+dropped    n  ero  acc  mean_LRR  IB_mean  IB_ero
+   none 6455 3.24 1.55     -0.13    -1.32   24.34
+   1990 6455 1.25 1.05      0.00    -0.46    9.97
+   1993 6455 2.06 0.56     -0.20    -1.64   17.01
+   1998 6454 1.78 0.93     -0.13    -1.33   14.96
+   2002 6454 2.49 1.02     -0.16    -1.20   17.89
+   2009 6454 1.36 0.62     -0.09    -2.29   12.02
+
+=== 7. Bookkeeping ===
+Structure-flagged (excluded) transects, Sentinel-2 / Landsat 5/7:
+  Foggia             S2 246 of 1661 (14.8%, 24.6 km)   L5/7 88 of 1661 (5.3%, 8.8 km)
+  BAT                S2 138 of 513 (26.9%, 13.8 km)   L5/7 60 of 513 (11.7%, 6.0 km)
+  Bari               S2 200 of 869 (23.0%, 20.0 km)   L5/7 138 of 869 (15.9%, 13.8 km)
+  Brindisi           S2 169 of 800 (21.1%, 16.9 km)   L5/7 82 of 800 (10.2%, 8.2 km)
+  Lecce              S2 267 of 2057 (13.0%, 26.7 km)   L5/7 213 of 2057 (10.4%, 21.3 km)
+  Taranto            S2 187 of 1023 (18.3%, 18.7 km)   L5/7 134 of 1023 (13.1%, 13.4 km)
+  Ionian Basilicata  S2 99 of 393 (25.2%, 9.9 km)   L5/7 48 of 393 (12.2%, 4.8 km)
+  Region s2: 1306 of 7316 (17.9%, 130.6 km)
+  Region l57: 763 of 7316 (10.4%, 76.3 km)
+Positions per usable transect: Sentinel-2 all 9 = 100.0%; Landsat 5/7: {3: 1, 4: 142, 5: 6312}
+Usable Sentinel-2 transects at Rotondella: 17
+ISPRA 2006 class (rows) vs Sentinel-2 spectral rule (columns), all transects:
+imagery       not sandy  sandy  unknown   All
+ispra                                        
+artificial          889    129        0  1018
+no shoreline          0      0       65    65
+river                14     28        0    42
+rocky              3088    158        0  3246
+sandy              1569   1314        0  2883
+unknown              59      3        0    62
+All                5619   1632       65  7316
+Final class source: {'ISPRA 2006': 7189, 'imagery rule': 127}
+Clear views per pixel, median over the coastal zone:
+sector    BAT  Bari  Brindisi  Foggia  Ionian Basilicata  Lecce  Taranto
+year                                                                    
+1990     14.0  31.0      15.0    21.0               28.0   17.0     23.0
+1993      8.0  21.0      13.0    16.0               23.0   14.0     18.0
+1998     14.0  25.0      14.0    17.0               25.0   14.0     24.0
+2002     10.0  21.0      10.0    17.0               22.0   13.0     20.0
+2009     12.0  19.0      10.0    18.0               20.0   12.0     19.0
+2014     16.0  29.0       9.0    21.0               24.0   14.0     21.0
+2016     14.0  13.0      16.0     5.0                8.0   42.0      8.0
+2017     65.0  59.0      69.0    32.0               33.0  127.0     33.0
+2018     50.0  57.0      47.0    31.0               34.0   85.5     33.5
+2019     93.0  88.0     100.0    47.0               51.0  174.0      NaN
+2020    106.0  98.0     101.0    51.0               52.0  180.0      NaN
+2021     86.0  82.0      92.0    42.0               44.0  164.0      NaN
+2022     95.0  90.0      93.0    48.0               48.0  184.0      NaN
+2023     96.0  84.0      91.0     NaN               42.0  164.0      NaN
+2024     56.0  58.0      50.0    25.0               34.5   15.0     26.0

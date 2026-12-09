@@ -1,0 +1,28 @@
+# Geospatial and tide-analysis environment.
+# Deep-learning packages are added after the training hardware is chosen.
+name: coastal-erosion
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - pyyaml
+  - requests
+  - openpyxl
+  - gdal
+  - rasterio
+  - geopandas
+  - shapely
+  - pyproj
+  - pyogrio
+  - xarray
+  - rioxarray
+  - scikit-image
+  - earthengine-api
+  - utide
+  - poppler
+  - jupyterlab
+  - pytest

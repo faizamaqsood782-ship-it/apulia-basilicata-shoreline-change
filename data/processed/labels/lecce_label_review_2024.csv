@@ -1,0 +1,202 @@
+region_id,year,pixels,area_ha,categories,distance_to_study_coast_m,priority,row,col,nearest_municipality
+1,2024,6,0.54,inland_water,4095.5219447586896,inland,0,924,Squinzano
+2,2024,11,0.99,inland_water,3533.8930374305332,inland,7,937,Squinzano
+3,2024,4,0.36,"inland_water,reference_mismatch",3336.3453058698824,inland,12,948,Squinzano
+4,2024,14,1.26,"index_disagreement,reference_mismatch",3030.5940011819466,inland,17,957,Squinzano
+5,2024,4,0.36,reference_mismatch,67.0820393249937,coast,125,1063,Squinzano
+6,2024,11,0.99,reference_mismatch,67.0820393249937,coast,131,1070,Squinzano
+7,2024,6,0.54,reference_mismatch,84.8528137423857,coast,205,1181,Lecce
+8,2024,4,0.36,reference_mismatch,84.8528137423857,coast,219,1202,Lecce
+9,2024,74,6.66,reference_mismatch,67.0820393249937,coast,227,1233,Lecce
+10,2024,17,1.53,inland_water,123.69316876852982,coast,269,1278,Lecce
+11,2024,5,0.45,reference_mismatch,67.0820393249937,coast,282,1348,Lecce
+12,2024,375,33.75,inland_water,60.0,coast,353,1425,Lecce
+13,2024,10,0.9,inland_water,3185.2315457435743,inland,345,1201,Lecce
+14,2024,16,1.44,inland_water,84.8528137423857,coast,493,1555,Lecce
+15,2024,5,0.45,"index_disagreement,reference_mismatch",0.0,coast,493,1563,Lecce
+16,2024,35,3.15,inland_water,42.42640687119285,coast,515,1588,Lecce
+17,2024,46,4.14,reference_mismatch,67.0820393249937,coast,537,1625,Lecce
+18,2024,25,2.25,"inland_water,index_disagreement",169.7056274847714,coast,618,1662,Vernole
+19,2024,105,9.45,"inland_water,index_disagreement,reference_mismatch",0.0,coast,624,1680,Vernole
+20,2024,20,1.8,"inland_water,index_disagreement",42.42640687119285,coast,635,1695,Vernole
+21,2024,520,46.8,"inland_water,land_in_sea,index_disagreement",42.42640687119285,coast,658,1718,Vernole
+22,2024,5,0.45,inland_water,0.0,coast,676,1754,Vernole
+23,2024,50,4.5,"inland_water,reference_mismatch",67.0820393249937,coast,692,1763,Vernole
+24,2024,4,0.36,reference_mismatch,84.8528137423857,coast,784,1845,Melendugno
+25,2024,20,1.8,"land_in_sea,reference_mismatch",0.0,coast,832,1893,Melendugno
+26,2024,73,6.57,"inland_water,reference_mismatch",67.0820393249937,coast,850,1922,Melendugno
+27,2024,11,0.99,reference_mismatch,67.0820393249937,coast,869,1932,Melendugno
+28,2024,19,1.71,reference_mismatch,67.0820393249937,coast,880,1963,Melendugno
+29,2024,24,2.16,reference_mismatch,67.0820393249937,coast,886,1970,Melendugno
+30,2024,8,0.72,reference_mismatch,67.0820393249937,coast,902,1978,Melendugno
+31,2024,9,0.81,reference_mismatch,67.0820393249937,coast,912,1985,Melendugno
+32,2024,194,17.46,inland_water,2299.6521476084163,inland,923,13,Porto Cesareo
+33,2024,43,3.87,reference_mismatch,90.0,coast,928,1996,Melendugno
+34,2024,80,7.2,inland_water,1148.2595525402783,inland,928,61,Porto Cesareo
+35,2024,36,3.24,"land_in_sea,reference_mismatch",1244.5481107614926,inland,940,56,Porto Cesareo
+36,2024,26,2.34,reference_mismatch,597.7457653551382,inland,946,77,Porto Cesareo
+37,2024,14,1.26,inland_water,210.0,coast,953,227,Porto Cesareo
+38,2024,50,4.5,reference_mismatch,42.42640687119285,coast,957,104,Porto Cesareo
+39,2024,4,0.36,index_disagreement,0.0,coast,962,192,Porto Cesareo
+40,2024,6,0.54,reference_mismatch,67.0820393249937,coast,971,260,Porto Cesareo
+41,2024,58,5.22,reference_mismatch,67.0820393249937,coast,989,324,Porto Cesareo
+42,2024,52,4.68,inland_water,42.42640687119285,coast,988,397,Porto Cesareo
+43,2024,48,4.32,inland_water,330.0,coast,1006,418,Porto Cesareo
+44,2024,22,1.98,reference_mismatch,84.8528137423857,coast,1013,2032,Melendugno
+45,2024,23,2.07,reference_mismatch,67.0820393249937,coast,1018,401,Porto Cesareo
+46,2024,16,1.44,reference_mismatch,67.0820393249937,coast,1023,407,Porto Cesareo
+47,2024,74,6.66,land_in_sea,0.0,coast,1030,396,Porto Cesareo
+48,2024,11,0.99,reference_mismatch,67.0820393249937,coast,1030,435,Porto Cesareo
+49,2024,7,0.63,land_in_sea,0.0,coast,1031,417,Porto Cesareo
+50,2024,186,16.74,"inland_water,land_in_sea,reference_mismatch",0.0,coast,1071,449,Porto Cesareo
+51,2024,7,0.63,reference_mismatch,67.0820393249937,coast,1058,456,Porto Cesareo
+52,2024,110,9.9,"land_in_sea,reference_mismatch,low_views",0.0,coast,1076,469,Porto Cesareo
+53,2024,4,0.36,reference_mismatch,67.0820393249937,coast,1121,511,Porto Cesareo
+54,2024,10,0.9,reference_mismatch,67.0820393249937,coast,1129,506,Porto Cesareo
+55,2024,37,3.33,"land_in_sea,reference_mismatch",60.0,coast,1145,516,Porto Cesareo
+56,2024,14,1.26,reference_mismatch,84.8528137423857,coast,1156,522,NardÃ²
+57,2024,13,1.17,reference_mismatch,67.0820393249937,coast,1157,531,NardÃ²
+58,2024,1287,115.83,inland_water,180.0,coast,1209,2046,Otranto
+59,2024,6,0.54,index_disagreement,416.7733196834941,coast,1162,512,NardÃ²
+60,2024,4,0.36,index_disagreement,276.5863337187866,coast,1167,520,NardÃ²
+61,2024,4,0.36,"land_in_sea,reference_mismatch",84.8528137423857,coast,1200,565,NardÃ²
+62,2024,14,1.26,land_in_sea,0.0,coast,1214,556,NardÃ²
+63,2024,87,7.83,reference_mismatch,60.0,coast,1228,556,NardÃ²
+64,2024,6,0.54,reference_mismatch,67.0820393249937,coast,1241,2098,Otranto
+65,2024,27,2.43,"land_in_sea,reference_mismatch",0.0,coast,1258,561,NardÃ²
+66,2024,26,2.34,reference_mismatch,67.0820393249937,coast,1269,2122,Otranto
+67,2024,798,71.82,inland_water,1681.071087134628,inland,1317,2057,Otranto
+68,2024,5,0.45,"inland_water,reference_mismatch",84.8528137423857,coast,1288,2126,Otranto
+69,2024,4,0.36,index_disagreement,268.3281572999748,coast,1305,2153,Otranto
+70,2024,8,0.72,reference_mismatch,84.8528137423857,coast,1317,2142,Otranto
+71,2024,6,0.54,reference_mismatch,67.0820393249937,coast,1325,572,NardÃ²
+72,2024,41,3.69,reference_mismatch,90.0,coast,1332,2154,Otranto
+73,2024,8,0.72,index_disagreement,90.0,coast,1340,568,NardÃ²
+74,2024,11,0.99,reference_mismatch,67.0820393249937,coast,1355,2157,Otranto
+75,2024,4,0.36,index_disagreement,42.42640687119285,coast,1354,579,NardÃ²
+76,2024,4,0.36,index_disagreement,84.8528137423857,coast,1367,588,NardÃ²
+77,2024,77,6.93,"land_in_sea,reference_mismatch",90.0,coast,1398,2182,Otranto
+78,2024,42,3.78,index_disagreement,450.99889135118724,coast,1396,2194,Otranto
+79,2024,118,10.62,index_disagreement,30.0,coast,1397,611,NardÃ²
+80,2024,7,0.63,reference_mismatch,67.0820393249937,coast,1403,634,NardÃ²
+81,2024,61,5.49,"index_disagreement,reference_mismatch",30.0,coast,1418,2196,Otranto
+82,2024,4,0.36,index_disagreement,371.0795063055894,coast,1410,2216,Otranto
+83,2024,13,1.17,reference_mismatch,84.8528137423857,coast,1417,2175,Otranto
+84,2024,23,2.07,reference_mismatch,67.0820393249937,coast,1421,2218,Otranto
+85,2024,198,17.82,"index_disagreement,reference_mismatch",0.0,coast,1441,2240,Otranto
+86,2024,348,31.32,"index_disagreement,reference_mismatch",0.0,coast,1459,676,NardÃ²
+87,2024,92,8.28,"index_disagreement,reference_mismatch",90.0,coast,1465,2258,Otranto
+88,2024,7,0.63,reference_mismatch,84.8528137423857,coast,1472,704,NardÃ²
+89,2024,8,0.72,"inland_water,reference_mismatch",84.8528137423857,coast,1474,714,NardÃ²
+90,2024,6,0.54,index_disagreement,403.6087214122113,coast,1483,686,NardÃ²
+91,2024,6,0.54,index_disagreement,295.4657340538831,coast,1489,709,NardÃ²
+92,2024,241,21.69,"index_disagreement,reference_mismatch",0.0,coast,1502,724,NardÃ²
+93,2024,38,3.42,reference_mismatch,67.0820393249937,coast,1519,759,NardÃ²
+94,2024,6,0.54,reference_mismatch,67.0820393249937,coast,1530,779,NardÃ²
+95,2024,37,3.33,index_disagreement,30.0,coast,1539,2260,Otranto
+96,2024,21,1.89,reference_mismatch,90.0,coast,1539,774,NardÃ²
+97,2024,20,1.8,index_disagreement,241.86773244895647,coast,1548,769,NardÃ²
+98,2024,20,1.8,index_disagreement,30.0,coast,1563,2275,Otranto
+99,2024,14,1.26,index_disagreement,256.3201123595259,coast,1564,776,NardÃ²
+100,2024,12,1.08,index_disagreement,0.0,coast,1575,2272,Otranto
+101,2024,16,1.44,index_disagreement,84.8528137423857,coast,1580,791,Galatone
+102,2024,4,0.36,index_disagreement,0.0,coast,1583,2265,Otranto
+103,2024,140,12.6,"index_disagreement,reference_mismatch",0.0,coast,1601,2246,Otranto
+104,2024,8,0.72,index_disagreement,212.13203435596427,coast,1602,799,Gallipoli
+105,2024,4,0.36,land_in_sea,0.0,coast,1622,2227,Otranto
+106,2024,11,0.99,"index_disagreement,reference_mismatch",67.0820393249937,coast,1627,2220,Otranto
+107,2024,18,1.62,"index_disagreement,reference_mismatch",67.0820393249937,coast,1652,2199,Otranto
+108,2024,30,2.7,inland_water,15960.0,inland,1660,1365,Gallipoli
+109,2024,26,2.34,reference_mismatch,67.0820393249937,coast,1668,2187,Otranto
+110,2024,13,1.17,"inland_water,reference_mismatch",67.0820393249937,coast,1670,2175,Otranto
+111,2024,4,0.36,reference_mismatch,67.0820393249937,coast,1680,2177,Otranto
+112,2024,10,0.9,index_disagreement,0.0,coast,1698,2173,Santa Cesarea Terme
+113,2024,5,0.45,reference_mismatch,84.8528137423857,coast,1713,821,Gallipoli
+114,2024,4,0.36,index_disagreement,108.16653826391968,coast,1726,825,Gallipoli
+115,2024,11,0.99,index_disagreement,30.0,coast,1736,2166,Santa Cesarea Terme
+116,2024,4,0.36,index_disagreement,30.0,coast,1756,2163,Santa Cesarea Terme
+117,2024,4,0.36,index_disagreement,0.0,coast,1765,2161,Santa Cesarea Terme
+118,2024,75,6.75,reference_mismatch,67.0820393249937,coast,1774,792,Gallipoli
+119,2024,6,0.54,index_disagreement,60.0,coast,1772,2163,Santa Cesarea Terme
+120,2024,6,0.54,index_disagreement,30.0,coast,1776,2159,Santa Cesarea Terme
+121,2024,31,2.79,index_disagreement,60.0,coast,1787,754,Gallipoli
+122,2024,4,0.36,index_disagreement,268.3281572999748,coast,1785,739,Gallipoli
+123,2024,4,0.36,index_disagreement,295.4657340538831,coast,1787,733,Gallipoli
+124,2024,10,0.9,reference_mismatch,67.0820393249937,coast,1794,773,Gallipoli
+125,2024,54,4.86,"inland_water,index_disagreement,reference_mismatch",0.0,coast,1801,755,Gallipoli
+126,2024,12,1.08,index_disagreement,323.10988842807024,coast,1804,716,Gallipoli
+127,2024,5,0.45,"inland_water,reference_mismatch",0.0,coast,1806,728,Gallipoli
+128,2024,29,2.61,"index_disagreement,reference_mismatch",30.0,coast,1817,746,Gallipoli
+129,2024,1005,90.45,"inland_water,land_in_sea,index_disagreement,reference_mismatch",0.0,coast,1838,659,Gallipoli
+130,2024,89,8.01,"land_in_sea,index_disagreement,reference_mismatch",0.0,coast,1825,709,Gallipoli
+131,2024,44,3.96,index_disagreement,0.0,coast,1826,2134,Santa Cesarea Terme
+132,2024,4,0.36,index_disagreement,268.3281572999748,coast,1833,708,Gallipoli
+133,2024,8,0.72,index_disagreement,330.0,coast,1837,714,Gallipoli
+134,2024,48,4.32,index_disagreement,84.8528137423857,coast,1853,672,Gallipoli
+135,2024,4,0.36,reference_mismatch,67.0820393249937,coast,1851,2094,Santa Cesarea Terme
+136,2024,34,3.06,reference_mismatch,67.0820393249937,coast,1857,2069,Santa Cesarea Terme
+137,2024,27,2.43,reference_mismatch,67.0820393249937,coast,1858,2085,Santa Cesarea Terme
+138,2024,16,1.44,reference_mismatch,84.8528137423857,coast,1908,2045,Castro
+139,2024,38,3.42,reference_mismatch,84.8528137423857,coast,1922,2042,Castro
+140,2024,4,0.36,index_disagreement,0.0,coast,1936,2034,Castro
+141,2024,17,1.53,reference_mismatch,84.8528137423857,coast,1974,2035,Castro
+142,2024,7,0.63,index_disagreement,30.0,coast,2046,1984,Diso
+143,2024,7,0.63,index_disagreement,30.0,coast,2051,1980,Diso
+144,2024,8,0.72,index_disagreement,60.0,coast,2057,1977,Diso
+145,2024,14,1.26,"index_disagreement,reference_mismatch",90.0,coast,2106,1970,Andrano
+146,2024,13,1.17,index_disagreement,0.0,coast,2115,1963,Andrano
+147,2024,6,0.54,index_disagreement,0.0,coast,2126,1962,Tricase
+148,2024,4,0.36,index_disagreement,0.0,coast,2154,1961,Tricase
+149,2024,26,2.34,reference_mismatch,67.0820393249937,coast,2207,909,Racale
+150,2024,5,0.45,"inland_water,index_disagreement",30.0,coast,2224,1945,Tricase
+151,2024,10,0.9,reference_mismatch,90.0,coast,2255,1946,Tricase
+152,2024,21,1.89,reference_mismatch,67.0820393249937,coast,2274,953,Alliste
+153,2024,4,0.36,index_disagreement,283.0194339616981,coast,2288,955,Alliste
+154,2024,38,3.42,reference_mismatch,84.8528137423857,coast,2303,1941,Tricase
+155,2024,7,0.63,index_disagreement,323.10988842807024,coast,2304,980,Alliste
+156,2024,21,1.89,index_disagreement,189.73665961010278,coast,2311,996,Alliste
+157,2024,4,0.36,index_disagreement,276.5863337187866,coast,2316,1000,Alliste
+158,2024,68,6.12,index_disagreement,174.92855684535903,coast,2334,1014,Alliste
+159,2024,4,0.36,index_disagreement,84.8528137423857,coast,2336,1024,Alliste
+160,2024,28,2.52,index_disagreement,234.30749027719963,coast,2347,1025,Alliste
+161,2024,49,4.41,reference_mismatch,67.0820393249937,coast,2353,1042,Alliste
+162,2024,16,1.44,index_disagreement,361.2478373637689,coast,2359,1032,Alliste
+163,2024,6,0.54,reference_mismatch,90.0,coast,2383,1961,Corsano
+164,2024,7,0.63,land_in_sea,0.0,coast,2396,1096,Ugento
+165,2024,7,0.63,reference_mismatch,67.0820393249937,coast,2411,1126,Ugento
+166,2024,13,1.17,inland_water,335.4101966249685,coast,2415,1159,Ugento
+167,2024,10,0.9,index_disagreement,0.0,coast,2425,1960,Corsano
+168,2024,42,3.78,"inland_water,index_disagreement,reference_mismatch",0.0,coast,2427,1148,Ugento
+169,2024,5,0.45,inland_water,60.0,coast,2424,1156,Ugento
+170,2024,9,0.81,inland_water,553.1726674375732,inland,2429,1192,Ugento
+171,2024,9,0.81,inland_water,296.98484809834997,coast,2431,1182,Ugento
+172,2024,4,0.36,land_in_sea,0.0,coast,2439,1161,Ugento
+173,2024,17,1.53,inland_water,680.147042925278,inland,2443,1216,Ugento
+174,2024,4,0.36,index_disagreement,0.0,coast,2460,1954,Corsano
+175,2024,33,2.97,inland_water,108.16653826391968,coast,2504,1259,Ugento
+176,2024,4,0.36,index_disagreement,30.0,coast,2508,1944,Gagliano del Capo
+177,2024,4,0.36,index_disagreement,42.42640687119285,coast,2522,1944,Gagliano del Capo
+178,2024,45,4.05,inland_water,67.0820393249937,coast,2531,1309,Ugento
+179,2024,31,2.79,index_disagreement,30.0,coast,2537,1942,Gagliano del Capo
+180,2024,173,15.57,"inland_water,reference_mismatch",0.0,coast,2544,1320,Ugento
+181,2024,4,0.36,index_disagreement,30.0,coast,2554,1936,Gagliano del Capo
+182,2024,90,8.1,"index_disagreement,reference_mismatch",67.0820393249937,coast,2573,1934,Gagliano del Capo
+183,2024,15,1.35,"land_in_sea,reference_mismatch",67.0820393249937,coast,2596,1406,Salve
+184,2024,4,0.36,reference_mismatch,90.0,coast,2594,1431,Salve
+185,2024,43,3.87,"inland_water,index_disagreement,reference_mismatch",30.0,coast,2598,1417,Salve
+186,2024,18,1.62,inland_water,60.0,coast,2597,1469,Salve
+187,2024,19,1.71,"index_disagreement,reference_mismatch",0.0,coast,2617,1614,Morciano di Leuca
+188,2024,19,1.71,index_disagreement,30.0,coast,2627,1946,Gagliano del Capo
+189,2024,7,0.63,index_disagreement,0.0,coast,2637,1947,Gagliano del Capo
+190,2024,6,0.54,index_disagreement,30.0,coast,2643,1949,Gagliano del Capo
+191,2024,34,3.06,index_disagreement,0.0,coast,2662,1941,Gagliano del Capo
+192,2024,89,8.01,reference_mismatch,67.0820393249937,coast,2667,1710,PatÃ¹
+193,2024,4,0.36,index_disagreement,42.42640687119285,coast,2688,1923,Gagliano del Capo
+194,2024,7,0.63,reference_mismatch,84.8528137423857,coast,2697,1756,Castrignano del Capo
+195,2024,9,0.81,reference_mismatch,67.0820393249937,coast,2719,1907,Gagliano del Capo
+196,2024,12,1.08,index_disagreement,0.0,coast,2731,1895,Gagliano del Capo
+197,2024,38,3.42,"inland_water,index_disagreement,reference_mismatch",0.0,coast,2733,1864,Castrignano del Capo
+198,2024,4,0.36,reference_mismatch,67.0820393249937,coast,2734,1878,Castrignano del Capo
+199,2024,53,4.77,"inland_water,reference_mismatch",0.0,coast,2740,1865,Castrignano del Capo
+200,2024,22,1.98,reference_mismatch,67.0820393249937,coast,2740,1800,Castrignano del Capo
+201,2024,12,1.08,reference_mismatch,67.0820393249937,coast,2756,1819,Castrignano del Capo

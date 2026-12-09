@@ -1,0 +1,99 @@
+sector,series,year,threshold,median_position_vs_first_m
+Foggia,Sentinel-2,2016,0.0273,0.0
+Foggia,Sentinel-2,2017,0.0193,0.0
+Foggia,Sentinel-2,2018,0.0163,0.0
+Foggia,Sentinel-2,2019,0.0105,0.0
+Foggia,Sentinel-2,2020,0.0339,0.0
+Foggia,Sentinel-2,2021,0.0423,0.0
+Foggia,Sentinel-2,2022,0.0359,0.0
+Foggia,Sentinel-2,2023,0.0182,0.0
+Foggia,Sentinel-2,2024,0.0239,0.0
+Foggia,Landsat 5/7,1990,-0.0342,0.0
+Foggia,Landsat 5/7,1993,-0.0567,0.0
+Foggia,Landsat 5/7,1998,-0.0616,0.0
+Foggia,Landsat 5/7,2002,-0.0582,0.0
+Foggia,Landsat 5/7,2009,-0.0962,0.0
+BAT,Sentinel-2,2016,-0.0077,0.0
+BAT,Sentinel-2,2017,-0.0126,0.0
+BAT,Sentinel-2,2018,-0.0469,-7.1
+BAT,Sentinel-2,2019,-0.0582,-2.2
+BAT,Sentinel-2,2020,-0.0379,-5.2
+BAT,Sentinel-2,2021,-0.0349,0.0
+BAT,Sentinel-2,2022,-0.0348,0.0
+BAT,Sentinel-2,2023,-0.059,-1.6
+BAT,Sentinel-2,2024,-0.0254,-2.6
+BAT,Landsat 5/7,1990,0.0043,0.0
+BAT,Landsat 5/7,1993,-0.0254,0.0
+BAT,Landsat 5/7,1998,0.001,0.0
+BAT,Landsat 5/7,2002,0.0148,0.0
+BAT,Landsat 5/7,2009,-0.0372,0.0
+Bari,Sentinel-2,2016,0.0052,0.0
+Bari,Sentinel-2,2017,0.0407,0.0
+Bari,Sentinel-2,2018,0.0267,0.0
+Bari,Sentinel-2,2019,0.0518,0.0
+Bari,Sentinel-2,2020,0.0458,0.0
+Bari,Sentinel-2,2021,0.0271,0.0
+Bari,Sentinel-2,2022,0.0517,0.0
+Bari,Sentinel-2,2023,0.0248,0.0
+Bari,Sentinel-2,2024,0.051,0.0
+Bari,Landsat 5/7,1990,-0.0078,0.0
+Bari,Landsat 5/7,1993,-0.0499,0.0
+Bari,Landsat 5/7,1998,-0.0193,0.0
+Bari,Landsat 5/7,2002,-0.0473,0.0
+Bari,Landsat 5/7,2009,-0.0638,0.0
+Brindisi,Sentinel-2,2016,-0.0492,0.0
+Brindisi,Sentinel-2,2017,-0.0125,0.0
+Brindisi,Sentinel-2,2018,-0.0485,0.0
+Brindisi,Sentinel-2,2019,-0.0129,0.0
+Brindisi,Sentinel-2,2020,-0.0126,0.0
+Brindisi,Sentinel-2,2021,-0.0268,0.0
+Brindisi,Sentinel-2,2022,0.0091,0.0
+Brindisi,Sentinel-2,2023,-0.0235,0.0
+Brindisi,Sentinel-2,2024,-0.0217,0.0
+Brindisi,Landsat 5/7,1990,0.0162,0.0
+Brindisi,Landsat 5/7,1993,-0.0724,0.0
+Brindisi,Landsat 5/7,1998,-0.0311,0.0
+Brindisi,Landsat 5/7,2002,-0.0484,0.0
+Brindisi,Landsat 5/7,2009,-0.0715,0.0
+Lecce,Sentinel-2,2016,-0.0401,0.0
+Lecce,Sentinel-2,2017,-0.0328,0.0
+Lecce,Sentinel-2,2018,-0.0465,0.0
+Lecce,Sentinel-2,2019,-0.0277,0.0
+Lecce,Sentinel-2,2020,-0.0286,0.0
+Lecce,Sentinel-2,2021,-0.0608,0.0
+Lecce,Sentinel-2,2022,-0.0314,0.0
+Lecce,Sentinel-2,2023,-0.0553,0.0
+Lecce,Sentinel-2,2024,-0.0379,0.0
+Lecce,Landsat 5/7,1990,-0.0126,0.0
+Lecce,Landsat 5/7,1993,-0.0717,0.0
+Lecce,Landsat 5/7,1998,-0.0254,0.0
+Lecce,Landsat 5/7,2002,-0.0624,0.0
+Lecce,Landsat 5/7,2009,-0.0706,0.0
+Taranto,Sentinel-2,2016,0.009,0.0
+Taranto,Sentinel-2,2017,0.0234,0.0
+Taranto,Sentinel-2,2018,0.0034,4.4
+Taranto,Sentinel-2,2019,0.0147,4.6
+Taranto,Sentinel-2,2020,0.0309,7.1
+Taranto,Sentinel-2,2021,0.0002,0.0
+Taranto,Sentinel-2,2022,0.0236,5.7
+Taranto,Sentinel-2,2023,0.0175,0.0
+Taranto,Sentinel-2,2024,0.031,3.3
+Taranto,Landsat 5/7,1990,0.0396,0.0
+Taranto,Landsat 5/7,1993,-0.0068,0.0
+Taranto,Landsat 5/7,1998,0.0196,0.0
+Taranto,Landsat 5/7,2002,-0.0115,0.0
+Taranto,Landsat 5/7,2009,-0.0375,0.0
+Ionian Basilicata,Sentinel-2,2016,-0.0898,0.0
+Ionian Basilicata,Sentinel-2,2017,-0.0822,0.1
+Ionian Basilicata,Sentinel-2,2018,-0.1098,-1.8
+Ionian Basilicata,Sentinel-2,2019,-0.113,-7.7
+Ionian Basilicata,Sentinel-2,2020,-0.1117,-7.9
+Ionian Basilicata,Sentinel-2,2021,-0.1329,-14.4
+Ionian Basilicata,Sentinel-2,2022,-0.1084,-8.9
+Ionian Basilicata,Sentinel-2,2023,-0.161,-15.3
+Ionian Basilicata,Sentinel-2,2024,-0.0911,-7.2
+Ionian Basilicata,Landsat 5/7,1990,-0.0571,0.0
+Ionian Basilicata,Landsat 5/7,1993,-0.1128,-21.5
+Ionian Basilicata,Landsat 5/7,1998,-0.0793,-21.6
+Ionian Basilicata,Landsat 5/7,2002,-0.119,-25.6
+Ionian Basilicata,Landsat 5/7,2009,-0.1251,-21.9

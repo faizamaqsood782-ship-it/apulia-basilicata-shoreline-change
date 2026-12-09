@@ -1,0 +1,701 @@
+checkpoint,municipality,method,photo_along_m,map_along_m,error_m,crossings_on_transect
+cp_001,Molfetta,unet,3.62,29.5,25.88,1
+cp_001,Molfetta,deeplabv3plus,3.62,29.5,25.88,1
+cp_001,Molfetta,ndwi_otsu,3.62,29.5,25.88,1
+cp_001,Molfetta,canny_otsu,3.62,29.5,25.88,1
+cp_001,Molfetta,reference_label,3.62,29.5,25.88,1
+cp_001,Molfetta,Sentinel-2 2019 Canny-Otsu,3.62,19.5,15.879999999999999,1
+cp_001,Molfetta,Landsat 2018 Canny-Otsu (zone threshold),3.62,29.5,25.88,1
+cp_002,Molfetta,unet,67.65,62.5,-5.150000000000006,1
+cp_002,Molfetta,deeplabv3plus,67.65,25.5,-42.150000000000006,1
+cp_002,Molfetta,ndwi_otsu,67.65,93.5,25.849999999999994,1
+cp_002,Molfetta,canny_otsu,67.65,93.5,25.849999999999994,1
+cp_002,Molfetta,reference_label,67.65,93.5,25.849999999999994,1
+cp_002,Molfetta,Sentinel-2 2019 Canny-Otsu,67.65,93.5,25.849999999999994,1
+cp_002,Molfetta,Landsat 2018 Canny-Otsu (zone threshold),67.65,93.5,25.849999999999994,1
+cp_003,Molfetta,unet,-26.77,2.5,29.27,1
+cp_003,Molfetta,deeplabv3plus,-26.77,-33.5,-6.73,1
+cp_003,Molfetta,ndwi_otsu,-26.77,2.5,29.27,1
+cp_003,Molfetta,canny_otsu,-26.77,2.5,29.27,1
+cp_003,Molfetta,reference_label,-26.77,2.5,29.27,1
+cp_003,Molfetta,Sentinel-2 2019 Canny-Otsu,-26.77,-9.5,17.27,1
+cp_003,Molfetta,Landsat 2018 Canny-Otsu (zone threshold),-26.77,2.5,29.27,1
+cp_004,Molfetta,unet,-82.14,2.5,84.64,1
+cp_004,Molfetta,deeplabv3plus,-82.14,2.5,84.64,1
+cp_004,Molfetta,ndwi_otsu,-82.14,-52.5,29.64,1
+cp_004,Molfetta,canny_otsu,-82.14,-52.5,29.64,1
+cp_004,Molfetta,reference_label,-82.14,-52.5,29.64,1
+cp_004,Molfetta,Sentinel-2 2019 Canny-Otsu,-82.14,-44.5,37.64,1
+cp_004,Molfetta,Landsat 2018 Canny-Otsu (zone threshold),-82.14,-52.5,29.64,1
+cp_005,Molfetta,unet,14.76,41.5,26.740000000000002,6
+cp_005,Molfetta,deeplabv3plus,14.76,111.5,96.74,1
+cp_005,Molfetta,ndwi_otsu,14.76,41.5,26.740000000000002,7
+cp_005,Molfetta,canny_otsu,14.76,6.5,-8.26,5
+cp_005,Molfetta,reference_label,14.76,6.5,-8.26,5
+cp_005,Molfetta,Sentinel-2 2019 Canny-Otsu,14.76,24.5,9.74,11
+cp_005,Molfetta,Landsat 2018 Canny-Otsu (zone threshold),14.76,6.5,-8.26,5
+cp_006,Molfetta,unet,27.89,127.5,99.61,3
+cp_006,Molfetta,deeplabv3plus,27.89,159.5,131.61,1
+cp_006,Molfetta,ndwi_otsu,27.89,127.5,99.61,4
+cp_006,Molfetta,canny_otsu,27.89,127.5,99.61,4
+cp_006,Molfetta,reference_label,27.89,127.5,99.61,4
+cp_006,Molfetta,Sentinel-2 2019 Canny-Otsu,27.89,42.5,14.61,1
+cp_006,Molfetta,Landsat 2018 Canny-Otsu (zone threshold),27.89,127.5,99.61,4
+cp_007,Molfetta,unet,142.39,110.5,-31.889999999999986,1
+cp_007,Molfetta,deeplabv3plus,142.39,79.5,-62.889999999999986,1
+cp_007,Molfetta,ndwi_otsu,142.39,173.5,31.110000000000014,3
+cp_007,Molfetta,canny_otsu,142.39,173.5,31.110000000000014,3
+cp_007,Molfetta,reference_label,142.39,173.5,31.110000000000014,1
+cp_007,Molfetta,Sentinel-2 2019 Canny-Otsu,142.39,162.5,20.110000000000014,3
+cp_007,Molfetta,Landsat 2018 Canny-Otsu (zone threshold),142.39,173.5,31.110000000000014,3
+cp_008,Molfetta,unet,-4.82,16.5,21.32,1
+cp_008,Molfetta,deeplabv3plus,-4.82,16.5,21.32,1
+cp_008,Molfetta,ndwi_otsu,-4.82,27.5,32.32,1
+cp_008,Molfetta,canny_otsu,-4.82,27.5,32.32,1
+cp_008,Molfetta,reference_label,-4.82,27.5,32.32,1
+cp_008,Molfetta,Sentinel-2 2019 Canny-Otsu,-4.82,4.5,9.32,1
+cp_008,Molfetta,Landsat 2018 Canny-Otsu (zone threshold),-4.82,27.5,32.32,1
+cp_009,Molfetta,unet,13.08,54.5,41.42,1
+cp_009,Molfetta,deeplabv3plus,13.08,21.5,8.42,1
+cp_009,Molfetta,ndwi_otsu,13.08,54.5,41.42,1
+cp_009,Molfetta,canny_otsu,13.08,54.5,41.42,1
+cp_009,Molfetta,reference_label,13.08,54.5,41.42,1
+cp_009,Molfetta,Sentinel-2 2019 Canny-Otsu,13.08,32.5,19.42,1
+cp_009,Molfetta,Landsat 2018 Canny-Otsu (zone threshold),13.08,54.5,41.42,1
+cp_010,Molfetta,unet,68.52,96.5,27.980000000000004,1
+cp_010,Molfetta,deeplabv3plus,68.52,96.5,27.980000000000004,1
+cp_010,Molfetta,ndwi_otsu,68.52,96.5,27.980000000000004,1
+cp_010,Molfetta,canny_otsu,68.52,96.5,27.980000000000004,1
+cp_010,Molfetta,reference_label,68.52,96.5,27.980000000000004,1
+cp_010,Molfetta,Sentinel-2 2019 Canny-Otsu,68.52,70.5,1.980000000000004,3
+cp_010,Molfetta,Landsat 2018 Canny-Otsu (zone threshold),68.52,96.5,27.980000000000004,1
+cp_011,Molfetta,unet,1.65,52.5,50.85,1
+cp_011,Molfetta,deeplabv3plus,1.65,-40.5,-42.15,1
+cp_011,Molfetta,ndwi_otsu,1.65,21.5,19.85,1
+cp_011,Molfetta,canny_otsu,1.65,21.5,19.85,1
+cp_011,Molfetta,reference_label,1.65,21.5,19.85,1
+cp_011,Molfetta,Sentinel-2 2019 Canny-Otsu,1.65,11.5,9.85,1
+cp_011,Molfetta,Landsat 2018 Canny-Otsu (zone threshold),1.65,21.5,19.85,1
+cp_012,Giovinazzo,unet,-7.35,65.5,72.85,1
+cp_012,Giovinazzo,deeplabv3plus,-7.35,65.5,72.85,1
+cp_012,Giovinazzo,ndwi_otsu,-7.35,34.5,41.85,1
+cp_012,Giovinazzo,canny_otsu,-7.35,34.5,41.85,1
+cp_012,Giovinazzo,reference_label,-7.35,34.5,41.85,1
+cp_012,Giovinazzo,Sentinel-2 2019 Canny-Otsu,-7.35,3.5,10.85,1
+cp_012,Giovinazzo,Landsat 2018 Canny-Otsu (zone threshold),-7.35,34.5,41.85,1
+cp_013,Giovinazzo,unet,-84.41,30.5,114.91,1
+cp_013,Giovinazzo,deeplabv3plus,-84.41,0.5,84.91,1
+cp_013,Giovinazzo,ndwi_otsu,-84.41,-55.5,28.909999999999997,1
+cp_013,Giovinazzo,canny_otsu,-84.41,-59.5,24.909999999999997,1
+cp_013,Giovinazzo,reference_label,-84.41,-55.5,28.909999999999997,1
+cp_013,Giovinazzo,Sentinel-2 2019 Canny-Otsu,-84.41,-79.5,4.909999999999997,1
+cp_013,Giovinazzo,Landsat 2018 Canny-Otsu (zone threshold),-84.41,-59.5,24.909999999999997,1
+cp_014,Giovinazzo,unet,-21.85,15.5,37.35,1
+cp_014,Giovinazzo,deeplabv3plus,-21.85,15.5,37.35,1
+cp_014,Giovinazzo,ndwi_otsu,-21.85,15.5,37.35,1
+cp_014,Giovinazzo,canny_otsu,-21.85,15.5,37.35,1
+cp_014,Giovinazzo,reference_label,-21.85,15.5,37.35,1
+cp_014,Giovinazzo,Sentinel-2 2019 Canny-Otsu,-21.85,-5.5,16.35,1
+cp_014,Giovinazzo,Landsat 2018 Canny-Otsu (zone threshold),-21.85,15.5,37.35,1
+cp_015,Giovinazzo,unet,-14.72,49.5,64.22,1
+cp_015,Giovinazzo,deeplabv3plus,-14.72,49.5,64.22,1
+cp_015,Giovinazzo,ndwi_otsu,-14.72,3.5,18.22,3
+cp_015,Giovinazzo,canny_otsu,-14.72,3.5,18.22,1
+cp_015,Giovinazzo,reference_label,-14.72,3.5,18.22,1
+cp_015,Giovinazzo,Sentinel-2 2019 Canny-Otsu,-14.72,-6.5,8.22,1
+cp_015,Giovinazzo,Landsat 2018 Canny-Otsu (zone threshold),-14.72,3.5,18.22,1
+cp_016,Giovinazzo,unet,46.15,83.5,37.35,1
+cp_016,Giovinazzo,deeplabv3plus,46.15,115.5,69.35,1
+cp_016,Giovinazzo,ndwi_otsu,46.15,83.5,37.35,1
+cp_016,Giovinazzo,canny_otsu,46.15,83.5,37.35,1
+cp_016,Giovinazzo,reference_label,46.15,83.5,37.35,1
+cp_016,Giovinazzo,Sentinel-2 2019 Canny-Otsu,46.15,61.5,15.350000000000001,1
+cp_016,Giovinazzo,Landsat 2018 Canny-Otsu (zone threshold),46.15,83.5,37.35,1
+cp_017,Giovinazzo,unet,-68.87,-5.5,63.370000000000005,1
+cp_017,Giovinazzo,deeplabv3plus,-68.87,-5.5,63.370000000000005,1
+cp_017,Giovinazzo,ndwi_otsu,-68.87,-5.5,63.370000000000005,1
+cp_017,Giovinazzo,canny_otsu,-68.87,-37.5,31.370000000000005,3
+cp_017,Giovinazzo,reference_label,-68.87,-37.5,31.370000000000005,1
+cp_017,Giovinazzo,Sentinel-2 2019 Canny-Otsu,-68.87,-58.5,10.370000000000005,1
+cp_017,Giovinazzo,Landsat 2018 Canny-Otsu (zone threshold),-68.87,-37.5,31.370000000000005,3
+cp_018,Giovinazzo,unet,-29.16,42.5,71.66,1
+cp_018,Giovinazzo,deeplabv3plus,-29.16,10.5,39.66,1
+cp_018,Giovinazzo,ndwi_otsu,-29.16,2.5,31.66,1
+cp_018,Giovinazzo,canny_otsu,-29.16,2.5,31.66,1
+cp_018,Giovinazzo,reference_label,-29.16,2.5,31.66,1
+cp_018,Giovinazzo,Sentinel-2 2019 Canny-Otsu,-29.16,-31.5,-2.34,3
+cp_018,Giovinazzo,Landsat 2018 Canny-Otsu (zone threshold),-29.16,2.5,31.66,1
+cp_019,Giovinazzo,unet,-65.8,48.5,114.3,1
+cp_019,Giovinazzo,deeplabv3plus,-65.8,17.5,83.3,1
+cp_019,Giovinazzo,ndwi_otsu,-65.8,-23.5,42.3,1
+cp_019,Giovinazzo,canny_otsu,-65.8,-23.5,42.3,1
+cp_019,Giovinazzo,reference_label,-65.8,-23.5,42.3,1
+cp_019,Giovinazzo,Sentinel-2 2019 Canny-Otsu,-65.8,-54.5,11.299999999999997,1
+cp_019,Giovinazzo,Landsat 2018 Canny-Otsu (zone threshold),-65.8,-23.5,42.3,1
+cp_020,Giovinazzo,unet,-0.76,57.5,58.26,1
+cp_020,Giovinazzo,deeplabv3plus,-0.76,26.5,27.26,1
+cp_020,Giovinazzo,ndwi_otsu,-0.76,57.5,58.26,1
+cp_020,Giovinazzo,canny_otsu,-0.76,54.5,55.26,1
+cp_020,Giovinazzo,reference_label,-0.76,26.5,27.26,1
+cp_020,Giovinazzo,Sentinel-2 2019 Canny-Otsu,-0.76,16.5,17.26,1
+cp_020,Giovinazzo,Landsat 2018 Canny-Otsu (zone threshold),-0.76,54.5,55.26,1
+cp_021,Bari,unet,-18.21,39.5,57.71,1
+cp_021,Bari,deeplabv3plus,-18.21,9.5,27.71,1
+cp_021,Bari,ndwi_otsu,-18.21,39.5,57.71,1
+cp_021,Bari,canny_otsu,-18.21,39.5,57.71,1
+cp_021,Bari,reference_label,-18.21,39.5,57.71,1
+cp_021,Bari,Sentinel-2 2019 Canny-Otsu,-18.21,9.5,27.71,1
+cp_021,Bari,Landsat 2018 Canny-Otsu (zone threshold),-18.21,39.5,57.71,1
+cp_022,Bari,unet,-27.99,48.5,76.49,1
+cp_022,Bari,deeplabv3plus,-27.99,-15.5,12.489999999999998,1
+cp_022,Bari,ndwi_otsu,-27.99,94.5,122.49,2
+cp_022,Bari,canny_otsu,-27.99,-48.5,-20.51,3
+cp_022,Bari,reference_label,-27.99,48.5,76.49,1
+cp_022,Bari,Sentinel-2 2019 Canny-Otsu,-27.99,-15.5,12.489999999999998,3
+cp_022,Bari,Landsat 2018 Canny-Otsu (zone threshold),-27.99,-48.5,-20.51,3
+cp_023,Bari,unet,85.31,139.5,54.19,1
+cp_023,Bari,deeplabv3plus,85.31,130.5,45.19,1
+cp_023,Bari,ndwi_otsu,85.31,130.5,45.19,3
+cp_023,Bari,canny_otsu,85.31,130.5,45.19,1
+cp_023,Bari,reference_label,85.31,130.5,45.19,1
+cp_023,Bari,Sentinel-2 2019 Canny-Otsu,85.31,106.5,21.189999999999998,1
+cp_023,Bari,Landsat 2018 Canny-Otsu (zone threshold),85.31,130.5,45.19,1
+cp_024,Bari,unet,-7.37,75.5,82.87,1
+cp_024,Bari,deeplabv3plus,-7.37,15.5,22.87,1
+cp_024,Bari,ndwi_otsu,-7.37,45.5,52.87,3
+cp_024,Bari,canny_otsu,-7.37,15.5,22.87,3
+cp_024,Bari,reference_label,-7.37,15.5,22.87,3
+cp_024,Bari,Sentinel-2 2019 Canny-Otsu,-7.37,5.5,12.870000000000001,3
+cp_024,Bari,Landsat 2018 Canny-Otsu (zone threshold),-7.37,15.5,22.87,3
+cp_025,Bari,unet,17.28,35.5,18.22,1
+cp_025,Bari,deeplabv3plus,17.28,-38.5,-55.78,1
+cp_025,Bari,ndwi_otsu,17.28,39.5,22.22,1
+cp_025,Bari,canny_otsu,17.28,39.5,22.22,1
+cp_025,Bari,reference_label,17.28,35.5,18.22,1
+cp_025,Bari,Sentinel-2 2019 Canny-Otsu,17.28,23.5,6.219999999999999,1
+cp_025,Bari,Landsat 2018 Canny-Otsu (zone threshold),17.28,39.5,22.22,1
+cp_026,Bari,unet,21.16,56.5,35.34,1
+cp_026,Bari,deeplabv3plus,21.16,11.5,-9.66,1
+cp_026,Bari,ndwi_otsu,21.16,47.5,26.34,3
+cp_026,Bari,canny_otsu,21.16,47.5,26.34,1
+cp_026,Bari,reference_label,21.16,47.5,26.34,1
+cp_026,Bari,Sentinel-2 2019 Canny-Otsu,21.16,41.5,20.34,1
+cp_026,Bari,Landsat 2018 Canny-Otsu (zone threshold),21.16,47.5,26.34,1
+cp_027,Bari,unet,5.63,58.5,52.87,1
+cp_027,Bari,deeplabv3plus,5.63,23.5,17.87,1
+cp_027,Bari,ndwi_otsu,5.63,47.5,41.87,5
+cp_027,Bari,canny_otsu,5.63,47.5,41.87,1
+cp_027,Bari,reference_label,5.63,47.5,41.87,1
+cp_027,Bari,Sentinel-2 2019 Canny-Otsu,5.63,23.5,17.87,1
+cp_027,Bari,Landsat 2018 Canny-Otsu (zone threshold),5.63,47.5,41.87,1
+cp_028,Bari,unet,-0.53,43.5,44.03,1
+cp_028,Bari,deeplabv3plus,-0.53,43.5,44.03,1
+cp_028,Bari,ndwi_otsu,-0.53,43.5,44.03,1
+cp_028,Bari,canny_otsu,-0.53,43.5,44.03,1
+cp_028,Bari,reference_label,-0.53,43.5,44.03,1
+cp_028,Bari,Sentinel-2 2019 Canny-Otsu,-0.53,10.5,11.03,1
+cp_028,Bari,Landsat 2018 Canny-Otsu (zone threshold),-0.53,43.5,44.03,1
+cp_029,Bari,unet,27.4,83.5,56.1,1
+cp_029,Bari,deeplabv3plus,27.4,21.5,-5.899999999999999,1
+cp_029,Bari,ndwi_otsu,27.4,108.5,81.1,1
+cp_029,Bari,canny_otsu,27.4,108.5,81.1,1
+cp_029,Bari,reference_label,27.4,108.5,81.1,1
+cp_029,Bari,Sentinel-2 2019 Canny-Otsu,27.4,62.5,35.1,3
+cp_029,Bari,Landsat 2018 Canny-Otsu (zone threshold),27.4,108.5,81.1,1
+cp_030,Bari,unet,33.64,93.5,59.86,1
+cp_030,Bari,deeplabv3plus,33.64,63.5,29.86,1
+cp_030,Bari,ndwi_otsu,33.64,124.5,90.86,3
+cp_030,Bari,canny_otsu,33.64,124.5,90.86,3
+cp_030,Bari,reference_label,33.64,124.5,90.86,3
+cp_030,Bari,Sentinel-2 2019 Canny-Otsu,33.64,32.5,-1.1400000000000006,1
+cp_030,Bari,Landsat 2018 Canny-Otsu (zone threshold),33.64,124.5,90.86,3
+cp_031,Bari,unet,-36.71,32.5,69.21000000000001,1
+cp_031,Bari,deeplabv3plus,-36.71,62.5,99.21000000000001,1
+cp_031,Bari,ndwi_otsu,-36.71,1.5,38.21,1
+cp_031,Bari,canny_otsu,-36.71,-2.5,34.21,1
+cp_031,Bari,reference_label,-36.71,1.5,38.21,1
+cp_031,Bari,Sentinel-2 2019 Canny-Otsu,-36.71,-38.5,-1.7899999999999991,1
+cp_031,Bari,Landsat 2018 Canny-Otsu (zone threshold),-36.71,-2.5,34.21,1
+cp_032,Bari,unet,-2.86,-1.5,1.3599999999999999,1
+cp_032,Bari,deeplabv3plus,-2.86,-61.5,-58.64,1
+cp_032,Bari,ndwi_otsu,-2.86,28.5,31.36,1
+cp_032,Bari,canny_otsu,-2.86,28.5,31.36,1
+cp_032,Bari,reference_label,-2.86,28.5,31.36,1
+cp_032,Bari,Sentinel-2 2019 Canny-Otsu,-2.86,-1.5,1.3599999999999999,1
+cp_032,Bari,Landsat 2018 Canny-Otsu (zone threshold),-2.86,28.5,31.36,1
+cp_033,Bari,unet,14.15,173.5,159.35,1
+cp_033,Bari,deeplabv3plus,14.15,173.5,159.35,1
+cp_033,Bari,ndwi_otsu,14.15,229.5,215.35,1
+cp_033,Bari,canny_otsu,14.15,118.5,104.35,3
+cp_033,Bari,reference_label,14.15,221.5,207.35,1
+cp_033,Bari,Sentinel-2 2019 Canny-Otsu,14.15,31.5,17.35,5
+cp_033,Bari,Landsat 2018 Canny-Otsu (zone threshold),14.15,118.5,104.35,3
+cp_034,Bari,unet,-122.39,-71.5,50.89,1
+cp_034,Bari,deeplabv3plus,-122.39,139.5,261.89,1
+cp_034,Bari,ndwi_otsu,-122.39,-101.5,20.89,3
+cp_034,Bari,canny_otsu,-122.39,-101.5,20.89,3
+cp_034,Bari,reference_label,-122.39,-101.5,20.89,3
+cp_034,Bari,Sentinel-2 2019 Canny-Otsu,-122.39,-121.5,0.8900000000000006,3
+cp_034,Bari,Landsat 2018 Canny-Otsu (zone threshold),-122.39,-101.5,20.89,3
+cp_035,Bari,unet,-35.84,100.5,136.34,1
+cp_035,Bari,deeplabv3plus,-35.84,65.5,101.34,1
+cp_035,Bari,ndwi_otsu,-35.84,57.5,93.34,1
+cp_035,Bari,canny_otsu,-35.84,30.5,66.34,1
+cp_035,Bari,reference_label,-35.84,30.5,66.34,1
+cp_035,Bari,Sentinel-2 2019 Canny-Otsu,-35.84,-37.5,-1.6599999999999966,3
+cp_035,Bari,Landsat 2018 Canny-Otsu (zone threshold),-35.84,30.5,66.34,1
+cp_036,Bari,unet,-6.04,2.5,8.54,2
+cp_036,Bari,deeplabv3plus,-6.04,,,0
+cp_036,Bari,ndwi_otsu,-6.04,32.5,38.54,2
+cp_036,Bari,canny_otsu,-6.04,32.5,38.54,2
+cp_036,Bari,reference_label,-6.04,32.5,38.54,2
+cp_036,Bari,Sentinel-2 2019 Canny-Otsu,-6.04,2.5,8.54,2
+cp_036,Bari,Landsat 2018 Canny-Otsu (zone threshold),-6.04,32.5,38.54,2
+cp_037,Bari,unet,-3.4,,,0
+cp_037,Bari,deeplabv3plus,-3.4,,,0
+cp_037,Bari,ndwi_otsu,-3.4,-29.5,-26.1,2
+cp_037,Bari,canny_otsu,-3.4,-29.5,-26.1,2
+cp_037,Bari,reference_label,-3.4,-29.5,-26.1,2
+cp_037,Bari,Sentinel-2 2019 Canny-Otsu,-3.4,-9.5,-6.1,2
+cp_037,Bari,Landsat 2018 Canny-Otsu (zone threshold),-3.4,-29.5,-26.1,2
+cp_038,Bari,unet,-22.03,,,0
+cp_038,Bari,deeplabv3plus,-22.03,,,0
+cp_038,Bari,ndwi_otsu,-22.03,11.5,33.53,4
+cp_038,Bari,canny_otsu,-22.03,-24.5,-2.469999999999999,2
+cp_038,Bari,reference_label,-22.03,-24.5,-2.469999999999999,2
+cp_038,Bari,Sentinel-2 2019 Canny-Otsu,-22.03,-13.5,8.530000000000001,2
+cp_038,Bari,Landsat 2018 Canny-Otsu (zone threshold),-22.03,-24.5,-2.469999999999999,2
+cp_039,Bari,unet,39.49,,,0
+cp_039,Bari,deeplabv3plus,39.49,,,0
+cp_039,Bari,ndwi_otsu,39.49,0.5,-38.99,2
+cp_039,Bari,canny_otsu,39.49,0.5,-38.99,2
+cp_039,Bari,reference_label,39.49,61.5,22.009999999999998,2
+cp_039,Bari,Sentinel-2 2019 Canny-Otsu,39.49,31.5,-7.990000000000002,2
+cp_039,Bari,Landsat 2018 Canny-Otsu (zone threshold),39.49,0.5,-38.99,2
+cp_040,Bari,unet,6.61,-2.5,-9.11,4
+cp_040,Bari,deeplabv3plus,6.61,,,0
+cp_040,Bari,ndwi_otsu,6.61,59.5,52.89,2
+cp_040,Bari,canny_otsu,6.61,28.5,21.89,2
+cp_040,Bari,reference_label,6.61,28.5,21.89,2
+cp_040,Bari,Sentinel-2 2019 Canny-Otsu,6.61,18.5,11.89,4
+cp_040,Bari,Landsat 2018 Canny-Otsu (zone threshold),6.61,28.5,21.89,2
+cp_041,Bari,unet,-39.7,66.5,106.2,1
+cp_041,Bari,deeplabv3plus,-39.7,-24.5,15.200000000000003,1
+cp_041,Bari,ndwi_otsu,-39.7,-24.5,15.200000000000003,3
+cp_041,Bari,canny_otsu,-39.7,-24.5,15.200000000000003,3
+cp_041,Bari,reference_label,-39.7,-24.5,15.200000000000003,3
+cp_041,Bari,Sentinel-2 2019 Canny-Otsu,-39.7,-24.5,15.200000000000003,3
+cp_041,Bari,Landsat 2018 Canny-Otsu (zone threshold),-39.7,-24.5,15.200000000000003,3
+cp_042,Bari,unet,2.66,73.5,70.84,4
+cp_042,Bari,deeplabv3plus,2.66,125.5,122.84,1
+cp_042,Bari,ndwi_otsu,2.66,21.5,18.84,1
+cp_042,Bari,canny_otsu,2.66,15.5,12.84,1
+cp_042,Bari,reference_label,2.66,21.5,18.84,1
+cp_042,Bari,Sentinel-2 2019 Canny-Otsu,2.66,3.5,0.8399999999999999,1
+cp_042,Bari,Landsat 2018 Canny-Otsu (zone threshold),2.66,15.5,12.84,1
+cp_043,Bari,unet,7.64,52.5,44.86,1
+cp_043,Bari,deeplabv3plus,7.64,52.5,44.86,1
+cp_043,Bari,ndwi_otsu,7.64,20.5,12.86,3
+cp_043,Bari,canny_otsu,7.64,20.5,12.86,3
+cp_043,Bari,reference_label,7.64,20.5,12.86,3
+cp_043,Bari,Sentinel-2 2019 Canny-Otsu,7.64,9.5,1.8600000000000003,3
+cp_043,Bari,Landsat 2018 Canny-Otsu (zone threshold),7.64,20.5,12.86,3
+cp_044,Bari,unet,13.97,73.5,59.53,1
+cp_044,Bari,deeplabv3plus,13.97,43.5,29.53,1
+cp_044,Bari,ndwi_otsu,13.97,43.5,29.53,1
+cp_044,Bari,canny_otsu,13.97,43.5,29.53,1
+cp_044,Bari,reference_label,13.97,43.5,29.53,1
+cp_044,Bari,Sentinel-2 2019 Canny-Otsu,13.97,22.5,8.53,1
+cp_044,Bari,Landsat 2018 Canny-Otsu (zone threshold),13.97,43.5,29.53,1
+cp_045,Bari,unet,66.33,62.5,-3.8299999999999983,1
+cp_045,Bari,deeplabv3plus,66.33,31.5,-34.83,1
+cp_045,Bari,ndwi_otsu,66.33,94.5,28.17,1
+cp_045,Bari,canny_otsu,66.33,94.5,28.17,1
+cp_045,Bari,reference_label,66.33,94.5,28.17,1
+cp_045,Bari,Sentinel-2 2019 Canny-Otsu,66.33,62.5,-3.8299999999999983,1
+cp_045,Bari,Landsat 2018 Canny-Otsu (zone threshold),66.33,94.5,28.17,1
+cp_046,Bari,unet,-9.28,16.5,25.78,1
+cp_046,Bari,deeplabv3plus,-9.28,47.5,56.78,1
+cp_046,Bari,ndwi_otsu,-9.28,16.5,25.78,1
+cp_046,Bari,canny_otsu,-9.28,16.5,25.78,1
+cp_046,Bari,reference_label,-9.28,16.5,25.78,1
+cp_046,Bari,Sentinel-2 2019 Canny-Otsu,-9.28,-9.5,-0.22000000000000064,1
+cp_046,Bari,Landsat 2018 Canny-Otsu (zone threshold),-9.28,16.5,25.78,1
+cp_047,Bari,unet,-36.96,8.5,45.46,1
+cp_047,Bari,deeplabv3plus,-36.96,-22.5,14.46,1
+cp_047,Bari,ndwi_otsu,-36.96,8.5,45.46,1
+cp_047,Bari,canny_otsu,-36.96,8.5,45.46,1
+cp_047,Bari,reference_label,-36.96,8.5,45.46,1
+cp_047,Bari,Sentinel-2 2019 Canny-Otsu,-36.96,-22.5,14.46,1
+cp_047,Bari,Landsat 2018 Canny-Otsu (zone threshold),-36.96,8.5,45.46,1
+cp_048,Bari,unet,-49.25,-10.5,38.75,1
+cp_048,Bari,deeplabv3plus,-49.25,-10.5,38.75,1
+cp_048,Bari,ndwi_otsu,-49.25,-18.5,30.75,1
+cp_048,Bari,canny_otsu,-49.25,-18.5,30.75,1
+cp_048,Bari,reference_label,-49.25,-18.5,30.75,1
+cp_048,Bari,Sentinel-2 2019 Canny-Otsu,-49.25,-41.5,7.75,1
+cp_048,Bari,Landsat 2018 Canny-Otsu (zone threshold),-49.25,-18.5,30.75,1
+cp_049,Bari,unet,18.29,19.5,1.2100000000000009,1
+cp_049,Bari,deeplabv3plus,18.29,19.5,1.2100000000000009,1
+cp_049,Bari,ndwi_otsu,18.29,54.5,36.21,1
+cp_049,Bari,canny_otsu,18.29,54.5,36.21,1
+cp_049,Bari,reference_label,18.29,54.5,36.21,1
+cp_049,Bari,Sentinel-2 2019 Canny-Otsu,18.29,19.5,1.2100000000000009,1
+cp_049,Bari,Landsat 2018 Canny-Otsu (zone threshold),18.29,54.5,36.21,1
+cp_050,Bari,unet,34.28,101.5,67.22,1
+cp_050,Bari,deeplabv3plus,34.28,121.5,87.22,1
+cp_050,Bari,ndwi_otsu,34.28,53.5,19.22,1
+cp_050,Bari,canny_otsu,34.28,53.5,19.22,1
+cp_050,Bari,reference_label,34.28,53.5,19.22,1
+cp_050,Bari,Sentinel-2 2019 Canny-Otsu,34.28,42.5,8.219999999999999,1
+cp_050,Bari,Landsat 2018 Canny-Otsu (zone threshold),34.28,53.5,19.22,1
+cp_051,Bari,unet,15.9,46.5,30.6,1
+cp_051,Bari,deeplabv3plus,15.9,46.5,30.6,1
+cp_051,Bari,ndwi_otsu,15.9,46.5,30.6,1
+cp_051,Bari,canny_otsu,15.9,46.5,30.6,1
+cp_051,Bari,reference_label,15.9,46.5,30.6,1
+cp_051,Bari,Sentinel-2 2019 Canny-Otsu,15.9,26.5,10.6,1
+cp_051,Bari,Landsat 2018 Canny-Otsu (zone threshold),15.9,46.5,30.6,1
+cp_052,Bari,unet,-18.72,40.5,59.22,1
+cp_052,Bari,deeplabv3plus,-18.72,10.5,29.22,1
+cp_052,Bari,ndwi_otsu,-18.72,40.5,59.22,1
+cp_052,Bari,canny_otsu,-18.72,10.5,29.22,1
+cp_052,Bari,reference_label,-18.72,10.5,29.22,1
+cp_052,Bari,Sentinel-2 2019 Canny-Otsu,-18.72,-20.5,-1.7800000000000011,3
+cp_052,Bari,Landsat 2018 Canny-Otsu (zone threshold),-18.72,10.5,29.22,1
+cp_053,Bari,unet,-18.94,17.5,36.44,1
+cp_053,Bari,deeplabv3plus,-18.94,-45.5,-26.56,1
+cp_053,Bari,ndwi_otsu,-18.94,17.5,36.44,1
+cp_053,Bari,canny_otsu,-18.94,17.5,36.44,1
+cp_053,Bari,reference_label,-18.94,17.5,36.44,1
+cp_053,Bari,Sentinel-2 2019 Canny-Otsu,-18.94,-14.5,4.440000000000001,1
+cp_053,Bari,Landsat 2018 Canny-Otsu (zone threshold),-18.94,17.5,36.44,1
+cp_054,Bari,unet,-71.32,-18.5,52.81999999999999,1
+cp_054,Bari,deeplabv3plus,-71.32,-85.5,-14.180000000000007,1
+cp_054,Bari,ndwi_otsu,-71.32,-52.5,18.819999999999993,1
+cp_054,Bari,canny_otsu,-71.32,-52.5,18.819999999999993,1
+cp_054,Bari,reference_label,-71.32,-52.5,18.819999999999993,1
+cp_054,Bari,Sentinel-2 2019 Canny-Otsu,-71.32,-74.5,-3.180000000000007,1
+cp_054,Bari,Landsat 2018 Canny-Otsu (zone threshold),-71.32,-52.5,18.819999999999993,1
+cp_055,Bari,unet,-6.81,51.5,58.31,1
+cp_055,Bari,deeplabv3plus,-6.81,1.5,8.309999999999999,1
+cp_055,Bari,ndwi_otsu,-6.81,32.5,39.31,1
+cp_055,Bari,canny_otsu,-6.81,32.5,39.31,1
+cp_055,Bari,reference_label,-6.81,32.5,39.31,1
+cp_055,Bari,Sentinel-2 2019 Canny-Otsu,-6.81,1.5,8.309999999999999,1
+cp_055,Bari,Landsat 2018 Canny-Otsu (zone threshold),-6.81,32.5,39.31,1
+cp_056,Bari,unet,2.32,61.5,59.18,1
+cp_056,Bari,deeplabv3plus,2.32,61.5,59.18,1
+cp_056,Bari,ndwi_otsu,2.32,61.5,59.18,1
+cp_056,Bari,canny_otsu,2.32,31.5,29.18,1
+cp_056,Bari,reference_label,2.32,61.5,59.18,1
+cp_056,Bari,Sentinel-2 2019 Canny-Otsu,2.32,1.5,-0.8199999999999998,1
+cp_056,Bari,Landsat 2018 Canny-Otsu (zone threshold),2.32,31.5,29.18,1
+cp_057,Bari,unet,-15.66,69.5,85.16,1
+cp_057,Bari,deeplabv3plus,-15.66,69.5,85.16,1
+cp_057,Bari,ndwi_otsu,-15.66,8.5,24.16,1
+cp_057,Bari,canny_otsu,-15.66,8.5,24.16,1
+cp_057,Bari,reference_label,-15.66,8.5,24.16,1
+cp_057,Bari,Sentinel-2 2019 Canny-Otsu,-15.66,-12.5,3.16,1
+cp_057,Bari,Landsat 2018 Canny-Otsu (zone threshold),-15.66,8.5,24.16,1
+cp_058,Mola di Bari,unet,-6.75,67.5,74.25,1
+cp_058,Mola di Bari,deeplabv3plus,-6.75,54.5,61.25,1
+cp_058,Mola di Bari,ndwi_otsu,-6.75,35.5,42.25,1
+cp_058,Mola di Bari,canny_otsu,-6.75,35.5,42.25,1
+cp_058,Mola di Bari,reference_label,-6.75,35.5,42.25,1
+cp_058,Mola di Bari,Sentinel-2 2019 Canny-Otsu,-6.75,4.5,11.25,1
+cp_058,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),-6.75,35.5,42.25,1
+cp_059,Mola di Bari,unet,86.63,154.5,67.87,1
+cp_059,Mola di Bari,deeplabv3plus,86.63,122.5,35.870000000000005,1
+cp_059,Mola di Bari,ndwi_otsu,86.63,137.5,50.870000000000005,1
+cp_059,Mola di Bari,canny_otsu,86.63,137.5,50.870000000000005,1
+cp_059,Mola di Bari,reference_label,86.63,137.5,50.870000000000005,1
+cp_059,Mola di Bari,Sentinel-2 2019 Canny-Otsu,86.63,122.5,35.870000000000005,1
+cp_059,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),86.63,137.5,50.870000000000005,1
+cp_060,Mola di Bari,unet,29.75,82.5,52.75,1
+cp_060,Mola di Bari,deeplabv3plus,29.75,49.5,19.75,1
+cp_060,Mola di Bari,ndwi_otsu,29.75,82.5,52.75,1
+cp_060,Mola di Bari,canny_otsu,29.75,82.5,52.75,1
+cp_060,Mola di Bari,reference_label,29.75,82.5,52.75,1
+cp_060,Mola di Bari,Sentinel-2 2019 Canny-Otsu,29.75,60.5,30.75,1
+cp_060,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),29.75,82.5,52.75,1
+cp_061,Mola di Bari,unet,29.61,130.5,100.89,1
+cp_061,Mola di Bari,deeplabv3plus,29.61,97.5,67.89,1
+cp_061,Mola di Bari,ndwi_otsu,29.61,64.5,34.89,1
+cp_061,Mola di Bari,canny_otsu,29.61,64.5,34.89,1
+cp_061,Mola di Bari,reference_label,29.61,64.5,34.89,1
+cp_061,Mola di Bari,Sentinel-2 2019 Canny-Otsu,29.61,31.5,1.8900000000000006,1
+cp_061,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),29.61,64.5,34.89,1
+cp_062,Mola di Bari,unet,-14.81,76.5,91.31,1
+cp_062,Mola di Bari,deeplabv3plus,-14.81,43.5,58.31,1
+cp_062,Mola di Bari,ndwi_otsu,-14.81,10.5,25.310000000000002,1
+cp_062,Mola di Bari,canny_otsu,-14.81,10.5,25.310000000000002,1
+cp_062,Mola di Bari,reference_label,-14.81,10.5,25.310000000000002,1
+cp_062,Mola di Bari,Sentinel-2 2019 Canny-Otsu,-14.81,-11.5,3.3100000000000005,1
+cp_062,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),-14.81,10.5,25.310000000000002,1
+cp_063,Mola di Bari,unet,-17.0,54.5,71.5,1
+cp_063,Mola di Bari,deeplabv3plus,-17.0,54.5,71.5,1
+cp_063,Mola di Bari,ndwi_otsu,-17.0,22.5,39.5,1
+cp_063,Mola di Bari,canny_otsu,-17.0,22.5,39.5,1
+cp_063,Mola di Bari,reference_label,-17.0,22.5,39.5,1
+cp_063,Mola di Bari,Sentinel-2 2019 Canny-Otsu,-17.0,-6.5,10.5,1
+cp_063,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),-17.0,22.5,39.5,1
+cp_064,Mola di Bari,unet,5.55,,,0
+cp_064,Mola di Bari,deeplabv3plus,5.55,162.5,156.95,1
+cp_064,Mola di Bari,ndwi_otsu,5.55,122.5,116.95,3
+cp_064,Mola di Bari,canny_otsu,5.55,122.5,116.95,3
+cp_064,Mola di Bari,reference_label,5.55,81.5,75.95,5
+cp_064,Mola di Bari,Sentinel-2 2019 Canny-Otsu,5.55,71.5,65.95,1
+cp_064,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),5.55,122.5,116.95,3
+cp_065,Mola di Bari,unet,-6.45,69.5,75.95,1
+cp_065,Mola di Bari,deeplabv3plus,-6.45,69.5,75.95,1
+cp_065,Mola di Bari,ndwi_otsu,-6.45,33.5,39.95,1
+cp_065,Mola di Bari,canny_otsu,-6.45,33.5,39.95,1
+cp_065,Mola di Bari,reference_label,-6.45,33.5,39.95,1
+cp_065,Mola di Bari,Sentinel-2 2019 Canny-Otsu,-6.45,-1.5,4.95,1
+cp_065,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),-6.45,33.5,39.95,1
+cp_066,Mola di Bari,unet,-44.88,49.5,94.38,1
+cp_066,Mola di Bari,deeplabv3plus,-44.88,49.5,94.38,1
+cp_066,Mola di Bari,ndwi_otsu,-44.88,13.5,58.38,1
+cp_066,Mola di Bari,canny_otsu,-44.88,13.5,58.38,1
+cp_066,Mola di Bari,reference_label,-44.88,13.5,58.38,1
+cp_066,Mola di Bari,Sentinel-2 2019 Canny-Otsu,-44.88,-45.5,-0.6199999999999974,5
+cp_066,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),-44.88,13.5,58.38,1
+cp_067,Mola di Bari,unet,25.94,46.5,20.56,1
+cp_067,Mola di Bari,deeplabv3plus,25.94,74.5,48.56,1
+cp_067,Mola di Bari,ndwi_otsu,25.94,74.5,48.56,1
+cp_067,Mola di Bari,canny_otsu,25.94,46.5,20.56,1
+cp_067,Mola di Bari,reference_label,25.94,74.5,48.56,1
+cp_067,Mola di Bari,Sentinel-2 2019 Canny-Otsu,25.94,46.5,20.56,1
+cp_067,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),25.94,46.5,20.56,1
+cp_068,Mola di Bari,unet,-76.13,62.5,138.63,1
+cp_068,Mola di Bari,deeplabv3plus,-76.13,87.5,163.63,1
+cp_068,Mola di Bari,ndwi_otsu,-76.13,19.5,95.63,1
+cp_068,Mola di Bari,canny_otsu,-76.13,19.5,95.63,1
+cp_068,Mola di Bari,reference_label,-76.13,19.5,95.63,1
+cp_068,Mola di Bari,Sentinel-2 2019 Canny-Otsu,-76.13,-71.5,4.6299999999999955,5
+cp_068,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),-76.13,19.5,95.63,1
+cp_069,Mola di Bari,unet,-4.1,66.5,70.6,1
+cp_069,Mola di Bari,deeplabv3plus,-4.1,66.5,70.6,1
+cp_069,Mola di Bari,ndwi_otsu,-4.1,32.5,36.6,1
+cp_069,Mola di Bari,canny_otsu,-4.1,32.5,36.6,1
+cp_069,Mola di Bari,reference_label,-4.1,32.5,36.6,1
+cp_069,Mola di Bari,Sentinel-2 2019 Canny-Otsu,-4.1,32.5,36.6,1
+cp_069,Mola di Bari,Landsat 2018 Canny-Otsu (zone threshold),-4.1,32.5,36.6,1
+cp_070,Polignano a Mare,unet,19.33,102.5,83.17,1
+cp_070,Polignano a Mare,deeplabv3plus,19.33,102.5,83.17,1
+cp_070,Polignano a Mare,ndwi_otsu,19.33,70.5,51.17,1
+cp_070,Polignano a Mare,canny_otsu,19.33,70.5,51.17,1
+cp_070,Polignano a Mare,reference_label,19.33,70.5,51.17,1
+cp_070,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,19.33,37.5,18.17,1
+cp_070,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),19.33,70.5,51.17,1
+cp_071,Polignano a Mare,unet,-3.12,62.5,65.62,1
+cp_071,Polignano a Mare,deeplabv3plus,-3.12,93.5,96.62,1
+cp_071,Polignano a Mare,ndwi_otsu,-3.12,62.5,65.62,1
+cp_071,Polignano a Mare,canny_otsu,-3.12,30.5,33.62,1
+cp_071,Polignano a Mare,reference_label,-3.12,62.5,65.62,1
+cp_071,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,-3.12,30.5,33.62,1
+cp_071,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),-3.12,30.5,33.62,1
+cp_072,Polignano a Mare,unet,-98.87,19.5,118.37,1
+cp_072,Polignano a Mare,deeplabv3plus,-98.87,50.5,149.37,1
+cp_072,Polignano a Mare,ndwi_otsu,-98.87,-43.5,55.370000000000005,1
+cp_072,Polignano a Mare,canny_otsu,-98.87,-43.5,55.370000000000005,1
+cp_072,Polignano a Mare,reference_label,-98.87,-43.5,55.370000000000005,1
+cp_072,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,-98.87,-54.5,44.370000000000005,1
+cp_072,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),-98.87,-43.5,55.370000000000005,1
+cp_073,Polignano a Mare,unet,-64.78,71.5,136.28,1
+cp_073,Polignano a Mare,deeplabv3plus,-64.78,-11.5,53.28,1
+cp_073,Polignano a Mare,ndwi_otsu,-64.78,-44.5,20.28,3
+cp_073,Polignano a Mare,canny_otsu,-64.78,-44.5,20.28,1
+cp_073,Polignano a Mare,reference_label,-64.78,-44.5,20.28,3
+cp_073,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,-64.78,-44.5,20.28,3
+cp_073,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),-64.78,-44.5,20.28,1
+cp_074,Polignano a Mare,unet,-115.26,11.5,126.76,1
+cp_074,Polignano a Mare,deeplabv3plus,-115.26,-14.5,100.76,1
+cp_074,Polignano a Mare,ndwi_otsu,-115.26,-53.5,61.760000000000005,1
+cp_074,Polignano a Mare,canny_otsu,-115.26,-80.5,34.760000000000005,1
+cp_074,Polignano a Mare,reference_label,-115.26,-53.5,61.760000000000005,1
+cp_074,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,-115.26,-93.5,21.760000000000005,1
+cp_074,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),-115.26,-80.5,34.760000000000005,1
+cp_075,Polignano a Mare,unet,-18.4,17.5,35.9,1
+cp_075,Polignano a Mare,deeplabv3plus,-18.4,17.5,35.9,1
+cp_075,Polignano a Mare,ndwi_otsu,-18.4,27.5,45.9,1
+cp_075,Polignano a Mare,canny_otsu,-18.4,27.5,45.9,1
+cp_075,Polignano a Mare,reference_label,-18.4,27.5,45.9,1
+cp_075,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,-18.4,17.5,35.9,1
+cp_075,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),-18.4,27.5,45.9,1
+cp_076,Polignano a Mare,unet,-65.04,17.5,82.54,1
+cp_076,Polignano a Mare,deeplabv3plus,-65.04,-19.5,45.540000000000006,1
+cp_076,Polignano a Mare,ndwi_otsu,-65.04,17.5,82.54,3
+cp_076,Polignano a Mare,canny_otsu,-65.04,17.5,82.54,3
+cp_076,Polignano a Mare,reference_label,-65.04,17.5,82.54,1
+cp_076,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,-65.04,-42.5,22.540000000000006,3
+cp_076,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),-65.04,17.5,82.54,3
+cp_077,Polignano a Mare,unet,-35.73,88.5,124.22999999999999,5
+cp_077,Polignano a Mare,deeplabv3plus,-35.73,166.5,202.23,1
+cp_077,Polignano a Mare,ndwi_otsu,-35.73,-9.5,26.229999999999997,2
+cp_077,Polignano a Mare,canny_otsu,-35.73,-9.5,26.229999999999997,2
+cp_077,Polignano a Mare,reference_label,-35.73,-9.5,26.229999999999997,2
+cp_077,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,-35.73,-23.5,12.229999999999997,3
+cp_077,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),-35.73,-9.5,26.229999999999997,2
+cp_078,Polignano a Mare,unet,47.71,105.5,57.79,1
+cp_078,Polignano a Mare,deeplabv3plus,47.71,136.5,88.78999999999999,1
+cp_078,Polignano a Mare,ndwi_otsu,47.71,200.5,152.79,1
+cp_078,Polignano a Mare,canny_otsu,47.71,105.5,57.79,3
+cp_078,Polignano a Mare,reference_label,47.71,73.5,25.79,1
+cp_078,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,47.71,51.5,3.789999999999999,1
+cp_078,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),47.71,105.5,57.79,3
+cp_079,Polignano a Mare,unet,-43.68,-13.5,30.18,1
+cp_079,Polignano a Mare,deeplabv3plus,-43.68,81.5,125.18,1
+cp_079,Polignano a Mare,ndwi_otsu,-43.68,113.5,157.18,1
+cp_079,Polignano a Mare,canny_otsu,-43.68,-13.5,30.18,5
+cp_079,Polignano a Mare,reference_label,-43.68,-13.5,30.18,1
+cp_079,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,-43.68,-34.5,9.18,1
+cp_079,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),-43.68,-13.5,30.18,5
+cp_080,Polignano a Mare,unet,-80.01,-41.5,38.510000000000005,1
+cp_080,Polignano a Mare,deeplabv3plus,-80.01,-9.5,70.51,1
+cp_080,Polignano a Mare,ndwi_otsu,-80.01,-41.5,38.510000000000005,1
+cp_080,Polignano a Mare,canny_otsu,-80.01,-41.5,38.510000000000005,1
+cp_080,Polignano a Mare,reference_label,-80.01,-41.5,38.510000000000005,1
+cp_080,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,-80.01,-72.5,7.510000000000005,1
+cp_080,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),-80.01,-41.5,38.510000000000005,1
+cp_081,Polignano a Mare,unet,34.17,86.5,52.33,1
+cp_081,Polignano a Mare,deeplabv3plus,34.17,114.5,80.33,1
+cp_081,Polignano a Mare,ndwi_otsu,34.17,44.5,10.329999999999998,3
+cp_081,Polignano a Mare,canny_otsu,34.17,44.5,10.329999999999998,1
+cp_081,Polignano a Mare,reference_label,34.17,44.5,10.329999999999998,1
+cp_081,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,34.17,43.5,9.329999999999998,1
+cp_081,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),34.17,44.5,10.329999999999998,1
+cp_082,Polignano a Mare,unet,133.43,162.5,29.069999999999993,1
+cp_082,Polignano a Mare,deeplabv3plus,133.43,153.5,20.069999999999993,1
+cp_082,Polignano a Mare,ndwi_otsu,133.43,187.5,54.06999999999999,1
+cp_082,Polignano a Mare,canny_otsu,133.43,187.5,54.06999999999999,1
+cp_082,Polignano a Mare,reference_label,133.43,187.5,54.06999999999999,1
+cp_082,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,133.43,141.5,8.069999999999993,1
+cp_082,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),133.43,187.5,54.06999999999999,1
+cp_083,Polignano a Mare,unet,72.03,184.5,112.47,1
+cp_083,Polignano a Mare,deeplabv3plus,72.03,,,0
+cp_083,Polignano a Mare,ndwi_otsu,72.03,123.5,51.47,1
+cp_083,Polignano a Mare,canny_otsu,72.03,61.5,-10.530000000000001,3
+cp_083,Polignano a Mare,reference_label,72.03,61.5,-10.530000000000001,3
+cp_083,Polignano a Mare,Sentinel-2 2019 Canny-Otsu,72.03,82.5,10.469999999999999,1
+cp_083,Polignano a Mare,Landsat 2018 Canny-Otsu (zone threshold),72.03,61.5,-10.530000000000001,3
+cp_084,Monopoli,unet,-10.55,75.5,86.05,1
+cp_084,Monopoli,deeplabv3plus,-10.55,67.5,78.05,1
+cp_084,Monopoli,ndwi_otsu,-10.55,67.5,78.05,1
+cp_084,Monopoli,canny_otsu,-10.55,41.5,52.05,1
+cp_084,Monopoli,reference_label,-10.55,41.5,52.05,1
+cp_084,Monopoli,Sentinel-2 2019 Canny-Otsu,-10.55,24.5,35.05,3
+cp_084,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),-10.55,41.5,52.05,1
+cp_085,Monopoli,unet,-0.38,37.5,37.88,1
+cp_085,Monopoli,deeplabv3plus,-0.38,-23.5,-23.12,1
+cp_085,Monopoli,ndwi_otsu,-0.38,37.5,37.88,1
+cp_085,Monopoli,canny_otsu,-0.38,37.5,37.88,1
+cp_085,Monopoli,reference_label,-0.38,37.5,37.88,1
+cp_085,Monopoli,Sentinel-2 2019 Canny-Otsu,-0.38,17.5,17.88,1
+cp_085,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),-0.38,37.5,37.88,1
+cp_086,Monopoli,unet,6.3,45.5,39.2,1
+cp_086,Monopoli,deeplabv3plus,6.3,0.5,-5.8,1
+cp_086,Monopoli,ndwi_otsu,6.3,22.5,16.2,1
+cp_086,Monopoli,canny_otsu,6.3,22.5,16.2,1
+cp_086,Monopoli,reference_label,6.3,22.5,16.2,1
+cp_086,Monopoli,Sentinel-2 2019 Canny-Otsu,6.3,22.5,16.2,1
+cp_086,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),6.3,22.5,16.2,1
+cp_087,Monopoli,unet,7.24,127.5,120.26,1
+cp_087,Monopoli,deeplabv3plus,7.24,127.5,120.26,1
+cp_087,Monopoli,ndwi_otsu,7.24,18.5,11.26,1
+cp_087,Monopoli,canny_otsu,7.24,18.5,11.26,1
+cp_087,Monopoli,reference_label,7.24,18.5,11.26,1
+cp_087,Monopoli,Sentinel-2 2019 Canny-Otsu,7.24,18.5,11.26,1
+cp_087,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),7.24,18.5,11.26,1
+cp_088,Monopoli,unet,-122.34,-19.5,102.84,1
+cp_088,Monopoli,deeplabv3plus,-122.34,13.5,135.84,1
+cp_088,Monopoli,ndwi_otsu,-122.34,-53.5,68.84,1
+cp_088,Monopoli,canny_otsu,-122.34,-53.5,68.84,1
+cp_088,Monopoli,reference_label,-122.34,-53.5,68.84,1
+cp_088,Monopoli,Sentinel-2 2019 Canny-Otsu,-122.34,-120.5,1.8400000000000034,3
+cp_088,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),-122.34,-53.5,68.84,1
+cp_089,Monopoli,unet,-20.23,53.5,73.73,1
+cp_089,Monopoli,deeplabv3plus,-20.23,50.5,70.73,1
+cp_089,Monopoli,ndwi_otsu,-20.23,20.5,40.730000000000004,3
+cp_089,Monopoli,canny_otsu,-20.23,20.5,40.730000000000004,3
+cp_089,Monopoli,reference_label,-20.23,-12.5,7.73,3
+cp_089,Monopoli,Sentinel-2 2019 Canny-Otsu,-20.23,-1.5,18.73,5
+cp_089,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),-20.23,20.5,40.730000000000004,3
+cp_090,Monopoli,unet,-136.27,-7.5,128.77,1
+cp_090,Monopoli,deeplabv3plus,-136.27,-7.5,128.77,1
+cp_090,Monopoli,ndwi_otsu,-136.27,-51.5,84.77000000000001,1
+cp_090,Monopoli,canny_otsu,-136.27,-95.5,40.77000000000001,3
+cp_090,Monopoli,reference_label,-136.27,-51.5,84.77000000000001,1
+cp_090,Monopoli,Sentinel-2 2019 Canny-Otsu,-136.27,-131.5,4.77000000000001,1
+cp_090,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),-136.27,-95.5,40.77000000000001,3
+cp_091,Monopoli,unet,111.9,201.5,89.6,1
+cp_091,Monopoli,deeplabv3plus,111.9,157.5,45.599999999999994,1
+cp_091,Monopoli,ndwi_otsu,111.9,157.5,45.599999999999994,1
+cp_091,Monopoli,canny_otsu,111.9,157.5,45.599999999999994,1
+cp_091,Monopoli,reference_label,111.9,157.5,45.599999999999994,1
+cp_091,Monopoli,Sentinel-2 2019 Canny-Otsu,111.9,127.5,15.599999999999994,1
+cp_091,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),111.9,157.5,45.599999999999994,1
+cp_092,Monopoli,unet,-6.86,52.5,59.36,1
+cp_092,Monopoli,deeplabv3plus,-6.86,17.5,24.36,1
+cp_092,Monopoli,ndwi_otsu,-6.86,17.5,24.36,1
+cp_092,Monopoli,canny_otsu,-6.86,17.5,24.36,1
+cp_092,Monopoli,reference_label,-6.86,17.5,24.36,1
+cp_092,Monopoli,Sentinel-2 2019 Canny-Otsu,-6.86,-5.5,1.3600000000000003,1
+cp_092,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),-6.86,17.5,24.36,1
+cp_093,Monopoli,unet,-4.01,86.5,90.51,1
+cp_093,Monopoli,deeplabv3plus,-4.01,46.5,50.51,1
+cp_093,Monopoli,ndwi_otsu,-4.01,13.5,17.509999999999998,1
+cp_093,Monopoli,canny_otsu,-4.01,13.5,17.509999999999998,1
+cp_093,Monopoli,reference_label,-4.01,13.5,17.509999999999998,1
+cp_093,Monopoli,Sentinel-2 2019 Canny-Otsu,-4.01,11.5,15.51,1
+cp_093,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),-4.01,13.5,17.509999999999998,1
+cp_094,Monopoli,unet,-57.25,68.5,125.75,1
+cp_094,Monopoli,deeplabv3plus,-57.25,23.5,80.75,1
+cp_094,Monopoli,ndwi_otsu,-57.25,-37.5,19.75,3
+cp_094,Monopoli,canny_otsu,-57.25,-37.5,19.75,1
+cp_094,Monopoli,reference_label,-57.25,-37.5,19.75,1
+cp_094,Monopoli,Sentinel-2 2019 Canny-Otsu,-57.25,-49.5,7.75,1
+cp_094,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),-57.25,-37.5,19.75,1
+cp_095,Monopoli,unet,46.48,116.5,70.02000000000001,1
+cp_095,Monopoli,deeplabv3plus,46.48,47.5,1.0200000000000031,1
+cp_095,Monopoli,ndwi_otsu,46.48,47.5,1.0200000000000031,1
+cp_095,Monopoli,canny_otsu,46.48,47.5,1.0200000000000031,1
+cp_095,Monopoli,reference_label,46.48,47.5,1.0200000000000031,1
+cp_095,Monopoli,Sentinel-2 2019 Canny-Otsu,46.48,59.5,13.020000000000003,1
+cp_095,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),46.48,47.5,1.0200000000000031,1
+cp_096,Monopoli,unet,-21.31,126.5,147.81,1
+cp_096,Monopoli,deeplabv3plus,-21.31,73.5,94.81,1
+cp_096,Monopoli,ndwi_otsu,-21.31,20.5,41.81,1
+cp_096,Monopoli,canny_otsu,-21.31,20.5,41.81,1
+cp_096,Monopoli,reference_label,-21.31,20.5,41.81,1
+cp_096,Monopoli,Sentinel-2 2019 Canny-Otsu,-21.31,-3.5,17.81,1
+cp_096,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),-21.31,20.5,41.81,1
+cp_097,Monopoli,unet,-21.29,62.5,83.78999999999999,1
+cp_097,Monopoli,deeplabv3plus,-21.29,-6.5,14.79,1
+cp_097,Monopoli,ndwi_otsu,-21.29,-6.5,14.79,1
+cp_097,Monopoli,canny_otsu,-21.29,-6.5,14.79,1
+cp_097,Monopoli,reference_label,-21.29,-6.5,14.79,1
+cp_097,Monopoli,Sentinel-2 2019 Canny-Otsu,-21.29,-17.5,3.789999999999999,1
+cp_097,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),-21.29,-6.5,14.79,1
+cp_098,Monopoli,unet,-23.69,42.5,66.19,1
+cp_098,Monopoli,deeplabv3plus,-23.69,10.5,34.19,1
+cp_098,Monopoli,ndwi_otsu,-23.69,-20.5,3.1900000000000013,1
+cp_098,Monopoli,canny_otsu,-23.69,-20.5,3.1900000000000013,1
+cp_098,Monopoli,reference_label,-23.69,-20.5,3.1900000000000013,1
+cp_098,Monopoli,Sentinel-2 2019 Canny-Otsu,-23.69,-20.5,3.1900000000000013,1
+cp_098,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),-23.69,-20.5,3.1900000000000013,1
+cp_099,Monopoli,unet,16.17,115.5,99.33,1
+cp_099,Monopoli,deeplabv3plus,16.17,55.5,39.33,1
+cp_099,Monopoli,ndwi_otsu,16.17,23.5,7.329999999999998,1
+cp_099,Monopoli,canny_otsu,16.17,23.5,7.329999999999998,1
+cp_099,Monopoli,reference_label,16.17,23.5,7.329999999999998,1
+cp_099,Monopoli,Sentinel-2 2019 Canny-Otsu,16.17,22.5,6.329999999999998,1
+cp_099,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),16.17,23.5,7.329999999999998,1
+cp_100,Monopoli,unet,21.79,57.5,35.71,1
+cp_100,Monopoli,deeplabv3plus,21.79,22.5,0.7100000000000009,1
+cp_100,Monopoli,ndwi_otsu,21.79,57.5,35.71,1
+cp_100,Monopoli,canny_otsu,21.79,57.5,35.71,1
+cp_100,Monopoli,reference_label,21.79,57.5,35.71,1
+cp_100,Monopoli,Sentinel-2 2019 Canny-Otsu,21.79,22.5,0.7100000000000009,1
+cp_100,Monopoli,Landsat 2018 Canny-Otsu (zone threshold),21.79,57.5,35.71,1

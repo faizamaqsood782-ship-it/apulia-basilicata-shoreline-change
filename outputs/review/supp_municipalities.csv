@@ -1,0 +1,149 @@
+sector,municipality,series,n,mean_LRR,ero,acc
+Foggia,Chieuti,Landsat 5/7 1990-2009,70,0.07,1.43,1.43
+Foggia,Serracapriola,Landsat 5/7 1990-2009,73,-1.81,32.88,0.0
+Foggia,Lesina,Landsat 5/7 1990-2009,243,0.38,2.06,4.53
+Foggia,San Nicandro Garganico,Landsat 5/7 1990-2009,47,-0.02,0.0,0.0
+Foggia,Cagnano Varano,Landsat 5/7 1990-2009,64,0.11,1.56,0.0
+Foggia,Ischitella,Landsat 5/7 1990-2009,69,0.52,0.0,5.8
+Foggia,Rodi Garganico,Landsat 5/7 1990-2009,86,0.39,0.0,9.3
+Foggia,Vico del Gargano,Landsat 5/7 1990-2009,45,-0.05,0.0,0.0
+Foggia,Peschici,Landsat 5/7 1990-2009,99,0.12,0.0,1.01
+Foggia,Vieste,Landsat 5/7 1990-2009,239,0.17,0.0,3.77
+Foggia,Mattinata,Landsat 5/7 1990-2009,152,-0.03,0.66,0.0
+Foggia,Monte Sant'Angelo,Landsat 5/7 1990-2009,93,0.11,0.0,0.0
+Foggia,Manfredonia,Landsat 5/7 1990-2009,141,-0.22,4.26,1.42
+Foggia,Zapponeta,Landsat 5/7 1990-2009,109,-0.5,5.5,0.0
+Foggia,Chieuti,Sentinel-2 2016-2024,70,-0.3,11.43,2.86
+Foggia,Serracapriola,Sentinel-2 2016-2024,69,-1.47,44.93,0.0
+Foggia,Lesina,Sentinel-2 2016-2024,234,0.23,5.98,11.97
+Foggia,San Nicandro Garganico,Sentinel-2 2016-2024,47,-0.15,4.26,0.0
+Foggia,Cagnano Varano,Sentinel-2 2016-2024,51,0.1,3.92,9.8
+Foggia,Ischitella,Sentinel-2 2016-2024,61,0.19,4.92,8.2
+Foggia,Rodi Garganico,Sentinel-2 2016-2024,81,-0.01,9.88,9.88
+Foggia,Vico del Gargano,Sentinel-2 2016-2024,45,0.29,0.0,11.11
+Foggia,Peschici,Sentinel-2 2016-2024,92,-0.11,1.09,0.0
+Foggia,Vieste,Sentinel-2 2016-2024,226,0.16,4.87,11.5
+Foggia,Mattinata,Sentinel-2 2016-2024,139,0.12,3.6,5.76
+Foggia,Monte Sant'Angelo,Sentinel-2 2016-2024,90,0.03,5.56,3.33
+Foggia,Manfredonia,Sentinel-2 2016-2024,117,-0.28,18.8,12.82
+Foggia,Zapponeta,Sentinel-2 2016-2024,93,-0.41,16.13,0.0
+BAT,Margherita di Savoia,Landsat 5/7 1990-2009,157,0.14,10.83,19.11
+BAT,Barletta,Landsat 5/7 1990-2009,129,-0.55,15.5,0.78
+BAT,Trani,Landsat 5/7 1990-2009,94,0.33,0.0,3.19
+BAT,Bisceglie,Landsat 5/7 1990-2009,73,0.37,0.0,0.0
+BAT,Margherita di Savoia,Sentinel-2 2016-2024,110,-0.42,17.27,3.64
+BAT,Barletta,Sentinel-2 2016-2024,108,0.07,14.81,20.37
+BAT,Trani,Sentinel-2 2016-2024,86,-0.19,6.98,2.33
+BAT,Bisceglie,Sentinel-2 2016-2024,71,-0.23,4.23,0.0
+Bari,Molfetta,Landsat 5/7 1990-2009,64,-0.07,3.12,0.0
+Bari,Giovinazzo,Landsat 5/7 1990-2009,75,-0.0,0.0,0.0
+Bari,Bari,Landsat 5/7 1990-2009,236,0.04,0.85,0.0
+Bari,Mola di Bari,Landsat 5/7 1990-2009,104,-0.27,0.96,0.0
+Bari,Polignano a Mare,Landsat 5/7 1990-2009,118,-0.23,0.0,0.0
+Bari,Monopoli,Landsat 5/7 1990-2009,128,-0.04,0.0,0.0
+Bari,Molfetta,Sentinel-2 2016-2024,64,-0.31,3.12,0.0
+Bari,Giovinazzo,Sentinel-2 2016-2024,75,-0.19,1.33,0.0
+Bari,Bari,Sentinel-2 2016-2024,210,-0.01,1.9,0.0
+Bari,Mola di Bari,Sentinel-2 2016-2024,93,-0.15,2.15,0.0
+Bari,Polignano a Mare,Sentinel-2 2016-2024,108,-0.12,2.78,0.93
+Bari,Monopoli,Sentinel-2 2016-2024,119,0.06,0.0,0.84
+Brindisi,Fasano,Landsat 5/7 1990-2009,132,-0.23,0.76,0.0
+Brindisi,Ostuni,Landsat 5/7 1990-2009,137,-0.35,0.0,0.0
+Brindisi,Carovigno,Landsat 5/7 1990-2009,121,-0.28,0.83,0.0
+Brindisi,Brindisi,Landsat 5/7 1990-2009,234,-0.47,2.56,0.0
+Brindisi,San Pietro Vernotico,Landsat 5/7 1990-2009,28,0.32,0.0,7.14
+Brindisi,Torchiarolo,Landsat 5/7 1990-2009,37,-0.07,2.7,0.0
+Brindisi,Fasano,Sentinel-2 2016-2024,119,0.02,0.84,1.68
+Brindisi,Ostuni,Sentinel-2 2016-2024,124,-0.08,2.42,0.0
+Brindisi,Carovigno,Sentinel-2 2016-2024,110,0.11,0.91,0.0
+Brindisi,Brindisi,Sentinel-2 2016-2024,218,-0.02,3.21,1.83
+Brindisi,San Pietro Vernotico,Sentinel-2 2016-2024,21,-0.56,9.52,0.0
+Brindisi,Torchiarolo,Sentinel-2 2016-2024,34,-0.22,17.65,0.0
+Lecce,Squinzano,Landsat 5/7 1990-2009,33,-0.18,0.0,0.0
+Lecce,Trepuzzi,Landsat 5/7 1990-2009,17,-0.41,11.76,0.0
+Lecce,Lecce,Landsat 5/7 1990-2009,203,-0.33,1.97,0.0
+Lecce,Vernole,Landsat 5/7 1990-2009,83,-0.28,1.2,0.0
+Lecce,Melendugno,Landsat 5/7 1990-2009,100,-0.18,1.0,0.0
+Lecce,Otranto,Landsat 5/7 1990-2009,234,-0.15,1.28,0.0
+Lecce,Santa Cesarea Terme,Landsat 5/7 1990-2009,84,0.15,0.0,0.0
+Lecce,Castro,Landsat 5/7 1990-2009,36,0.76,0.0,19.44
+Lecce,Diso,Landsat 5/7 1990-2009,21,0.33,0.0,0.0
+Lecce,Andrano,Landsat 5/7 1990-2009,15,0.55,0.0,0.0
+Lecce,Tricase,Landsat 5/7 1990-2009,61,0.35,0.0,4.92
+Lecce,Tiggiano,Landsat 5/7 1990-2009,9,0.51,0.0,0.0
+Lecce,Corsano,Landsat 5/7 1990-2009,38,0.28,0.0,0.0
+Lecce,Alessano,Landsat 5/7 1990-2009,10,0.51,0.0,10.0
+Lecce,Gagliano del Capo,Landsat 5/7 1990-2009,88,0.66,0.0,1.14
+Lecce,Castrignano del Capo,Landsat 5/7 1990-2009,58,0.16,0.0,0.0
+Lecce,PatÃ¹,Landsat 5/7 1990-2009,34,-0.01,0.0,0.0
+Lecce,Morciano di Leuca,Landsat 5/7 1990-2009,17,-0.06,0.0,0.0
+Lecce,Salve,Landsat 5/7 1990-2009,68,-0.25,0.0,0.0
+Lecce,Ugento,Landsat 5/7 1990-2009,102,-0.39,9.8,2.94
+Lecce,Alliste,Landsat 5/7 1990-2009,56,0.04,0.0,0.0
+Lecce,Racale,Landsat 5/7 1990-2009,36,-0.24,0.0,0.0
+Lecce,Taviano,Landsat 5/7 1990-2009,14,-0.01,0.0,0.0
+Lecce,Gallipoli,Landsat 5/7 1990-2009,137,-0.1,0.73,0.0
+Lecce,Galatone,Landsat 5/7 1990-2009,4,0.41,0.0,0.0
+Lecce,NardÃ²,Landsat 5/7 1990-2009,155,0.04,0.0,0.0
+Lecce,Porto Cesareo,Landsat 5/7 1990-2009,121,-0.14,0.0,0.83
+Lecce,Squinzano,Sentinel-2 2016-2024,32,-0.25,6.25,0.0
+Lecce,Trepuzzi,Sentinel-2 2016-2024,17,-0.41,29.41,0.0
+Lecce,Lecce,Sentinel-2 2016-2024,193,-0.35,12.44,1.55
+Lecce,Vernole,Sentinel-2 2016-2024,82,-0.79,37.8,0.0
+Lecce,Melendugno,Sentinel-2 2016-2024,98,-0.22,7.14,1.02
+Lecce,Otranto,Sentinel-2 2016-2024,229,-0.22,10.48,2.18
+Lecce,Santa Cesarea Terme,Sentinel-2 2016-2024,80,0.0,0.0,0.0
+Lecce,Castro,Sentinel-2 2016-2024,34,-0.01,0.0,0.0
+Lecce,Diso,Sentinel-2 2016-2024,21,-0.1,4.76,0.0
+Lecce,Andrano,Sentinel-2 2016-2024,13,-0.18,7.69,0.0
+Lecce,Tricase,Sentinel-2 2016-2024,59,-0.08,5.08,0.0
+Lecce,Tiggiano,Sentinel-2 2016-2024,9,0.08,0.0,0.0
+Lecce,Corsano,Sentinel-2 2016-2024,38,0.01,0.0,2.63
+Lecce,Alessano,Sentinel-2 2016-2024,9,0.09,0.0,0.0
+Lecce,Gagliano del Capo,Sentinel-2 2016-2024,88,0.05,0.0,1.14
+Lecce,Castrignano del Capo,Sentinel-2 2016-2024,54,-0.09,3.7,0.0
+Lecce,PatÃ¹,Sentinel-2 2016-2024,34,-0.12,0.0,0.0
+Lecce,Morciano di Leuca,Sentinel-2 2016-2024,17,-0.11,0.0,0.0
+Lecce,Salve,Sentinel-2 2016-2024,68,-0.38,17.65,1.47
+Lecce,Ugento,Sentinel-2 2016-2024,104,-0.72,21.15,0.0
+Lecce,Alliste,Sentinel-2 2016-2024,56,-0.03,1.79,0.0
+Lecce,Racale,Sentinel-2 2016-2024,35,-0.09,0.0,0.0
+Lecce,Taviano,Sentinel-2 2016-2024,14,-0.0,0.0,0.0
+Lecce,Gallipoli,Sentinel-2 2016-2024,131,-0.21,5.34,0.0
+Lecce,Galatone,Sentinel-2 2016-2024,3,0.09,0.0,0.0
+Lecce,NardÃ²,Sentinel-2 2016-2024,146,-0.14,10.27,2.05
+Lecce,Porto Cesareo,Sentinel-2 2016-2024,116,-0.24,6.9,0.0
+Taranto,Manduria,Landsat 5/7 1990-2009,125,-0.16,0.0,2.4
+Taranto,Maruggio,Landsat 5/7 1990-2009,106,-0.13,0.0,0.0
+Taranto,Torricella,Landsat 5/7 1990-2009,24,-0.26,0.0,0.0
+Taranto,Lizzano,Landsat 5/7 1990-2009,39,-0.28,0.0,0.0
+Taranto,Taranto,Landsat 5/7 1990-2009,243,0.12,0.0,0.82
+Taranto,Pulsano,Landsat 5/7 1990-2009,51,-0.12,0.0,0.0
+Taranto,Leporano,Landsat 5/7 1990-2009,42,-0.08,2.38,0.0
+Taranto,Massafra,Landsat 5/7 1990-2009,51,-0.17,1.96,0.0
+Taranto,Palagiano,Landsat 5/7 1990-2009,61,-0.12,0.0,0.0
+Taranto,Castellaneta,Landsat 5/7 1990-2009,89,-0.05,0.0,0.0
+Taranto,Ginosa,Landsat 5/7 1990-2009,52,0.13,0.0,1.92
+Taranto,Manduria,Sentinel-2 2016-2024,124,0.09,1.61,2.42
+Taranto,Maruggio,Sentinel-2 2016-2024,100,0.12,1.0,3.0
+Taranto,Torricella,Sentinel-2 2016-2024,24,0.08,0.0,0.0
+Taranto,Lizzano,Sentinel-2 2016-2024,39,0.0,0.0,0.0
+Taranto,Taranto,Sentinel-2 2016-2024,209,0.22,3.35,6.7
+Taranto,Pulsano,Sentinel-2 2016-2024,48,0.37,0.0,6.25
+Taranto,Leporano,Sentinel-2 2016-2024,40,0.26,0.0,12.5
+Taranto,Massafra,Sentinel-2 2016-2024,51,0.92,0.0,25.49
+Taranto,Palagiano,Sentinel-2 2016-2024,61,1.3,0.0,45.9
+Taranto,Castellaneta,Sentinel-2 2016-2024,89,0.95,0.0,22.47
+Taranto,Ginosa,Sentinel-2 2016-2024,51,0.51,7.84,21.57
+Ionian Basilicata,Bernalda,Landsat 5/7 1990-2009,72,-1.9,38.89,0.0
+Ionian Basilicata,Pisticci,Landsat 5/7 1990-2009,66,-0.52,12.12,0.0
+Ionian Basilicata,Scanzano Jonico,Landsat 5/7 1990-2009,74,-0.7,14.86,8.11
+Ionian Basilicata,Policoro,Landsat 5/7 1990-2009,65,-1.94,21.54,0.0
+Ionian Basilicata,Rotondella,Landsat 5/7 1990-2009,26,-5.15,80.77,0.0
+Ionian Basilicata,Nova Siri,Landsat 5/7 1990-2009,38,0.88,0.0,0.0
+Ionian Basilicata,Bernalda,Sentinel-2 2016-2024,61,-3.2,68.85,0.0
+Ionian Basilicata,Pisticci,Sentinel-2 2016-2024,52,-2.65,17.31,0.0
+Ionian Basilicata,Scanzano Jonico,Sentinel-2 2016-2024,72,-1.97,38.89,0.0
+Ionian Basilicata,Policoro,Sentinel-2 2016-2024,57,-1.36,38.6,8.77
+Ionian Basilicata,Rotondella,Sentinel-2 2016-2024,17,-2.21,58.82,0.0
+Ionian Basilicata,Nova Siri,Sentinel-2 2016-2024,31,0.56,0.0,9.68

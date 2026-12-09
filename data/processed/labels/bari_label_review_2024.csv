@@ -1,0 +1,77 @@
+region_id,year,pixels,area_ha,categories,distance_to_study_coast_m,priority,row,col,nearest_municipality
+1,2024,8,0.72,"land_in_sea,reference_mismatch",8337.301721780255,inland,148,9,Molfetta
+2,2024,108,9.72,reference_mismatch,5406.829015236194,inland,174,96,Molfetta
+3,2024,27,2.43,reference_mismatch,3311.5706243412656,inland,202,168,Molfetta
+4,2024,7,0.63,"land_in_sea,reference_mismatch",3062.352037241963,inland,206,181,Molfetta
+5,2024,36,3.24,"index_disagreement,reference_mismatch",3316.0518693168838,inland,212,164,Molfetta
+6,2024,15,1.35,reference_mismatch,1509.8675438593943,inland,231,225,Molfetta
+7,2024,12,1.08,reference_mismatch,816.0882305241266,inland,239,247,Molfetta
+8,2024,5,0.45,reference_mismatch,595.4829972383762,inland,251,250,Molfetta
+9,2024,18,1.62,reference_mismatch,84.8528137423857,coast,276,304,Molfetta
+10,2024,5,0.45,reference_mismatch,67.0820393249937,coast,310,355,Molfetta
+11,2024,123,11.07,"index_disagreement,reference_mismatch",84.8528137423857,coast,321,403,Molfetta
+12,2024,16,1.44,reference_mismatch,84.8528137423857,coast,321,359,Molfetta
+13,2024,60,5.4,reference_mismatch,84.8528137423857,coast,334,377,Molfetta
+14,2024,123,11.07,reference_mismatch,90.0,coast,341,417,Molfetta
+15,2024,8,0.72,"index_disagreement,reference_mismatch",84.8528137423857,coast,343,391,Molfetta
+16,2024,21,1.89,"index_disagreement,reference_mismatch",84.8528137423857,coast,345,403,Molfetta
+17,2024,8,0.72,reference_mismatch,67.0820393249937,coast,380,490,Molfetta
+18,2024,26,2.34,reference_mismatch,84.8528137423857,coast,403,636,Giovinazzo
+19,2024,4,0.36,reference_mismatch,67.0820393249937,coast,424,656,Giovinazzo
+20,2024,8,0.72,reference_mismatch,67.0820393249937,coast,433,668,Giovinazzo
+21,2024,45,4.05,"inland_water,index_disagreement,reference_mismatch",84.8528137423857,coast,495,852,Bari
+22,2024,35,3.15,reference_mismatch,67.0820393249937,coast,499,878,Bari
+23,2024,5,0.45,reference_mismatch,90.0,coast,505,902,Bari
+24,2024,4,0.36,index_disagreement,0.0,coast,508,924,Bari
+25,2024,5,0.45,reference_mismatch,67.0820393249937,coast,542,964,Bari
+26,2024,36,3.24,"reference_mismatch,low_views",30.0,coast,554,1135,Bari
+27,2024,14,1.26,reference_mismatch,67.0820393249937,coast,566,1148,Bari
+28,2024,30,2.7,reference_mismatch,67.0820393249937,coast,577,1134,Bari
+29,2024,20,1.8,"index_disagreement,reference_mismatch",67.0820393249937,coast,575,1022,Bari
+30,2024,7,0.63,"land_in_sea,index_disagreement,reference_mismatch",174.92855684535903,coast,578,1040,Bari
+31,2024,171,15.39,reference_mismatch,67.0820393249937,coast,587,1174,Bari
+32,2024,4,0.36,"index_disagreement,reference_mismatch",60.0,coast,580,1029,Bari
+33,2024,6,0.54,"land_in_sea,reference_mismatch",180.0,coast,580,1050,Bari
+34,2024,21,1.89,"land_in_sea,index_disagreement,reference_mismatch",90.0,coast,584,1067,Bari
+35,2024,18,1.62,index_disagreement,0.0,coast,594,1095,Bari
+36,2024,319,28.71,"inland_water,index_disagreement,reference_mismatch",0.0,coast,607,1150,Bari
+37,2024,26,2.34,reference_mismatch,67.0820393249937,coast,603,1177,Bari
+38,2024,102,9.18,"inland_water,land_in_sea,index_disagreement,reference_mismatch",0.0,coast,622,1205,Bari
+39,2024,4,0.36,"index_disagreement,reference_mismatch",60.0,coast,614,1171,Bari
+40,2024,50,4.5,"land_in_sea,index_disagreement,reference_mismatch",94.86832980505139,coast,644,1232,Bari
+41,2024,4,0.36,index_disagreement,192.09372712298546,coast,646,1206,Bari
+42,2024,4,0.36,index_disagreement,134.1640786499874,coast,650,1219,Bari
+43,2024,10,0.9,index_disagreement,90.0,coast,657,1237,Bari
+44,2024,7,0.63,reference_mismatch,67.0820393249937,coast,719,1427,Bari
+45,2024,4,0.36,reference_mismatch,67.0820393249937,coast,723,1434,Bari
+46,2024,35,3.15,"land_in_sea,index_disagreement,reference_mismatch",0.0,coast,760,1560,Bari
+47,2024,35,3.15,reference_mismatch,84.8528137423857,coast,790,1692,Mola di Bari
+48,2024,11,0.99,reference_mismatch,84.8528137423857,coast,796,1710,Mola di Bari
+49,2024,5,0.45,reference_mismatch,67.0820393249937,coast,810,1735,Mola di Bari
+50,2024,9,0.81,reference_mismatch,67.0820393249937,coast,818,1752,Mola di Bari
+51,2024,97,8.73,"inland_water,land_in_sea,index_disagreement,reference_mismatch",0.0,coast,852,1824,Mola di Bari
+52,2024,33,2.97,reference_mismatch,67.0820393249937,coast,861,1844,Mola di Bari
+53,2024,8,0.72,reference_mismatch,67.0820393249937,coast,860,1830,Mola di Bari
+54,2024,5,0.45,"index_disagreement,reference_mismatch",0.0,coast,1001,2083,Polignano a Mare
+55,2024,10,0.9,reference_mismatch,67.0820393249937,coast,1012,2089,Polignano a Mare
+56,2024,8,0.72,index_disagreement,0.0,coast,1020,2105,Polignano a Mare
+57,2024,40,3.6,"index_disagreement,reference_mismatch",0.0,coast,1056,2133,Polignano a Mare
+58,2024,9,0.81,reference_mismatch,84.8528137423857,coast,1074,2164,Polignano a Mare
+59,2024,9,0.81,"land_in_sea,reference_mismatch",0.0,coast,1093,2227,Polignano a Mare
+60,2024,13,1.17,reference_mismatch,67.0820393249937,coast,1126,2268,Polignano a Mare
+61,2024,12,1.08,reference_mismatch,90.0,coast,1162,2324,Monopoli
+62,2024,45,4.05,reference_mismatch,67.0820393249937,coast,1206,2386,Monopoli
+63,2024,10,0.9,"index_disagreement,reference_mismatch",60.0,coast,1220,2396,Monopoli
+64,2024,59,5.31,reference_mismatch,84.8528137423857,coast,1224,2425,Monopoli
+65,2024,5,0.45,"index_disagreement,reference_mismatch",84.8528137423857,coast,1225,2411,Monopoli
+66,2024,41,3.69,"land_in_sea,reference_mismatch",67.0820393249937,coast,1239,2426,Monopoli
+67,2024,9,0.81,"inland_water,index_disagreement,reference_mismatch",84.8528137423857,coast,1234,2415,Monopoli
+68,2024,6,0.54,reference_mismatch,67.0820393249937,coast,1260,2432,Monopoli
+69,2024,8,0.72,reference_mismatch,67.0820393249937,coast,1267,2447,Monopoli
+70,2024,60,5.4,reference_mismatch,67.0820393249937,coast,1275,2456,Monopoli
+71,2024,6,0.54,reference_mismatch,67.0820393249937,coast,1330,2504,Monopoli
+72,2024,4,0.36,index_disagreement,30.0,coast,1370,2531,Monopoli
+73,2024,31,2.79,reference_mismatch,2545.584412271571,inland,1523,2734,Monopoli
+74,2024,7,0.63,inland_water,5947.116948572644,inland,1609,2799,Monopoli
+75,2024,5,0.45,reference_mismatch,7098.598453215958,inland,1612,2850,Monopoli
+76,2024,13,1.17,reference_mismatch,8617.105082334785,inland,1639,2897,Monopoli

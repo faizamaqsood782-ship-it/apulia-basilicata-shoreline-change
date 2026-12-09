@@ -1,0 +1,25 @@
+# Environment for training the segmentation models (U-Net, DeepLabV3+).
+# Works on Apple Silicon (MPS GPU), Linux/Windows with CUDA, or CPU only.
+# Create with: conda env create -f environment-training.yml
+name: coastal-training
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - pyyaml
+  - rasterio
+  - geopandas
+  - shapely
+  - pyproj
+  - pyogrio
+  - scikit-image
+  - pytorch
+  - torchvision
+  - segmentation-models-pytorch
+  - timm
+  - tqdm
+  - pytest

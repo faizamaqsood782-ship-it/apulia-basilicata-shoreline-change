@@ -1,0 +1,44 @@
+region_id,year,pixels,area_ha,categories,distance_to_study_coast_m,priority,row,col,nearest_municipality
+1,2018,2793,251.37,"inland_water,land_in_sea",1520.8550226763891,inland,117,15,Margherita di Savoia
+2,2018,25012,2251.08,"inland_water,land_in_sea",108.16653826391968,coast,205,187,Margherita di Savoia
+3,2018,7,0.63,reference_mismatch,84.8528137423857,coast,115,147,Margherita di Savoia
+4,2018,7,0.63,reference_mismatch,67.0820393249937,coast,200,322,Margherita di Savoia
+5,2018,30,2.7,"land_in_sea,reference_mismatch",90.0,coast,233,404,Margherita di Savoia
+6,2018,131,11.79,inland_water,3652.7386985657763,inland,237,103,Margherita di Savoia
+7,2018,9,0.81,inland_water,1113.642671596235,inland,246,319,Margherita di Savoia
+8,2018,170,15.3,"inland_water,index_disagreement",210.0,coast,265,417,Margherita di Savoia
+9,2018,61,5.49,inland_water,3957.8403201746282,inland,266,135,Margherita di Savoia
+10,2018,699,62.91,"inland_water,land_in_sea",648.9992295835182,inland,283,414,Margherita di Savoia
+11,2018,163,14.67,inland_water,1214.9074038789952,inland,284,372,Margherita di Savoia
+12,2018,20,1.8,inland_water,1194.361754243663,inland,285,386,Margherita di Savoia
+13,2018,4,0.36,inland_water,4111.75145163226,inland,289,181,Margherita di Savoia
+14,2018,11,0.99,inland_water,4306.332546378647,inland,293,176,Margherita di Savoia
+15,2018,55,4.95,"inland_water,land_in_sea",648.9992295835182,inland,300,447,Margherita di Savoia
+16,2018,21,1.89,inland_water,3998.1120544577034,inland,307,219,Margherita di Savoia
+17,2018,33,2.97,inland_water,1297.9984591670363,inland,306,424,Margherita di Savoia
+18,2018,17,1.53,inland_water,1157.6268828944844,inland,311,440,Margherita di Savoia
+19,2018,71,6.39,reference_mismatch,67.0820393249937,coast,338,584,Margherita di Savoia
+20,2018,21,1.89,inland_water,284.60498941515414,coast,347,576,Margherita di Savoia
+21,2018,4,0.36,inland_water,323.10988842807024,coast,350,597,Margherita di Savoia
+22,2018,89,8.01,reference_mismatch,90.0,coast,453,859,Barletta
+23,2018,179,16.11,reference_mismatch,67.0820393249937,coast,447,835,Barletta
+24,2018,6,0.54,reference_mismatch,84.8528137423857,coast,463,838,Barletta
+25,2018,28,2.52,reference_mismatch,90.0,coast,607,1214,Trani
+26,2018,54,4.86,reference_mismatch,67.0820393249937,coast,623,1221,Trani
+27,2018,23,2.07,reference_mismatch,67.0820393249937,coast,624,1210,Trani
+28,2018,6,0.54,inland_water,13268.888423677396,inland,633,182,Margherita di Savoia
+29,2018,21,1.89,reference_mismatch,67.0820393249937,coast,644,1232,Trani
+30,2018,131,11.79,"land_in_sea,reference_mismatch",67.0820393249937,coast,660,1267,Trani
+31,2018,13,1.17,reference_mismatch,67.0820393249937,coast,679,1284,Trani
+32,2018,23,2.07,"land_in_sea,reference_mismatch",67.0820393249937,coast,688,1299,Trani
+33,2018,7,0.63,inland_water,9101.675669897273,inland,697,578,Barletta
+34,2018,111,9.99,reference_mismatch,67.0820393249937,coast,713,1384,Bisceglie
+35,2018,31,2.79,reference_mismatch,42.42640687119285,coast,741,1455,Bisceglie
+36,2018,8,0.72,"land_in_sea,reference_mismatch",240.0,coast,745,1469,Bisceglie
+37,2018,13,1.17,"reference_mismatch,low_views",90.0,coast,749,1456,Bisceglie
+38,2018,15,1.35,reference_mismatch,84.8528137423857,coast,770,1513,Bisceglie
+39,2018,14,1.26,reference_mismatch,67.0820393249937,coast,778,1534,Bisceglie
+40,2018,4,0.36,reference_mismatch,67.0820393249937,coast,791,1538,Bisceglie
+41,2018,19,1.71,reference_mismatch,997.2462083156797,inland,815,1592,Bisceglie
+42,2018,5,0.45,reference_mismatch,2898.2235938588315,inland,849,1643,Bisceglie
+43,2018,16,1.44,reference_mismatch,3159.2720680561843,inland,860,1647,Bisceglie

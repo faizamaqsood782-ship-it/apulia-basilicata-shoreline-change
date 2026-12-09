@@ -1,0 +1,5259 @@
+{
+ "service": "http://webapps.sit.puglia.it/arcgis/rest/services/BaseMaps/Ortofoto2019/ImageServer",
+ "photo_year": 2019,
+ "chip_size_m": 500,
+ "transect_half_length_m": 250,
+ "image_dir": "data\\raw\\orthophotos\\Ortofoto2019",
+ "items": [
+  {
+   "id": "foggia/cp_001",
+   "number": 1,
+   "municipality": "Chieuti (FOGGIA)",
+   "x": 513094.7,
+   "y": 4641298.63,
+   "seaward": [
+    0.170994,
+    0.985272
+   ],
+   "bbox": [
+    512844.7,
+    4641048.63,
+    513344.7,
+    4641548.63
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_001.jpg",
+   "lat": 41.923536,
+   "lon": 15.157926
+  },
+  {
+   "id": "foggia/cp_002",
+   "number": 2,
+   "municipality": "Chieuti (FOGGIA)",
+   "x": 516439.81,
+   "y": 4640884.32,
+   "seaward": [
+    0.082982,
+    0.996551
+   ],
+   "bbox": [
+    516189.81,
+    4640634.32,
+    516689.81,
+    4641134.32
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_002.jpg",
+   "lat": 41.919742,
+   "lon": 15.198257
+  },
+  {
+   "id": "foggia/cp_003",
+   "number": 3,
+   "municipality": "Serracapriola (FOGGIA)",
+   "x": 519809.0,
+   "y": 4640802.18,
+   "seaward": [
+    -0.047654,
+    0.998864
+   ],
+   "bbox": [
+    519559.0,
+    4640552.18,
+    520059.0,
+    4641052.18
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_003.jpg",
+   "lat": 41.918925,
+   "lon": 15.238885
+  },
+  {
+   "id": "foggia/cp_004",
+   "number": 4,
+   "municipality": "Serracapriola (FOGGIA)",
+   "x": 523176.62,
+   "y": 4640965.52,
+   "seaward": [
+    -0.008269,
+    0.999966
+   ],
+   "bbox": [
+    522926.62,
+    4640715.52,
+    523426.62,
+    4641215.52
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_004.jpg",
+   "lat": 41.920304,
+   "lon": 15.279503
+  },
+  {
+   "id": "foggia/cp_005",
+   "number": 5,
+   "municipality": "Serracapriola (FOGGIA)",
+   "x": 526533.28,
+   "y": 4640711.89,
+   "seaward": [
+    0.121085,
+    0.992642
+   ],
+   "bbox": [
+    526283.28,
+    4640461.89,
+    526783.28,
+    4640961.89
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_005.jpg",
+   "lat": 41.917914,
+   "lon": 15.319971
+  },
+  {
+   "id": "foggia/cp_006",
+   "number": 6,
+   "municipality": "Lesina (FOGGIA)",
+   "x": 529352.85,
+   "y": 4639429.08,
+   "seaward": [
+    0.580132,
+    0.814522
+   ],
+   "bbox": [
+    529102.85,
+    4639179.08,
+    529602.85,
+    4639679.08
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_006.jpg",
+   "lat": 41.906261,
+   "lon": 15.353908
+  },
+  {
+   "id": "foggia/cp_007",
+   "number": 7,
+   "municipality": "Lesina (FOGGIA)",
+   "x": 532634.07,
+   "y": 4638816.52,
+   "seaward": [
+    0.002915,
+    0.999996
+   ],
+   "bbox": [
+    532384.07,
+    4638566.52,
+    532884.07,
+    4639066.52
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_007.jpg",
+   "lat": 41.900615,
+   "lon": 15.393435
+  },
+  {
+   "id": "foggia/cp_008",
+   "number": 8,
+   "municipality": "Lesina (FOGGIA)",
+   "x": 535999.83,
+   "y": 4638982.05,
+   "seaward": [
+    -0.086775,
+    0.996228
+   ],
+   "bbox": [
+    535749.83,
+    4638732.05,
+    536249.83,
+    4639232.05
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_008.jpg",
+   "lat": 41.901959,
+   "lon": 15.434022
+  },
+  {
+   "id": "foggia/cp_009",
+   "number": 9,
+   "municipality": "Lesina (FOGGIA)",
+   "x": 539346.73,
+   "y": 4639384.9,
+   "seaward": [
+    -0.149611,
+    0.988745
+   ],
+   "bbox": [
+    539096.73,
+    4639134.9,
+    539596.73,
+    4639634.9
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_009.jpg",
+   "lat": 41.905428,
+   "lon": 15.474399
+  },
+  {
+   "id": "foggia/cp_010",
+   "number": 10,
+   "municipality": "Lesina (FOGGIA)",
+   "x": 542667.34,
+   "y": 4639967.75,
+   "seaward": [
+    -0.199669,
+    0.979863
+   ],
+   "bbox": [
+    542417.34,
+    4639717.75,
+    542917.34,
+    4640217.75
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_010.jpg",
+   "lat": 41.910505,
+   "lon": 15.514475
+  },
+  {
+   "id": "foggia/cp_011",
+   "number": 11,
+   "municipality": "Lesina (FOGGIA)",
+   "x": 545970.71,
+   "y": 4640644.3,
+   "seaward": [
+    -0.205118,
+    0.978737
+   ],
+   "bbox": [
+    545720.71,
+    4640394.3,
+    546220.71,
+    4640894.3
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_011.jpg",
+   "lat": 41.916413,
+   "lon": 15.554358
+  },
+  {
+   "id": "foggia/cp_012",
+   "number": 12,
+   "municipality": "Lesina (FOGGIA)",
+   "x": 549270.78,
+   "y": 4641336.74,
+   "seaward": [
+    -0.206742,
+    0.978395
+   ],
+   "bbox": [
+    549020.78,
+    4641086.74,
+    549520.78,
+    4641586.74
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_012.jpg",
+   "lat": 41.92245,
+   "lon": 15.594209
+  },
+  {
+   "id": "foggia/cp_013",
+   "number": 13,
+   "municipality": "San Nicandro Garganico (FOGGIA)",
+   "x": 552486.07,
+   "y": 4641888.4,
+   "seaward": [
+    0.17693,
+    0.984223
+   ],
+   "bbox": [
+    552236.07,
+    4641638.4,
+    552736.07,
+    4642138.4
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_013.jpg",
+   "lat": 41.927212,
+   "lon": 15.633033
+  },
+  {
+   "id": "foggia/cp_014",
+   "number": 14,
+   "municipality": "Cagnano Varano (FOGGIA)",
+   "x": 555545.31,
+   "y": 4640831.96,
+   "seaward": [
+    0.701407,
+    0.712761
+   ],
+   "bbox": [
+    555295.31,
+    4640581.96,
+    555795.31,
+    4641081.96
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_014.jpg",
+   "lat": 41.917488,
+   "lon": 15.669828
+  },
+  {
+   "id": "foggia/cp_015",
+   "number": 15,
+   "municipality": "Cagnano Varano (FOGGIA)",
+   "x": 558837.24,
+   "y": 4640537.14,
+   "seaward": [
+    -0.057734,
+    0.998332
+   ],
+   "bbox": [
+    558587.24,
+    4640287.14,
+    559087.24,
+    4640787.14
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_015.jpg",
+   "lat": 41.914594,
+   "lon": 15.709494
+  },
+  {
+   "id": "foggia/cp_016",
+   "number": 16,
+   "municipality": "Ischitella (FOGGIA)",
+   "x": 562199.44,
+   "y": 4640786.6,
+   "seaward": [
+    -0.107015,
+    0.994257
+   ],
+   "bbox": [
+    561949.44,
+    4640536.6,
+    562449.44,
+    4641036.6
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_016.jpg",
+   "lat": 41.916583,
+   "lon": 15.75006
+  },
+  {
+   "id": "foggia/cp_017",
+   "number": 17,
+   "municipality": "Ischitella (FOGGIA)",
+   "x": 565550.13,
+   "y": 4641163.16,
+   "seaward": [
+    -0.116312,
+    0.993213
+   ],
+   "bbox": [
+    565300.13,
+    4640913.16,
+    565800.13,
+    4641413.16
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_017.jpg",
+   "lat": 41.919703,
+   "lon": 15.790504
+  },
+  {
+   "id": "foggia/cp_018",
+   "number": 18,
+   "municipality": "Rodi Garganico (FOGGIA)",
+   "x": 568886.35,
+   "y": 4641646.98,
+   "seaward": [
+    -0.176349,
+    0.984328
+   ],
+   "bbox": [
+    568636.35,
+    4641396.98,
+    569136.35,
+    4641896.98
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_018.jpg",
+   "lat": 41.923777,
+   "lon": 15.83079
+  },
+  {
+   "id": "foggia/cp_019",
+   "number": 19,
+   "municipality": "Rodi Garganico (FOGGIA)",
+   "x": 572217.77,
+   "y": 4642144.67,
+   "seaward": [
+    -0.20756,
+    0.978222
+   ],
+   "bbox": [
+    571967.77,
+    4641894.67,
+    572467.77,
+    4642394.67
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_019.jpg",
+   "lat": 41.927961,
+   "lon": 15.871024
+  },
+  {
+   "id": "foggia/cp_020",
+   "number": 20,
+   "municipality": "Rodi Garganico (FOGGIA)",
+   "x": 575518.41,
+   "y": 4642569.81,
+   "seaward": [
+    -0.176079,
+    0.984376
+   ],
+   "bbox": [
+    575268.41,
+    4642319.81,
+    575768.41,
+    4642819.81
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_020.jpg",
+   "lat": 41.931481,
+   "lon": 15.910883
+  },
+  {
+   "id": "foggia/cp_021",
+   "number": 21,
+   "municipality": "Vico del Gargano (FOGGIA)",
+   "x": 578820.36,
+   "y": 4643249.14,
+   "seaward": [
+    -0.224436,
+    0.974489
+   ],
+   "bbox": [
+    578570.36,
+    4642999.14,
+    579070.36,
+    4643499.14
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_021.jpg",
+   "lat": 41.937276,
+   "lon": 15.950796
+  },
+  {
+   "id": "foggia/cp_022",
+   "number": 22,
+   "municipality": "Vico del Gargano (FOGGIA)",
+   "x": 582004.13,
+   "y": 4644182.52,
+   "seaward": [
+    -0.789647,
+    0.613562
+   ],
+   "bbox": [
+    581754.13,
+    4643932.52,
+    582254.13,
+    4644432.52
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_022.jpg",
+   "lat": 41.945357,
+   "lon": 15.989326
+  },
+  {
+   "id": "foggia/cp_023",
+   "number": 23,
+   "municipality": "Peschici (FOGGIA)",
+   "x": 584810.16,
+   "y": 4644339.66,
+   "seaward": [
+    0.541995,
+    0.840381
+   ],
+   "bbox": [
+    584560.16,
+    4644089.66,
+    585060.16,
+    4644589.66
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_023.jpg",
+   "lat": 41.946475,
+   "lon": 16.023196
+  },
+  {
+   "id": "foggia/cp_024",
+   "number": 24,
+   "municipality": "Peschici (FOGGIA)",
+   "x": 588118.07,
+   "y": 4644378.9,
+   "seaward": [
+    0.447274,
+    0.894397
+   ],
+   "bbox": [
+    587868.07,
+    4644128.9,
+    588368.07,
+    4644628.9
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_024.jpg",
+   "lat": 41.946466,
+   "lon": 16.063104
+  },
+  {
+   "id": "foggia/cp_025",
+   "number": 25,
+   "municipality": "Vieste (FOGGIA)",
+   "x": 590873.21,
+   "y": 4642768.23,
+   "seaward": [
+    0.495979,
+    0.868334
+   ],
+   "bbox": [
+    590623.21,
+    4642518.23,
+    591123.21,
+    4643018.23
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_025.jpg",
+   "lat": 41.931649,
+   "lon": 16.09609
+  },
+  {
+   "id": "foggia/cp_026",
+   "number": 26,
+   "municipality": "Vieste (FOGGIA)",
+   "x": 593420.3,
+   "y": 4640759.4,
+   "seaward": [
+    0.333011,
+    0.942923
+   ],
+   "bbox": [
+    593170.3,
+    4640509.4,
+    593670.3,
+    4641009.4
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_026.jpg",
+   "lat": 41.913262,
+   "lon": 16.126488
+  },
+  {
+   "id": "foggia/cp_027",
+   "number": 27,
+   "municipality": "Vieste (FOGGIA)",
+   "x": 595841.17,
+   "y": 4639281.29,
+   "seaward": [
+    0.925268,
+    0.379314
+   ],
+   "bbox": [
+    595591.17,
+    4639031.29,
+    596091.17,
+    4639531.29
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_027.jpg",
+   "lat": 41.899662,
+   "lon": 16.155434
+  },
+  {
+   "id": "foggia/cp_028",
+   "number": 28,
+   "municipality": "Vieste (FOGGIA)",
+   "x": 598314.84,
+   "y": 4637498.32,
+   "seaward": [
+    0.986754,
+    -0.162226
+   ],
+   "bbox": [
+    598064.84,
+    4637248.32,
+    598564.84,
+    4637748.32
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_028.jpg",
+   "lat": 41.883302,
+   "lon": 16.184953
+  },
+  {
+   "id": "foggia/cp_029",
+   "number": 29,
+   "municipality": "Vieste (FOGGIA)",
+   "x": 597652.74,
+   "y": 4634473.88,
+   "seaward": [
+    0.983379,
+    0.181564
+   ],
+   "bbox": [
+    597402.74,
+    4634223.88,
+    597902.74,
+    4634723.88
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_029.jpg",
+   "lat": 41.856149,
+   "lon": 16.176475
+  },
+  {
+   "id": "foggia/cp_030",
+   "number": 30,
+   "municipality": "Vieste (FOGGIA)",
+   "x": 598989.62,
+   "y": 4631409.34,
+   "seaward": [
+    0.875507,
+    0.483206
+   ],
+   "bbox": [
+    598739.62,
+    4631159.34,
+    599239.62,
+    4631659.34
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_030.jpg",
+   "lat": 41.828387,
+   "lon": 16.192065
+  },
+  {
+   "id": "foggia/cp_031",
+   "number": 31,
+   "municipality": "Vieste (FOGGIA)",
+   "x": 599328.56,
+   "y": 4628144.7,
+   "seaward": [
+    0.999628,
+    -0.027292
+   ],
+   "bbox": [
+    599078.56,
+    4627894.7,
+    599578.56,
+    4628394.7
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_031.jpg",
+   "lat": 41.798947,
+   "lon": 16.195599
+  },
+  {
+   "id": "foggia/cp_032",
+   "number": 32,
+   "municipality": "Vieste (FOGGIA)",
+   "x": 598431.27,
+   "y": 4625021.6,
+   "seaward": [
+    0.637336,
+    -0.770586
+   ],
+   "bbox": [
+    598181.27,
+    4624771.6,
+    598681.27,
+    4625271.6
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_032.jpg",
+   "lat": 41.770935,
+   "lon": 16.184283
+  },
+  {
+   "id": "foggia/cp_033",
+   "number": 33,
+   "municipality": "Mattinata (FOGGIA)",
+   "x": 596270.9,
+   "y": 4622941.71,
+   "seaward": [
+    0.50188,
+    -0.864937
+   ],
+   "bbox": [
+    596020.9,
+    4622691.71,
+    596520.9,
+    4623191.71
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_033.jpg",
+   "lat": 41.75247,
+   "lon": 16.157959
+  },
+  {
+   "id": "foggia/cp_034",
+   "number": 34,
+   "municipality": "Mattinata (FOGGIA)",
+   "x": 593557.52,
+   "y": 4621391.38,
+   "seaward": [
+    -0.149572,
+    -0.988751
+   ],
+   "bbox": [
+    593307.52,
+    4621141.38,
+    593807.52,
+    4621641.38
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_034.jpg",
+   "lat": 41.738833,
+   "lon": 16.125084
+  },
+  {
+   "id": "foggia/cp_035",
+   "number": 35,
+   "municipality": "Mattinata (FOGGIA)",
+   "x": 591173.31,
+   "y": 4619359.7,
+   "seaward": [
+    0.754565,
+    -0.656225
+   ],
+   "bbox": [
+    590923.31,
+    4619109.7,
+    591423.31,
+    4619609.7
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_035.jpg",
+   "lat": 41.720814,
+   "lon": 16.096107
+  },
+  {
+   "id": "foggia/cp_036",
+   "number": 36,
+   "municipality": "Mattinata (FOGGIA)",
+   "x": 588842.46,
+   "y": 4617207.88,
+   "seaward": [
+    0.955043,
+    -0.296467
+   ],
+   "bbox": [
+    588592.46,
+    4616957.88,
+    589092.46,
+    4617457.88
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_036.jpg",
+   "lat": 41.7017,
+   "lon": 16.067769
+  },
+  {
+   "id": "foggia/cp_037",
+   "number": 37,
+   "municipality": "Mattinata (FOGGIA)",
+   "x": 586523.36,
+   "y": 4614927.68,
+   "seaward": [
+    0.834854,
+    -0.550471
+   ],
+   "bbox": [
+    586273.36,
+    4614677.68,
+    586773.36,
+    4615177.68
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_037.jpg",
+   "lat": 41.68142,
+   "lon": 16.03957
+  },
+  {
+   "id": "foggia/cp_038",
+   "number": 38,
+   "municipality": "Monte Sant'Angelo (FOGGIA)",
+   "x": 583705.44,
+   "y": 4613291.8,
+   "seaward": [
+    0.363211,
+    -0.931707
+   ],
+   "bbox": [
+    583455.44,
+    4613041.8,
+    583955.44,
+    4613541.8
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_038.jpg",
+   "lat": 41.666989,
+   "lon": 16.005489
+  },
+  {
+   "id": "foggia/cp_039",
+   "number": 39,
+   "municipality": "Monte Sant'Angelo (FOGGIA)",
+   "x": 580799.87,
+   "y": 4611615.0,
+   "seaward": [
+    0.442047,
+    -0.896992
+   ],
+   "bbox": [
+    580549.87,
+    4611365.0,
+    581049.87,
+    4611865.0
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_039.jpg",
+   "lat": 41.652188,
+   "lon": 15.970364
+  },
+  {
+   "id": "foggia/cp_040",
+   "number": 40,
+   "municipality": "Manfredonia (FOGGIA)",
+   "x": 578029.45,
+   "y": 4609806.83,
+   "seaward": [
+    0.998392,
+    -0.056684
+   ],
+   "bbox": [
+    577779.45,
+    4609556.83,
+    578279.45,
+    4610056.83
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_040.jpg",
+   "lat": 41.63618,
+   "lon": 15.936862
+  },
+  {
+   "id": "foggia/cp_041",
+   "number": 41,
+   "municipality": "Manfredonia (FOGGIA)",
+   "x": 578536.31,
+   "y": 4608652.58,
+   "seaward": [
+    0.89986,
+    0.436179
+   ],
+   "bbox": [
+    578286.31,
+    4608402.58,
+    578786.31,
+    4608902.58
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_041.jpg",
+   "lat": 41.625735,
+   "lon": 15.942795
+  },
+  {
+   "id": "foggia/cp_042",
+   "number": 42,
+   "municipality": "Manfredonia (FOGGIA)",
+   "x": 576308.91,
+   "y": 4608695.43,
+   "seaward": [
+    0.549567,
+    -0.83545
+   ],
+   "bbox": [
+    576058.91,
+    4608445.43,
+    576558.91,
+    4608945.43
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_042.jpg",
+   "lat": 41.626337,
+   "lon": 15.916065
+  },
+  {
+   "id": "foggia/cp_043",
+   "number": 43,
+   "municipality": "Manfredonia (FOGGIA)",
+   "x": 574806.16,
+   "y": 4606324.4,
+   "seaward": [
+    0.977303,
+    -0.211847
+   ],
+   "bbox": [
+    574556.16,
+    4606074.4,
+    575056.16,
+    4606574.4
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_043.jpg",
+   "lat": 41.605125,
+   "lon": 15.897731
+  },
+  {
+   "id": "foggia/cp_044",
+   "number": 44,
+   "municipality": "Manfredonia (FOGGIA)",
+   "x": 574555.43,
+   "y": 4602967.96,
+   "seaward": [
+    0.997532,
+    0.070214
+   ],
+   "bbox": [
+    574305.43,
+    4602717.96,
+    574805.43,
+    4603217.96
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_044.jpg",
+   "lat": 41.57492,
+   "lon": 15.894305
+  },
+  {
+   "id": "foggia/cp_045",
+   "number": 45,
+   "municipality": "Manfredonia (FOGGIA)",
+   "x": 575089.74,
+   "y": 4599641.0,
+   "seaward": [
+    0.970589,
+    0.240741
+   ],
+   "bbox": [
+    574839.74,
+    4599391.0,
+    575339.74,
+    4599891.0
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_045.jpg",
+   "lat": 41.544907,
+   "lon": 15.900297
+  },
+  {
+   "id": "foggia/cp_046",
+   "number": 46,
+   "municipality": "Manfredonia (FOGGIA)",
+   "x": 576193.94,
+   "y": 4596461.99,
+   "seaward": [
+    0.934619,
+    0.35565
+   ],
+   "bbox": [
+    575943.94,
+    4596211.99,
+    576443.94,
+    4596711.99
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_046.jpg",
+   "lat": 41.516171,
+   "lon": 15.913132
+  },
+  {
+   "id": "foggia/cp_047",
+   "number": 47,
+   "municipality": "Zapponeta (FOGGIA)",
+   "x": 577609.2,
+   "y": 4593409.73,
+   "seaward": [
+    0.858345,
+    0.513072
+   ],
+   "bbox": [
+    577359.2,
+    4593159.73,
+    577859.2,
+    4593659.73
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_047.jpg",
+   "lat": 41.488546,
+   "lon": 15.929697
+  },
+  {
+   "id": "foggia/cp_048",
+   "number": 48,
+   "municipality": "Zapponeta (FOGGIA)",
+   "x": 579645.58,
+   "y": 4590731.64,
+   "seaward": [
+    0.737983,
+    0.67482
+   ],
+   "bbox": [
+    579395.58,
+    4590481.64,
+    579895.58,
+    4590981.64
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_048.jpg",
+   "lat": 41.464226,
+   "lon": 15.953735
+  },
+  {
+   "id": "foggia/cp_049",
+   "number": 49,
+   "municipality": "Zapponeta (FOGGIA)",
+   "x": 582176.89,
+   "y": 4588509.46,
+   "seaward": [
+    0.581295,
+    0.813693
+   ],
+   "bbox": [
+    581926.89,
+    4588259.46,
+    582426.89,
+    4588759.46
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_049.jpg",
+   "lat": 41.443958,
+   "lon": 15.98374
+  },
+  {
+   "id": "foggia/cp_050",
+   "number": 50,
+   "municipality": "Zapponeta (FOGGIA)",
+   "x": 585080.18,
+   "y": 4586800.65,
+   "seaward": [
+    0.449266,
+    0.893398
+   ],
+   "bbox": [
+    584830.18,
+    4586550.65,
+    585330.18,
+    4587050.65
+   ],
+   "chip_px": 1000,
+   "image": "foggia_cp_050.jpg",
+   "lat": 41.428266,
+   "lon": 16.018249
+  },
+  {
+   "id": "bat/cp_001",
+   "number": 51,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 586080.06,
+   "y": 4586314.02,
+   "seaward": [
+    0.418377,
+    0.908273
+   ],
+   "bbox": [
+    585830.06,
+    4586064.02,
+    586330.06,
+    4586564.02
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_001.jpg",
+   "lat": 41.423776,
+   "lon": 16.030145
+  },
+  {
+   "id": "bat/cp_002",
+   "number": 52,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 587012.94,
+   "y": 4585972.63,
+   "seaward": [
+    0.339489,
+    0.94061
+   ],
+   "bbox": [
+    586762.94,
+    4585722.63,
+    587262.94,
+    4586222.63
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_002.jpg",
+   "lat": 41.420601,
+   "lon": 16.041258
+  },
+  {
+   "id": "bat/cp_003",
+   "number": 53,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 587941.62,
+   "y": 4585607.99,
+   "seaward": [
+    0.459147,
+    0.88836
+   ],
+   "bbox": [
+    587691.62,
+    4585357.99,
+    588191.62,
+    4585857.99
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_003.jpg",
+   "lat": 41.417216,
+   "lon": 16.052316
+  },
+  {
+   "id": "bat/cp_004",
+   "number": 54,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 588829.21,
+   "y": 4585149.25,
+   "seaward": [
+    0.459147,
+    0.88836
+   ],
+   "bbox": [
+    588579.21,
+    4584899.25,
+    589079.21,
+    4585399.25
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_004.jpg",
+   "lat": 41.412987,
+   "lon": 16.062868
+  },
+  {
+   "id": "bat/cp_005",
+   "number": 55,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 589717.38,
+   "y": 4584691.61,
+   "seaward": [
+    0.457472,
+    0.889224
+   ],
+   "bbox": [
+    589467.38,
+    4584441.61,
+    589967.38,
+    4584941.61
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_005.jpg",
+   "lat": 41.408767,
+   "lon": 16.073426
+  },
+  {
+   "id": "bat/cp_006",
+   "number": 56,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 590606.7,
+   "y": 4584236.26,
+   "seaward": [
+    0.446223,
+    0.894922
+   ],
+   "bbox": [
+    590356.7,
+    4583986.26,
+    590856.7,
+    4584486.26
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_006.jpg",
+   "lat": 41.404566,
+   "lon": 16.083996
+  },
+  {
+   "id": "bat/cp_007",
+   "number": 57,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 591500.85,
+   "y": 4583790.42,
+   "seaward": [
+    0.446223,
+    0.894922
+   ],
+   "bbox": [
+    591250.85,
+    4583540.42,
+    591750.85,
+    4584040.42
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_007.jpg",
+   "lat": 41.40045,
+   "lon": 16.094624
+  },
+  {
+   "id": "bat/cp_008",
+   "number": 58,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 592401.85,
+   "y": 4583359.53,
+   "seaward": [
+    0.466461,
+    0.884542
+   ],
+   "bbox": [
+    592151.85,
+    4583109.53,
+    592651.85,
+    4583609.53
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_008.jpg",
+   "lat": 41.396466,
+   "lon": 16.105335
+  },
+  {
+   "id": "bat/cp_009",
+   "number": 59,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 593285.62,
+   "y": 4582893.47,
+   "seaward": [
+    0.466461,
+    0.884542
+   ],
+   "bbox": [
+    593035.62,
+    4582643.47,
+    593535.62,
+    4583143.47
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_009.jpg",
+   "lat": 41.392167,
+   "lon": 16.115833
+  },
+  {
+   "id": "bat/cp_010",
+   "number": 60,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 594157.14,
+   "y": 4582405.38,
+   "seaward": [
+    0.440493,
+    0.897756
+   ],
+   "bbox": [
+    593907.14,
+    4582155.38,
+    594407.14,
+    4582655.38
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_010.jpg",
+   "lat": 41.38767,
+   "lon": 16.12618
+  },
+  {
+   "id": "bat/cp_011",
+   "number": 61,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 595017.54,
+   "y": 4582320.51,
+   "seaward": [
+    0.569803,
+    0.821781
+   ],
+   "bbox": [
+    594767.54,
+    4582070.51,
+    595267.54,
+    4582570.51
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_011.jpg",
+   "lat": 41.386804,
+   "lon": 16.136456
+  },
+  {
+   "id": "bat/cp_012",
+   "number": 62,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 595804.89,
+   "y": 4581706.22,
+   "seaward": [
+    0.620897,
+    0.783892
+   ],
+   "bbox": [
+    595554.89,
+    4581456.22,
+    596054.89,
+    4581956.22
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_012.jpg",
+   "lat": 41.381179,
+   "lon": 16.145774
+  },
+  {
+   "id": "bat/cp_013",
+   "number": 63,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 596618.5,
+   "y": 4581126.85,
+   "seaward": [
+    0.557564,
+    0.830134
+   ],
+   "bbox": [
+    596368.5,
+    4580876.85,
+    596868.5,
+    4581376.85
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_013.jpg",
+   "lat": 41.375864,
+   "lon": 16.15541
+  },
+  {
+   "id": "bat/cp_014",
+   "number": 64,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 597467.6,
+   "y": 4580600.76,
+   "seaward": [
+    0.483712,
+    0.875227
+   ],
+   "bbox": [
+    597217.6,
+    4580350.76,
+    597717.6,
+    4580850.76
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_014.jpg",
+   "lat": 41.371023,
+   "lon": 16.165478
+  },
+  {
+   "id": "bat/cp_015",
+   "number": 65,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 598367.28,
+   "y": 4580169.52,
+   "seaward": [
+    0.375002,
+    0.927024
+   ],
+   "bbox": [
+    598117.28,
+    4579919.52,
+    598617.28,
+    4580419.52
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_015.jpg",
+   "lat": 41.36703,
+   "lon": 16.176164
+  },
+  {
+   "id": "bat/cp_016",
+   "number": 66,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 599298.04,
+   "y": 4579806.3,
+   "seaward": [
+    0.361906,
+    0.932215
+   ],
+   "bbox": [
+    599048.04,
+    4579556.3,
+    599548.04,
+    4580056.3
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_016.jpg",
+   "lat": 41.363645,
+   "lon": 16.187231
+  },
+  {
+   "id": "bat/cp_017",
+   "number": 67,
+   "municipality": "Margherita di Savoia (BAT)",
+   "x": 600234.65,
+   "y": 4579458.93,
+   "seaward": [
+    0.295047,
+    0.955483
+   ],
+   "bbox": [
+    599984.65,
+    4579208.93,
+    600484.65,
+    4579708.93
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_017.jpg",
+   "lat": 41.360401,
+   "lon": 16.198369
+  },
+  {
+   "id": "bat/cp_018",
+   "number": 68,
+   "municipality": "Barletta (BAT)",
+   "x": 601193.87,
+   "y": 4579205.68,
+   "seaward": [
+    0.426277,
+    0.904593
+   ],
+   "bbox": [
+    600943.87,
+    4578955.68,
+    601443.87,
+    4579455.68
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_018.jpg",
+   "lat": 41.358,
+   "lon": 16.209793
+  },
+  {
+   "id": "bat/cp_019",
+   "number": 69,
+   "municipality": "Barletta (BAT)",
+   "x": 601993.3,
+   "y": 4578617.29,
+   "seaward": [
+    0.645427,
+    0.763822
+   ],
+   "bbox": [
+    601743.3,
+    4578367.29,
+    602243.3,
+    4578867.29
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_019.jpg",
+   "lat": 41.3526,
+   "lon": 16.219249
+  },
+  {
+   "id": "bat/cp_020",
+   "number": 70,
+   "municipality": "Barletta (BAT)",
+   "x": 602756.46,
+   "y": 4577972.43,
+   "seaward": [
+    0.645427,
+    0.763822
+   ],
+   "bbox": [
+    602506.46,
+    4577722.43,
+    603006.46,
+    4578222.43
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_020.jpg",
+   "lat": 41.346696,
+   "lon": 16.228261
+  },
+  {
+   "id": "bat/cp_021",
+   "number": 71,
+   "municipality": "Barletta (BAT)",
+   "x": 603523.7,
+   "y": 4577332.66,
+   "seaward": [
+    0.608609,
+    0.79347
+   ],
+   "bbox": [
+    603273.7,
+    4577082.66,
+    603773.7,
+    4577582.66
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_021.jpg",
+   "lat": 41.340836,
+   "lon": 16.237321
+  },
+  {
+   "id": "bat/cp_022",
+   "number": 72,
+   "municipality": "Barletta (BAT)",
+   "x": 604339.08,
+   "y": 4576757.18,
+   "seaward": [
+    0.522579,
+    0.852591
+   ],
+   "bbox": [
+    604089.08,
+    4576507.18,
+    604589.08,
+    4577007.18
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_022.jpg",
+   "lat": 41.335549,
+   "lon": 16.246965
+  },
+  {
+   "id": "bat/cp_023",
+   "number": 73,
+   "municipality": "Barletta (BAT)",
+   "x": 605195.59,
+   "y": 4576242.78,
+   "seaward": [
+    0.503563,
+    0.863959
+   ],
+   "bbox": [
+    604945.59,
+    4575992.78,
+    605445.59,
+    4576492.78
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_023.jpg",
+   "lat": 41.330805,
+   "lon": 16.25711
+  },
+  {
+   "id": "bat/cp_024",
+   "number": 74,
+   "municipality": "Barletta (BAT)",
+   "x": 606095.21,
+   "y": 4575810.58,
+   "seaward": [
+    0.364689,
+    0.931129
+   ],
+   "bbox": [
+    605845.21,
+    4575560.58,
+    606345.21,
+    4576060.58
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_024.jpg",
+   "lat": 41.326795,
+   "lon": 16.267782
+  },
+  {
+   "id": "bat/cp_025",
+   "number": 75,
+   "municipality": "Barletta (BAT)",
+   "x": 607050.7,
+   "y": 4575537.21,
+   "seaward": [
+    0.048905,
+    0.998803
+   ],
+   "bbox": [
+    606800.7,
+    4575287.21,
+    607300.7,
+    4575787.21
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_025.jpg",
+   "lat": 41.324207,
+   "lon": 16.279149
+  },
+  {
+   "id": "bat/cp_026",
+   "number": 76,
+   "municipality": "Barletta (BAT)",
+   "x": 607914.63,
+   "y": 4575367.25,
+   "seaward": [
+    0.492547,
+    0.870286
+   ],
+   "bbox": [
+    607664.63,
+    4575117.25,
+    608164.63,
+    4575617.25
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_026.jpg",
+   "lat": 41.322561,
+   "lon": 16.28944
+  },
+  {
+   "id": "bat/cp_027",
+   "number": 77,
+   "municipality": "Barletta (BAT)",
+   "x": 608859.68,
+   "y": 4575117.81,
+   "seaward": [
+    0.471174,
+    0.88204
+   ],
+   "bbox": [
+    608609.68,
+    4574867.81,
+    609109.68,
+    4575367.81
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_027.jpg",
+   "lat": 41.320187,
+   "lon": 16.300684
+  },
+  {
+   "id": "bat/cp_028",
+   "number": 78,
+   "municipality": "Barletta (BAT)",
+   "x": 609775.49,
+   "y": 4574726.64,
+   "seaward": [
+    0.297816,
+    0.954623
+   ],
+   "bbox": [
+    609525.49,
+    4574476.64,
+    610025.49,
+    4574976.64
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_028.jpg",
+   "lat": 41.316541,
+   "lon": 16.311553
+  },
+  {
+   "id": "bat/cp_029",
+   "number": 79,
+   "municipality": "Barletta (BAT)",
+   "x": 610729.38,
+   "y": 4574429.38,
+   "seaward": [
+    0.297523,
+    0.954715
+   ],
+   "bbox": [
+    610479.38,
+    4574179.38,
+    610979.38,
+    4574679.38
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_029.jpg",
+   "lat": 41.313733,
+   "lon": 16.322893
+  },
+  {
+   "id": "bat/cp_030",
+   "number": 80,
+   "municipality": "Barletta (BAT)",
+   "x": 611697.38,
+   "y": 4574187.28,
+   "seaward": [
+    0.170859,
+    0.985295
+   ],
+   "bbox": [
+    611447.38,
+    4573937.28,
+    611947.38,
+    4574437.28
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_030.jpg",
+   "lat": 41.31142,
+   "lon": 16.33441
+  },
+  {
+   "id": "bat/cp_031",
+   "number": 81,
+   "municipality": "Barletta (BAT)",
+   "x": 612654.55,
+   "y": 4573918.04,
+   "seaward": [
+    0.36126,
+    0.932465
+   ],
+   "bbox": [
+    612404.55,
+    4573668.04,
+    612904.55,
+    4574168.04
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_031.jpg",
+   "lat": 41.308862,
+   "lon": 16.345792
+  },
+  {
+   "id": "bat/cp_032",
+   "number": 82,
+   "municipality": "Trani (BAT)",
+   "x": 613576.93,
+   "y": 4573536.91,
+   "seaward": [
+    0.339989,
+    0.940429
+   ],
+   "bbox": [
+    613326.93,
+    4573286.91,
+    613826.93,
+    4573786.91
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_032.jpg",
+   "lat": 41.3053,
+   "lon": 16.356737
+  },
+  {
+   "id": "bat/cp_033",
+   "number": 83,
+   "municipality": "Trani (BAT)",
+   "x": 614444.6,
+   "y": 4573047.76,
+   "seaward": [
+    0.542055,
+    0.840343
+   ],
+   "bbox": [
+    614194.6,
+    4572797.76,
+    614694.6,
+    4573297.76
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_033.jpg",
+   "lat": 41.300773,
+   "lon": 16.367007
+  },
+  {
+   "id": "bat/cp_034",
+   "number": 84,
+   "municipality": "Trani (BAT)",
+   "x": 615281.28,
+   "y": 4572501.79,
+   "seaward": [
+    0.571479,
+    0.820617
+   ],
+   "bbox": [
+    615031.28,
+    4572251.79,
+    615531.28,
+    4572751.79
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_034.jpg",
+   "lat": 41.295737,
+   "lon": 16.376895
+  },
+  {
+   "id": "bat/cp_035",
+   "number": 85,
+   "municipality": "Trani (BAT)",
+   "x": 616104.63,
+   "y": 4571935.98,
+   "seaward": [
+    0.495775,
+    0.868451
+   ],
+   "bbox": [
+    615854.63,
+    4571685.98,
+    616354.63,
+    4572185.98
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_035.jpg",
+   "lat": 41.290524,
+   "lon": 16.386618
+  },
+  {
+   "id": "bat/cp_036",
+   "number": 86,
+   "municipality": "Trani (BAT)",
+   "x": 617004.15,
+   "y": 4571501.51,
+   "seaward": [
+    0.432149,
+    0.901802
+   ],
+   "bbox": [
+    616754.15,
+    4571251.51,
+    617254.15,
+    4571751.51
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_036.jpg",
+   "lat": 41.286482,
+   "lon": 16.397274
+  },
+  {
+   "id": "bat/cp_037",
+   "number": 87,
+   "municipality": "Trani (BAT)",
+   "x": 617960.88,
+   "y": 4571259.43,
+   "seaward": [
+    0.184732,
+    0.982789
+   ],
+   "bbox": [
+    617710.88,
+    4571009.43,
+    618210.88,
+    4571509.43
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_037.jpg",
+   "lat": 41.284163,
+   "lon": 16.40865
+  },
+  {
+   "id": "bat/cp_038",
+   "number": 88,
+   "municipality": "Trani (BAT)",
+   "x": 618917.23,
+   "y": 4571028.75,
+   "seaward": [
+    0.636439,
+    0.771327
+   ],
+   "bbox": [
+    618667.23,
+    4570778.75,
+    619167.23,
+    4571278.75
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_038.jpg",
+   "lat": 41.281945,
+   "lon": 16.420022
+  },
+  {
+   "id": "bat/cp_039",
+   "number": 89,
+   "municipality": "Trani (BAT)",
+   "x": 619609.12,
+   "y": 4570309.04,
+   "seaward": [
+    0.671285,
+    0.741199
+   ],
+   "bbox": [
+    619359.12,
+    4570059.04,
+    619859.12,
+    4570559.04
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_039.jpg",
+   "lat": 41.275362,
+   "lon": 16.42814
+  },
+  {
+   "id": "bat/cp_040",
+   "number": 90,
+   "municipality": "Trani (BAT)",
+   "x": 620360.47,
+   "y": 4569651.28,
+   "seaward": [
+    0.608351,
+    0.793668
+   ],
+   "bbox": [
+    620110.47,
+    4569401.28,
+    620610.47,
+    4569901.28
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_040.jpg",
+   "lat": 41.269327,
+   "lon": 16.436978
+  },
+  {
+   "id": "bat/cp_041",
+   "number": 91,
+   "municipality": "Trani (BAT)",
+   "x": 621134.6,
+   "y": 4569020.73,
+   "seaward": [
+    0.66738,
+    0.744718
+   ],
+   "bbox": [
+    620884.6,
+    4568770.73,
+    621384.6,
+    4569270.73
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_041.jpg",
+   "lat": 41.263533,
+   "lon": 16.446093
+  },
+  {
+   "id": "bat/cp_042",
+   "number": 92,
+   "municipality": "Trani (BAT)",
+   "x": 622027.82,
+   "y": 4568620.18,
+   "seaward": [
+    0.145121,
+    0.989414
+   ],
+   "bbox": [
+    621777.82,
+    4568370.18,
+    622277.82,
+    4568870.18
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_042.jpg",
+   "lat": 41.259792,
+   "lon": 16.456672
+  },
+  {
+   "id": "bat/cp_043",
+   "number": 93,
+   "municipality": "Trani (BAT)",
+   "x": 622925.19,
+   "y": 4568201.14,
+   "seaward": [
+    0.402551,
+    0.915398
+   ],
+   "bbox": [
+    622675.19,
+    4567951.14,
+    623175.19,
+    4568451.14
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_043.jpg",
+   "lat": 41.255883,
+   "lon": 16.467297
+  },
+  {
+   "id": "bat/cp_044",
+   "number": 94,
+   "municipality": "Bisceglie (BAT)",
+   "x": 623883.75,
+   "y": 4568134.32,
+   "seaward": [
+    0.507987,
+    0.861365
+   ],
+   "bbox": [
+    623633.75,
+    4567884.32,
+    624133.75,
+    4568384.32
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_044.jpg",
+   "lat": 41.255134,
+   "lon": 16.478721
+  },
+  {
+   "id": "bat/cp_045",
+   "number": 95,
+   "municipality": "Bisceglie (BAT)",
+   "x": 624736.56,
+   "y": 4567659.54,
+   "seaward": [
+    0.1726,
+    0.984992
+   ],
+   "bbox": [
+    624486.56,
+    4567409.54,
+    624986.56,
+    4567909.54
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_045.jpg",
+   "lat": 41.250728,
+   "lon": 16.4888
+  },
+  {
+   "id": "bat/cp_046",
+   "number": 96,
+   "municipality": "Bisceglie (BAT)",
+   "x": 625705.74,
+   "y": 4567434.76,
+   "seaward": [
+    0.365146,
+    0.93095
+   ],
+   "bbox": [
+    625455.74,
+    4567184.76,
+    625955.74,
+    4567684.76
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_046.jpg",
+   "lat": 41.248554,
+   "lon": 16.500318
+  },
+  {
+   "id": "bat/cp_047",
+   "number": 97,
+   "municipality": "Bisceglie (BAT)",
+   "x": 626316.53,
+   "y": 4566880.5,
+   "seaward": [
+    -0.013889,
+    0.999904
+   ],
+   "bbox": [
+    626066.53,
+    4566630.5,
+    626566.53,
+    4567130.5
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_047.jpg",
+   "lat": 41.243468,
+   "lon": 16.507491
+  },
+  {
+   "id": "bat/cp_048",
+   "number": 98,
+   "municipality": "Bisceglie (BAT)",
+   "x": 627306.27,
+   "y": 4566837.06,
+   "seaward": [
+    0.313407,
+    0.949619
+   ],
+   "bbox": [
+    627056.27,
+    4566587.06,
+    627556.27,
+    4567087.06
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_048.jpg",
+   "lat": 41.242921,
+   "lon": 16.519289
+  },
+  {
+   "id": "bat/cp_049",
+   "number": 99,
+   "municipality": "Bisceglie (BAT)",
+   "x": 628228.54,
+   "y": 4566457.27,
+   "seaward": [
+    0.493582,
+    0.869699
+   ],
+   "bbox": [
+    627978.54,
+    4566207.27,
+    628478.54,
+    4566707.27
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_049.jpg",
+   "lat": 41.239356,
+   "lon": 16.530212
+  },
+  {
+   "id": "bat/cp_050",
+   "number": 100,
+   "municipality": "Bisceglie (BAT)",
+   "x": 628930.71,
+   "y": 4565755.12,
+   "seaward": [
+    0.76347,
+    0.645843
+   ],
+   "bbox": [
+    628680.71,
+    4565505.12,
+    629180.71,
+    4566005.12
+   ],
+   "chip_px": 1000,
+   "image": "bat_cp_050.jpg",
+   "lat": 41.232921,
+   "lon": 16.538441
+  },
+  {
+   "id": "brindisi/cp_001",
+   "number": 101,
+   "municipality": "Fasano (BRINDISI)",
+   "x": 701881.57,
+   "y": 4528842.15,
+   "seaward": [
+    0.714022,
+    0.700123
+   ],
+   "bbox": [
+    701631.57,
+    4528592.15,
+    702131.57,
+    4529092.15
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_001.jpg",
+   "lat": 40.885783,
+   "lon": 17.396217
+  },
+  {
+   "id": "brindisi/cp_002",
+   "number": 102,
+   "municipality": "Fasano (BRINDISI)",
+   "x": 703187.11,
+   "y": 4527513.53,
+   "seaward": [
+    0.7014,
+    0.712768
+   ],
+   "bbox": [
+    702937.11,
+    4527263.53,
+    703437.11,
+    4527763.53
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_002.jpg",
+   "lat": 40.873502,
+   "lon": 17.411266
+  },
+  {
+   "id": "brindisi/cp_003",
+   "number": 103,
+   "municipality": "Fasano (BRINDISI)",
+   "x": 704615.86,
+   "y": 4526325.41,
+   "seaward": [
+    0.566495,
+    0.824065
+   ],
+   "bbox": [
+    704365.86,
+    4526075.41,
+    704865.86,
+    4526575.41
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_003.jpg",
+   "lat": 40.862453,
+   "lon": 17.427816
+  },
+  {
+   "id": "brindisi/cp_004",
+   "number": 104,
+   "municipality": "Fasano (BRINDISI)",
+   "x": 706235.05,
+   "y": 4525420.01,
+   "seaward": [
+    0.426208,
+    0.904625
+   ],
+   "bbox": [
+    705985.05,
+    4525170.01,
+    706485.05,
+    4525670.01
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_004.jpg",
+   "lat": 40.853899,
+   "lon": 17.446712
+  },
+  {
+   "id": "brindisi/cp_005",
+   "number": 105,
+   "municipality": "Fasano (BRINDISI)",
+   "x": 707789.41,
+   "y": 4524399.9,
+   "seaward": [
+    0.60467,
+    0.796476
+   ],
+   "bbox": [
+    707539.41,
+    4524149.9,
+    708039.41,
+    4524649.9
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_005.jpg",
+   "lat": 40.844325,
+   "lon": 17.464795
+  },
+  {
+   "id": "brindisi/cp_006",
+   "number": 106,
+   "municipality": "Fasano (BRINDISI)",
+   "x": 708537.54,
+   "y": 4523054.31,
+   "seaward": [
+    0.568813,
+    0.822467
+   ],
+   "bbox": [
+    708287.54,
+    4522804.31,
+    708787.54,
+    4523304.31
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_006.jpg",
+   "lat": 40.832025,
+   "lon": 17.473211
+  },
+  {
+   "id": "brindisi/cp_007",
+   "number": 107,
+   "municipality": "Fasano (BRINDISI)",
+   "x": 710176.12,
+   "y": 4522168.82,
+   "seaward": [
+    0.468012,
+    0.883722
+   ],
+   "bbox": [
+    709926.12,
+    4521918.82,
+    710426.12,
+    4522418.82
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_007.jpg",
+   "lat": 40.823637,
+   "lon": 17.492329
+  },
+  {
+   "id": "brindisi/cp_008",
+   "number": 108,
+   "municipality": "Fasano (BRINDISI)",
+   "x": 711842.49,
+   "y": 4521340.28,
+   "seaward": [
+    0.459936,
+    0.887952
+   ],
+   "bbox": [
+    711592.49,
+    4521090.28,
+    712092.49,
+    4521590.28
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_008.jpg",
+   "lat": 40.815752,
+   "lon": 17.511789
+  },
+  {
+   "id": "brindisi/cp_009",
+   "number": 109,
+   "municipality": "Ostuni (BRINDISI)",
+   "x": 713549.34,
+   "y": 4520596.67,
+   "seaward": [
+    0.372329,
+    0.928101
+   ],
+   "bbox": [
+    713299.34,
+    4520346.67,
+    713799.34,
+    4520846.67
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_009.jpg",
+   "lat": 40.808618,
+   "lon": 17.531754
+  },
+  {
+   "id": "brindisi/cp_010",
+   "number": 110,
+   "municipality": "Ostuni (BRINDISI)",
+   "x": 715219.92,
+   "y": 4519792.48,
+   "seaward": [
+    0.531149,
+    0.847278
+   ],
+   "bbox": [
+    714969.92,
+    4519542.48,
+    715469.92,
+    4520042.48
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_010.jpg",
+   "lat": 40.800944,
+   "lon": 17.551264
+  },
+  {
+   "id": "brindisi/cp_011",
+   "number": 111,
+   "municipality": "Ostuni (BRINDISI)",
+   "x": 716986.49,
+   "y": 4519296.66,
+   "seaward": [
+    0.320647,
+    0.947199
+   ],
+   "bbox": [
+    716736.49,
+    4519046.66,
+    717236.49,
+    4519546.66
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_011.jpg",
+   "lat": 40.796017,
+   "lon": 17.572013
+  },
+  {
+   "id": "brindisi/cp_012",
+   "number": 112,
+   "municipality": "Ostuni (BRINDISI)",
+   "x": 718742.48,
+   "y": 4518676.11,
+   "seaward": [
+    0.365043,
+    0.93099
+   ],
+   "bbox": [
+    718492.48,
+    4518426.11,
+    718992.48,
+    4518926.11
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_012.jpg",
+   "lat": 40.789967,
+   "lon": 17.592589
+  },
+  {
+   "id": "brindisi/cp_013",
+   "number": 113,
+   "municipality": "Ostuni (BRINDISI)",
+   "x": 720526.85,
+   "y": 4518193.18,
+   "seaward": [
+    0.228316,
+    0.973587
+   ],
+   "bbox": [
+    720276.85,
+    4517943.18,
+    720776.85,
+    4518443.18
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_013.jpg",
+   "lat": 40.785144,
+   "lon": 17.613547
+  },
+  {
+   "id": "brindisi/cp_014",
+   "number": 114,
+   "municipality": "Ostuni (BRINDISI)",
+   "x": 722314.04,
+   "y": 4517672.72,
+   "seaward": [
+    0.345465,
+    0.938432
+   ],
+   "bbox": [
+    722064.04,
+    4517422.72,
+    722564.04,
+    4517922.72
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_014.jpg",
+   "lat": 40.779979,
+   "lon": 17.634521
+  },
+  {
+   "id": "brindisi/cp_015",
+   "number": 115,
+   "municipality": "Ostuni (BRINDISI)",
+   "x": 724073.0,
+   "y": 4517060.07,
+   "seaward": [
+    0.322223,
+    0.946664
+   ],
+   "bbox": [
+    723823.0,
+    4516810.07,
+    724323.0,
+    4517310.07
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_015.jpg",
+   "lat": 40.773988,
+   "lon": 17.655124
+  },
+  {
+   "id": "brindisi/cp_016",
+   "number": 116,
+   "municipality": "Ostuni (BRINDISI)",
+   "x": 725846.42,
+   "y": 4516492.39,
+   "seaward": [
+    0.102848,
+    0.994697
+   ],
+   "bbox": [
+    725596.42,
+    4516242.39,
+    726096.42,
+    4516742.39
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_016.jpg",
+   "lat": 40.768394,
+   "lon": 17.675911
+  },
+  {
+   "id": "brindisi/cp_017",
+   "number": 117,
+   "municipality": "Carovigno (BRINDISI)",
+   "x": 727534.67,
+   "y": 4515788.0,
+   "seaward": [
+    0.393391,
+    0.919371
+   ],
+   "bbox": [
+    727284.67,
+    4515538.0,
+    727784.67,
+    4516038.0
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_017.jpg",
+   "lat": 40.76159,
+   "lon": 17.695637
+  },
+  {
+   "id": "brindisi/cp_018",
+   "number": 118,
+   "municipality": "Carovigno (BRINDISI)",
+   "x": 729230.24,
+   "y": 4515040.69,
+   "seaward": [
+    0.50249,
+    0.864583
+   ],
+   "bbox": [
+    728980.24,
+    4514790.69,
+    729480.24,
+    4515290.69
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_018.jpg",
+   "lat": 40.754395,
+   "lon": 17.71543
+  },
+  {
+   "id": "brindisi/cp_019",
+   "number": 119,
+   "municipality": "Carovigno (BRINDISI)",
+   "x": 730761.68,
+   "y": 4513995.87,
+   "seaward": [
+    0.605408,
+    0.795915
+   ],
+   "bbox": [
+    730511.68,
+    4513745.87,
+    731011.68,
+    4514245.87
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_019.jpg",
+   "lat": 40.744565,
+   "lon": 17.733166
+  },
+  {
+   "id": "brindisi/cp_020",
+   "number": 120,
+   "municipality": "Carovigno (BRINDISI)",
+   "x": 732131.57,
+   "y": 4512736.62,
+   "seaward": [
+    0.563771,
+    0.825931
+   ],
+   "bbox": [
+    731881.57,
+    4512486.62,
+    732381.57,
+    4512986.62
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_020.jpg",
+   "lat": 40.732849,
+   "lon": 17.748907
+  },
+  {
+   "id": "brindisi/cp_021",
+   "number": 121,
+   "municipality": "Carovigno (BRINDISI)",
+   "x": 733740.56,
+   "y": 4511798.06,
+   "seaward": [
+    0.506246,
+    0.862389
+   ],
+   "bbox": [
+    733490.56,
+    4511548.06,
+    733990.56,
+    4512048.06
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_021.jpg",
+   "lat": 40.723948,
+   "lon": 17.767589
+  },
+  {
+   "id": "brindisi/cp_022",
+   "number": 122,
+   "municipality": "Carovigno (BRINDISI)",
+   "x": 735470.59,
+   "y": 4511157.15,
+   "seaward": [
+    0.287518,
+    0.957775
+   ],
+   "bbox": [
+    735220.59,
+    4510907.15,
+    735720.59,
+    4511407.15
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_022.jpg",
+   "lat": 40.717689,
+   "lon": 17.787809
+  },
+  {
+   "id": "brindisi/cp_023",
+   "number": 123,
+   "municipality": "Carovigno (BRINDISI)",
+   "x": 736592.69,
+   "y": 4510172.99,
+   "seaward": [
+    0.549422,
+    0.835545
+   ],
+   "bbox": [
+    736342.69,
+    4509922.99,
+    736842.69,
+    4510422.99
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_023.jpg",
+   "lat": 40.708512,
+   "lon": 17.800708
+  },
+  {
+   "id": "brindisi/cp_024",
+   "number": 124,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 738180.59,
+   "y": 4509202.2,
+   "seaward": [
+    0.462323,
+    0.886712
+   ],
+   "bbox": [
+    737930.59,
+    4508952.2,
+    738430.59,
+    4509452.2
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_024.jpg",
+   "lat": 40.69932,
+   "lon": 17.819115
+  },
+  {
+   "id": "brindisi/cp_025",
+   "number": 125,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 739847.45,
+   "y": 4508372.07,
+   "seaward": [
+    0.378282,
+    0.92569
+   ],
+   "bbox": [
+    739597.45,
+    4508122.07,
+    740097.45,
+    4508622.07
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_025.jpg",
+   "lat": 40.691367,
+   "lon": 17.838504
+  },
+  {
+   "id": "brindisi/cp_026",
+   "number": 126,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 741673.57,
+   "y": 4508022.29,
+   "seaward": [
+    0.158742,
+    0.98732
+   ],
+   "bbox": [
+    741423.57,
+    4507772.29,
+    741923.57,
+    4508272.29
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_026.jpg",
+   "lat": 40.687687,
+   "lon": 17.859955
+  },
+  {
+   "id": "brindisi/cp_027",
+   "number": 127,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 743512.71,
+   "y": 4507726.97,
+   "seaward": [
+    0.144735,
+    0.98947
+   ],
+   "bbox": [
+    743262.71,
+    4507476.97,
+    743762.71,
+    4507976.97
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_027.jpg",
+   "lat": 40.684489,
+   "lon": 17.881578
+  },
+  {
+   "id": "brindisi/cp_028",
+   "number": 128,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 745361.22,
+   "y": 4507518.49,
+   "seaward": [
+    0.063055,
+    0.99801
+   ],
+   "bbox": [
+    745111.22,
+    4507268.49,
+    745611.22,
+    4507768.49
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_028.jpg",
+   "lat": 40.682065,
+   "lon": 17.903344
+  },
+  {
+   "id": "brindisi/cp_029",
+   "number": 129,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 747209.76,
+   "y": 4507298.35,
+   "seaward": [
+    0.09216,
+    0.995744
+   ],
+   "bbox": [
+    746959.76,
+    4507048.35,
+    747459.76,
+    4507548.35
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_029.jpg",
+   "lat": 40.679533,
+   "lon": 17.925104
+  },
+  {
+   "id": "brindisi/cp_030",
+   "number": 130,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 748311.67,
+   "y": 4507915.79,
+   "seaward": [
+    0.595585,
+    0.803292
+   ],
+   "bbox": [
+    748061.67,
+    4507665.79,
+    748561.67,
+    4508165.79
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_030.jpg",
+   "lat": 40.684757,
+   "lon": 17.938371
+  },
+  {
+   "id": "brindisi/cp_031",
+   "number": 131,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 749109.74,
+   "y": 4506275.67,
+   "seaward": [
+    0.895015,
+    0.446035
+   ],
+   "bbox": [
+    748859.74,
+    4506025.67,
+    749359.74,
+    4506525.67
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_031.jpg",
+   "lat": 40.66976,
+   "lon": 17.947152
+  },
+  {
+   "id": "brindisi/cp_032",
+   "number": 132,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 750691.49,
+   "y": 4505571.98,
+   "seaward": [
+    0.019214,
+    -0.999815
+   ],
+   "bbox": [
+    750441.49,
+    4505321.98,
+    750941.49,
+    4505821.98
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_032.jpg",
+   "lat": 40.662951,
+   "lon": 17.965561
+  },
+  {
+   "id": "brindisi/cp_033",
+   "number": 133,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 750929.55,
+   "y": 4504954.81,
+   "seaward": [
+    -0.283496,
+    0.958974
+   ],
+   "bbox": [
+    750679.55,
+    4504704.81,
+    751179.55,
+    4505204.81
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_033.jpg",
+   "lat": 40.657326,
+   "lon": 17.968127
+  },
+  {
+   "id": "brindisi/cp_034",
+   "number": 134,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 750294.51,
+   "y": 4504772.93,
+   "seaward": [
+    0.963172,
+    -0.268885
+   ],
+   "bbox": [
+    750044.51,
+    4504522.93,
+    750544.51,
+    4505022.93
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_034.jpg",
+   "lat": 40.655882,
+   "lon": 17.960553
+  },
+  {
+   "id": "brindisi/cp_035",
+   "number": 135,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 749063.62,
+   "y": 4503429.73,
+   "seaward": [
+    0.292836,
+    -0.956163
+   ],
+   "bbox": [
+    748813.62,
+    4503179.73,
+    749313.62,
+    4503679.73
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_035.jpg",
+   "lat": 40.64417,
+   "lon": 17.94548
+  },
+  {
+   "id": "brindisi/cp_036",
+   "number": 136,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 747688.96,
+   "y": 4502842.2,
+   "seaward": [
+    0.18164,
+    0.983365
+   ],
+   "bbox": [
+    747438.96,
+    4502592.2,
+    747938.96,
+    4503092.2
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_036.jpg",
+   "lat": 40.639297,
+   "lon": 17.929012
+  },
+  {
+   "id": "brindisi/cp_037",
+   "number": 137,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 749349.73,
+   "y": 4502962.69,
+   "seaward": [
+    0.861969,
+    0.506961
+   ],
+   "bbox": [
+    749099.73,
+    4502712.69,
+    749599.73,
+    4503212.69
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_037.jpg",
+   "lat": 40.639882,
+   "lon": 17.948674
+  },
+  {
+   "id": "brindisi/cp_038",
+   "number": 138,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 750291.11,
+   "y": 4503657.11,
+   "seaward": [
+    -0.440982,
+    0.897516
+   ],
+   "bbox": [
+    750041.11,
+    4503407.11,
+    750541.11,
+    4503907.11
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_038.jpg",
+   "lat": 40.645844,
+   "lon": 17.960069
+  },
+  {
+   "id": "brindisi/cp_039",
+   "number": 139,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 751942.06,
+   "y": 4503667.91,
+   "seaward": [
+    0.551097,
+    0.834441
+   ],
+   "bbox": [
+    751692.06,
+    4503417.91,
+    752192.06,
+    4503917.91
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_039.jpg",
+   "lat": 40.64544,
+   "lon": 17.979573
+  },
+  {
+   "id": "brindisi/cp_040",
+   "number": 140,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 753195.97,
+   "y": 4504161.68,
+   "seaward": [
+    0.116174,
+    0.993229
+   ],
+   "bbox": [
+    752945.97,
+    4503911.68,
+    753445.97,
+    4504411.68
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_040.jpg",
+   "lat": 40.649498,
+   "lon": 17.994582
+  },
+  {
+   "id": "brindisi/cp_041",
+   "number": 141,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 754787.41,
+   "y": 4503367.24,
+   "seaward": [
+    0.201653,
+    0.979457
+   ],
+   "bbox": [
+    754537.41,
+    4503117.24,
+    755037.41,
+    4503617.24
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_041.jpg",
+   "lat": 40.641862,
+   "lon": 18.013057
+  },
+  {
+   "id": "brindisi/cp_042",
+   "number": 142,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 755025.93,
+   "y": 4501764.1,
+   "seaward": [
+    0.963363,
+    0.2682
+   ],
+   "bbox": [
+    754775.93,
+    4501514.1,
+    755275.93,
+    4502014.1
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_042.jpg",
+   "lat": 40.627366,
+   "lon": 18.015225
+  },
+  {
+   "id": "brindisi/cp_043",
+   "number": 143,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 756028.03,
+   "y": 4500211.36,
+   "seaward": [
+    0.765097,
+    0.643915
+   ],
+   "bbox": [
+    755778.03,
+    4499961.36,
+    756278.03,
+    4500461.36
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_043.jpg",
+   "lat": 40.613087,
+   "lon": 18.026426
+  },
+  {
+   "id": "brindisi/cp_044",
+   "number": 144,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 757335.39,
+   "y": 4498891.77,
+   "seaward": [
+    0.649945,
+    0.759981
+   ],
+   "bbox": [
+    757085.39,
+    4498641.77,
+    757585.39,
+    4499141.77
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_044.jpg",
+   "lat": 40.60081,
+   "lon": 18.041321
+  },
+  {
+   "id": "brindisi/cp_045",
+   "number": 145,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 757447.47,
+   "y": 4497179.95,
+   "seaward": [
+    0.994124,
+    -0.108248
+   ],
+   "bbox": [
+    757197.47,
+    4496929.95,
+    757697.47,
+    4497429.95
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_045.jpg",
+   "lat": 40.585376,
+   "lon": 18.041945
+  },
+  {
+   "id": "brindisi/cp_046",
+   "number": 146,
+   "municipality": "Brindisi (BRINDISI)",
+   "x": 756899.6,
+   "y": 4495450.03,
+   "seaward": [
+    0.984706,
+    0.174226
+   ],
+   "bbox": [
+    756649.6,
+    4495200.03,
+    757149.6,
+    4495700.03
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_046.jpg",
+   "lat": 40.569983,
+   "lon": 18.034776
+  },
+  {
+   "id": "brindisi/cp_047",
+   "number": 147,
+   "municipality": "San Pietro Vernotico (BRINDISI)",
+   "x": 757875.35,
+   "y": 4493896.17,
+   "seaward": [
+    0.711741,
+    0.702442
+   ],
+   "bbox": [
+    757625.35,
+    4493646.17,
+    758125.35,
+    4494146.17
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_047.jpg",
+   "lat": 40.555701,
+   "lon": 18.045653
+  },
+  {
+   "id": "brindisi/cp_048",
+   "number": 148,
+   "municipality": "San Pietro Vernotico (BRINDISI)",
+   "x": 759291.05,
+   "y": 4492690.02,
+   "seaward": [
+    0.58888,
+    0.808221
+   ],
+   "bbox": [
+    759041.05,
+    4492440.02,
+    759541.05,
+    4492940.02
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_048.jpg",
+   "lat": 40.544409,
+   "lon": 18.061856
+  },
+  {
+   "id": "brindisi/cp_049",
+   "number": 149,
+   "municipality": "Torchiarolo (BRINDISI)",
+   "x": 760616.86,
+   "y": 4491550.16,
+   "seaward": [
+    0.964284,
+    0.264869
+   ],
+   "bbox": [
+    760366.86,
+    4491300.16,
+    760866.86,
+    4491800.16
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_049.jpg",
+   "lat": 40.533739,
+   "lon": 18.077021
+  },
+  {
+   "id": "brindisi/cp_050",
+   "number": 150,
+   "municipality": "Torchiarolo (BRINDISI)",
+   "x": 761634.94,
+   "y": 4490083.81,
+   "seaward": [
+    0.579629,
+    0.81488
+   ],
+   "bbox": [
+    761384.94,
+    4489833.81,
+    761884.94,
+    4490333.81
+   ],
+   "chip_px": 1000,
+   "image": "brindisi_cp_050.jpg",
+   "lat": 40.520227,
+   "lon": 18.088418
+  },
+  {
+   "id": "lecce/cp_001",
+   "number": 151,
+   "municipality": "Squinzano (LECCE)",
+   "x": 764124.62,
+   "y": 4488324.03,
+   "seaward": [
+    0.795803,
+    0.605555
+   ],
+   "bbox": [
+    763874.62,
+    4488074.03,
+    764374.62,
+    4488574.03
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_001.jpg",
+   "lat": 40.503608,
+   "lon": 18.117032
+  },
+  {
+   "id": "lecce/cp_002",
+   "number": 152,
+   "municipality": "Lecce (LECCE)",
+   "x": 767598.35,
+   "y": 4486186.87,
+   "seaward": [
+    0.304667,
+    0.952459
+   ],
+   "bbox": [
+    767348.35,
+    4485936.87,
+    767848.35,
+    4486436.87
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_002.jpg",
+   "lat": 40.483271,
+   "lon": 18.157066
+  },
+  {
+   "id": "lecce/cp_003",
+   "number": 153,
+   "municipality": "Lecce (LECCE)",
+   "x": 771397.01,
+   "y": 4484569.84,
+   "seaward": [
+    0.119015,
+    0.992892
+   ],
+   "bbox": [
+    771147.01,
+    4484319.84,
+    771647.01,
+    4484819.84
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_003.jpg",
+   "lat": 40.467494,
+   "lon": 18.201124
+  },
+  {
+   "id": "lecce/cp_004",
+   "number": 154,
+   "municipality": "Lecce (LECCE)",
+   "x": 774804.89,
+   "y": 4482126.28,
+   "seaward": [
+    0.64603,
+    0.763312
+   ],
+   "bbox": [
+    774554.89,
+    4481876.28,
+    775054.89,
+    4482376.28
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_004.jpg",
+   "lat": 40.444395,
+   "lon": 18.240203
+  },
+  {
+   "id": "lecce/cp_005",
+   "number": 155,
+   "municipality": "Lecce (LECCE)",
+   "x": 777625.78,
+   "y": 4479009.56,
+   "seaward": [
+    0.846216,
+    0.53284
+   ],
+   "bbox": [
+    777375.78,
+    4478759.56,
+    777875.78,
+    4479259.56
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_005.jpg",
+   "lat": 40.415425,
+   "lon": 18.272052
+  },
+  {
+   "id": "lecce/cp_006",
+   "number": 156,
+   "municipality": "Lecce (LECCE)",
+   "x": 780620.98,
+   "y": 4476129.79,
+   "seaward": [
+    0.975697,
+    -0.219123
+   ],
+   "bbox": [
+    780370.98,
+    4475879.79,
+    780870.98,
+    4476379.79
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_006.jpg",
+   "lat": 40.38852,
+   "lon": 18.306029
+  },
+  {
+   "id": "lecce/cp_007",
+   "number": 157,
+   "municipality": "Vernole (LECCE)",
+   "x": 783348.01,
+   "y": 4473169.95,
+   "seaward": [
+    0.575909,
+    0.817514
+   ],
+   "bbox": [
+    783098.01,
+    4472919.95,
+    783598.01,
+    4473419.95
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_007.jpg",
+   "lat": 40.360977,
+   "lon": 18.33679
+  },
+  {
+   "id": "lecce/cp_008",
+   "number": 158,
+   "municipality": "Vernole (LECCE)",
+   "x": 786346.11,
+   "y": 4470167.01,
+   "seaward": [
+    0.815628,
+    0.578577
+   ],
+   "bbox": [
+    786096.11,
+    4469917.01,
+    786596.11,
+    4470417.01
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_008.jpg",
+   "lat": 40.332947,
+   "lon": 18.370692
+  },
+  {
+   "id": "lecce/cp_009",
+   "number": 159,
+   "municipality": "Melendugno (LECCE)",
+   "x": 789171.03,
+   "y": 4467037.57,
+   "seaward": [
+    0.582356,
+    0.812934
+   ],
+   "bbox": [
+    788921.03,
+    4466787.57,
+    789421.03,
+    4467287.57
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_009.jpg",
+   "lat": 40.303829,
+   "lon": 18.402476
+  },
+  {
+   "id": "lecce/cp_010",
+   "number": 160,
+   "municipality": "Melendugno (LECCE)",
+   "x": 791608.71,
+   "y": 4463981.38,
+   "seaward": [
+    0.999482,
+    -0.032191
+   ],
+   "bbox": [
+    791358.71,
+    4463731.38,
+    791858.71,
+    4464231.38
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_010.jpg",
+   "lat": 40.275498,
+   "lon": 18.429718
+  },
+  {
+   "id": "lecce/cp_011",
+   "number": 161,
+   "municipality": "Otranto (LECCE)",
+   "x": 793602.07,
+   "y": 4460634.95,
+   "seaward": [
+    0.857115,
+    0.515125
+   ],
+   "bbox": [
+    793352.07,
+    4460384.95,
+    793852.07,
+    4460884.95
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_011.jpg",
+   "lat": 40.244706,
+   "lon": 18.451591
+  },
+  {
+   "id": "lecce/cp_012",
+   "number": 162,
+   "municipality": "Otranto (LECCE)",
+   "x": 794293.46,
+   "y": 4456804.16,
+   "seaward": [
+    0.996493,
+    -0.083677
+   ],
+   "bbox": [
+    794043.46,
+    4456554.16,
+    794543.46,
+    4457054.16
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_012.jpg",
+   "lat": 40.210013,
+   "lon": 18.457951
+  },
+  {
+   "id": "lecce/cp_013",
+   "number": 163,
+   "municipality": "Otranto (LECCE)",
+   "x": 796196.46,
+   "y": 4453170.93,
+   "seaward": [
+    0.970756,
+    0.240068
+   ],
+   "bbox": [
+    795946.46,
+    4452920.93,
+    796446.46,
+    4453420.93
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_013.jpg",
+   "lat": 40.17667,
+   "lon": 18.478601
+  },
+  {
+   "id": "lecce/cp_014",
+   "number": 164,
+   "municipality": "Otranto (LECCE)",
+   "x": 797903.13,
+   "y": 4449967.87,
+   "seaward": [
+    -0.464203,
+    0.885729
+   ],
+   "bbox": [
+    797653.13,
+    4449717.87,
+    798153.13,
+    4450217.87
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_014.jpg",
+   "lat": 40.147262,
+   "lon": 18.497129
+  },
+  {
+   "id": "lecce/cp_015",
+   "number": 165,
+   "municipality": "Otranto (LECCE)",
+   "x": 799124.85,
+   "y": 4446926.71,
+   "seaward": [
+    0.825269,
+    0.564739
+   ],
+   "bbox": [
+    798874.85,
+    4446676.71,
+    799374.85,
+    4447176.71
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_015.jpg",
+   "lat": 40.119481,
+   "lon": 18.510036
+  },
+  {
+   "id": "lecce/cp_016",
+   "number": 166,
+   "municipality": "Otranto (LECCE)",
+   "x": 798258.52,
+   "y": 4443706.19,
+   "seaward": [
+    0.676832,
+    -0.736138
+   ],
+   "bbox": [
+    798008.52,
+    4443456.19,
+    798508.52,
+    4443956.19
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_016.jpg",
+   "lat": 40.090827,
+   "lon": 18.498403
+  },
+  {
+   "id": "lecce/cp_017",
+   "number": 167,
+   "municipality": "Santa Cesarea Terme (LECCE)",
+   "x": 796699.97,
+   "y": 4440005.9,
+   "seaward": [
+    0.998852,
+    -0.047905
+   ],
+   "bbox": [
+    796449.97,
+    4439755.9,
+    796949.97,
+    4440255.9
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_017.jpg",
+   "lat": 40.0581,
+   "lon": 18.478458
+  },
+  {
+   "id": "lecce/cp_018",
+   "number": 168,
+   "municipality": "Santa Cesarea Terme (LECCE)",
+   "x": 794307.21,
+   "y": 4436899.14,
+   "seaward": [
+    0.531075,
+    -0.847325
+   ],
+   "bbox": [
+    794057.21,
+    4436649.14,
+    794557.21,
+    4437149.14
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_018.jpg",
+   "lat": 40.030998,
+   "lon": 18.449044
+  },
+  {
+   "id": "lecce/cp_019",
+   "number": 169,
+   "municipality": "Castro (LECCE)",
+   "x": 792792.31,
+   "y": 4433446.14,
+   "seaward": [
+    0.071048,
+    -0.997473
+   ],
+   "bbox": [
+    792542.31,
+    4433196.14,
+    793042.31,
+    4433696.14
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_019.jpg",
+   "lat": 40.00047,
+   "lon": 18.429764
+  },
+  {
+   "id": "lecce/cp_020",
+   "number": 170,
+   "municipality": "Andrano (LECCE)",
+   "x": 790976.87,
+   "y": 4430053.42,
+   "seaward": [
+    0.967478,
+    -0.252955
+   ],
+   "bbox": [
+    790726.87,
+    4429803.42,
+    791226.87,
+    4430303.42
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_020.jpg",
+   "lat": 39.970584,
+   "lon": 18.407016
+  },
+  {
+   "id": "lecce/cp_021",
+   "number": 171,
+   "municipality": "Tricase (LECCE)",
+   "x": 790277.83,
+   "y": 4425858.98,
+   "seaward": [
+    0.929561,
+    -0.368668
+   ],
+   "bbox": [
+    790027.83,
+    4425608.98,
+    790527.83,
+    4426108.98
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_021.jpg",
+   "lat": 39.933099,
+   "lon": 18.396975
+  },
+  {
+   "id": "lecce/cp_022",
+   "number": 172,
+   "municipality": "Tiggiano (LECCE)",
+   "x": 790406.63,
+   "y": 4421845.01,
+   "seaward": [
+    0.909098,
+    0.416582
+   ],
+   "bbox": [
+    790156.63,
+    4421595.01,
+    790656.63,
+    4422095.01
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_022.jpg",
+   "lat": 39.896953,
+   "lon": 18.396694
+  },
+  {
+   "id": "lecce/cp_023",
+   "number": 173,
+   "municipality": "Alessano (LECCE)",
+   "x": 790306.03,
+   "y": 4417879.65,
+   "seaward": [
+    0.940179,
+    -0.34068
+   ],
+   "bbox": [
+    790056.03,
+    4417629.65,
+    790556.03,
+    4418129.65
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_023.jpg",
+   "lat": 39.861322,
+   "lon": 18.393759
+  },
+  {
+   "id": "lecce/cp_024",
+   "number": 174,
+   "municipality": "Gagliano del Capo (LECCE)",
+   "x": 790009.06,
+   "y": 4414023.92,
+   "seaward": [
+    0.891681,
+    0.452665
+   ],
+   "bbox": [
+    789759.06,
+    4413773.92,
+    790259.06,
+    4414273.92
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_024.jpg",
+   "lat": 39.826744,
+   "lon": 18.388586
+  },
+  {
+   "id": "lecce/cp_025",
+   "number": 175,
+   "municipality": "Gagliano del Capo (LECCE)",
+   "x": 788499.86,
+   "y": 4410342.95,
+   "seaward": [
+    0.552058,
+    -0.833806
+   ],
+   "bbox": [
+    788249.86,
+    4410092.95,
+    788749.86,
+    4410592.95
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_025.jpg",
+   "lat": 39.79415,
+   "lon": 18.369362
+  },
+  {
+   "id": "lecce/cp_026",
+   "number": 176,
+   "municipality": "Castrignano del Capo (LECCE)",
+   "x": 785042.09,
+   "y": 4411096.13,
+   "seaward": [
+    -0.925784,
+    -0.378053
+   ],
+   "bbox": [
+    784792.09,
+    4410846.13,
+    785292.09,
+    4411346.13
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_026.jpg",
+   "lat": 39.802089,
+   "lon": 18.329371
+  },
+  {
+   "id": "lecce/cp_027",
+   "number": 177,
+   "municipality": "Pat\u00c3\u00b9 (LECCE)",
+   "x": 781844.64,
+   "y": 4413245.49,
+   "seaward": [
+    -0.422103,
+    -0.906548
+   ],
+   "bbox": [
+    781594.64,
+    4412995.49,
+    782094.64,
+    4413495.49
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_027.jpg",
+   "lat": 39.822488,
+   "lon": 18.293005
+  },
+  {
+   "id": "lecce/cp_028",
+   "number": 178,
+   "municipality": "Salve (LECCE)",
+   "x": 777982.39,
+   "y": 4414497.6,
+   "seaward": [
+    0.129601,
+    -0.991566
+   ],
+   "bbox": [
+    777732.39,
+    4414247.6,
+    778232.39,
+    4414747.6
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_028.jpg",
+   "lat": 39.835023,
+   "lon": 18.24848
+  },
+  {
+   "id": "lecce/cp_029",
+   "number": 179,
+   "municipality": "Salve (LECCE)",
+   "x": 773803.84,
+   "y": 4415003.01,
+   "seaward": [
+    -0.587716,
+    -0.809067
+   ],
+   "bbox": [
+    773553.84,
+    4414753.01,
+    774053.84,
+    4415253.01
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_029.jpg",
+   "lat": 39.840926,
+   "lon": 18.199933
+  },
+  {
+   "id": "lecce/cp_030",
+   "number": 180,
+   "municipality": "Ugento (LECCE)",
+   "x": 770144.43,
+   "y": 4417004.65,
+   "seaward": [
+    -0.293708,
+    -0.955895
+   ],
+   "bbox": [
+    769894.43,
+    4416754.65,
+    770394.43,
+    4417254.65
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_030.jpg",
+   "lat": 39.860105,
+   "lon": 18.158053
+  },
+  {
+   "id": "lecce/cp_031",
+   "number": 181,
+   "municipality": "Ugento (LECCE)",
+   "x": 766817.56,
+   "y": 4419578.41,
+   "seaward": [
+    -0.565187,
+    -0.824963
+   ],
+   "bbox": [
+    766567.56,
+    4419328.41,
+    767067.56,
+    4419828.41
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_031.jpg",
+   "lat": 39.884312,
+   "lon": 18.120266
+  },
+  {
+   "id": "lecce/cp_032",
+   "number": 182,
+   "municipality": "Alliste (LECCE)",
+   "x": 763339.96,
+   "y": 4421869.89,
+   "seaward": [
+    -0.70069,
+    -0.713466
+   ],
+   "bbox": [
+    763089.96,
+    4421619.89,
+    763589.96,
+    4422119.89
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_032.jpg",
+   "lat": 39.906015,
+   "lon": 18.080577
+  },
+  {
+   "id": "lecce/cp_033",
+   "number": 183,
+   "municipality": "Alliste (LECCE)",
+   "x": 760278.09,
+   "y": 4424751.22,
+   "seaward": [
+    -0.941658,
+    -0.336571
+   ],
+   "bbox": [
+    760028.09,
+    4424501.22,
+    760528.09,
+    4425001.22
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_033.jpg",
+   "lat": 39.932884,
+   "lon": 18.045956
+  },
+  {
+   "id": "lecce/cp_034",
+   "number": 184,
+   "municipality": "Racale (LECCE)",
+   "x": 758199.22,
+   "y": 4428255.06,
+   "seaward": [
+    -0.582433,
+    -0.812879
+   ],
+   "bbox": [
+    757949.22,
+    4428005.06,
+    758449.22,
+    4428505.06
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_034.jpg",
+   "lat": 39.965046,
+   "lon": 18.023048
+  },
+  {
+   "id": "lecce/cp_035",
+   "number": 185,
+   "municipality": "Gallipoli (LECCE)",
+   "x": 755675.01,
+   "y": 4431514.95,
+   "seaward": [
+    -0.938527,
+    -0.345205
+   ],
+   "bbox": [
+    755425.01,
+    4431264.95,
+    755925.01,
+    4431764.95
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_035.jpg",
+   "lat": 39.995143,
+   "lon": 17.994814
+  },
+  {
+   "id": "lecce/cp_036",
+   "number": 186,
+   "municipality": "Gallipoli (LECCE)",
+   "x": 757763.91,
+   "y": 4433706.4,
+   "seaward": [
+    -0.982618,
+    0.185638
+   ],
+   "bbox": [
+    757513.91,
+    4433456.4,
+    758013.91,
+    4433956.4
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_036.jpg",
+   "lat": 40.014226,
+   "lon": 18.02012
+  },
+  {
+   "id": "lecce/cp_037",
+   "number": 187,
+   "municipality": "Gallipoli (LECCE)",
+   "x": 756095.74,
+   "y": 4437436.29,
+   "seaward": [
+    -0.471681,
+    -0.881769
+   ],
+   "bbox": [
+    755845.74,
+    4437186.29,
+    756345.74,
+    4437686.29
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_037.jpg",
+   "lat": 40.048292,
+   "lon": 18.002072
+  },
+  {
+   "id": "lecce/cp_038",
+   "number": 188,
+   "municipality": "Gallipoli (LECCE)",
+   "x": 754317.0,
+   "y": 4438813.46,
+   "seaward": [
+    0.32038,
+    -0.947289
+   ],
+   "bbox": [
+    754067.0,
+    4438563.46,
+    754567.0,
+    4439063.46
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_038.jpg",
+   "lat": 40.061221,
+   "lon": 17.981788
+  },
+  {
+   "id": "lecce/cp_039",
+   "number": 189,
+   "municipality": "Gallipoli (LECCE)",
+   "x": 756251.32,
+   "y": 4440203.65,
+   "seaward": [
+    -0.945474,
+    0.325698
+   ],
+   "bbox": [
+    756001.32,
+    4439953.65,
+    756501.32,
+    4440453.65
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_039.jpg",
+   "lat": 40.073144,
+   "lon": 18.004988
+  },
+  {
+   "id": "lecce/cp_040",
+   "number": 190,
+   "municipality": "Gallipoli (LECCE)",
+   "x": 756453.07,
+   "y": 4444349.87,
+   "seaward": [
+    0.796534,
+    0.604594
+   ],
+   "bbox": [
+    756203.07,
+    4444099.87,
+    756703.07,
+    4444599.87
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_040.jpg",
+   "lat": 40.110387,
+   "lon": 18.008995
+  },
+  {
+   "id": "lecce/cp_041",
+   "number": 191,
+   "municipality": "Nard\u00c3\u00b2 (LECCE)",
+   "x": 754036.57,
+   "y": 4447442.36,
+   "seaward": [
+    -0.074232,
+    -0.997241
+   ],
+   "bbox": [
+    753786.57,
+    4447192.36,
+    754286.57,
+    4447692.36
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_041.jpg",
+   "lat": 40.138944,
+   "lon": 17.981895
+  },
+  {
+   "id": "lecce/cp_042",
+   "number": 192,
+   "municipality": "Nard\u00c3\u00b2 (LECCE)",
+   "x": 751102.53,
+   "y": 4450338.46,
+   "seaward": [
+    -0.762667,
+    -0.646791
+   ],
+   "bbox": [
+    750852.53,
+    4450088.46,
+    751352.53,
+    4450588.46
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_042.jpg",
+   "lat": 40.165883,
+   "lon": 17.948626
+  },
+  {
+   "id": "lecce/cp_043",
+   "number": 193,
+   "municipality": "Nard\u00c3\u00b2 (LECCE)",
+   "x": 748425.75,
+   "y": 4453363.33,
+   "seaward": [
+    -0.958007,
+    -0.286744
+   ],
+   "bbox": [
+    748175.75,
+    4453113.33,
+    748675.75,
+    4453613.33
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_043.jpg",
+   "lat": 40.193896,
+   "lon": 17.918399
+  },
+  {
+   "id": "lecce/cp_044",
+   "number": 194,
+   "municipality": "Nard\u00c3\u00b2 (LECCE)",
+   "x": 748338.37,
+   "y": 4457148.94,
+   "seaward": [
+    -0.594361,
+    -0.804198
+   ],
+   "bbox": [
+    748088.37,
+    4456898.94,
+    748588.37,
+    4457398.94
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_044.jpg",
+   "lat": 40.227984,
+   "lon": 17.918836
+  },
+  {
+   "id": "lecce/cp_045",
+   "number": 195,
+   "municipality": "Porto Cesareo (LECCE)",
+   "x": 746795.98,
+   "y": 4459220.81,
+   "seaward": [
+    0.740824,
+    0.671699
+   ],
+   "bbox": [
+    746545.98,
+    4458970.81,
+    747045.98,
+    4459470.81
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_045.jpg",
+   "lat": 40.247082,
+   "lon": 17.901526
+  },
+  {
+   "id": "lecce/cp_046",
+   "number": 196,
+   "municipality": "Porto Cesareo (LECCE)",
+   "x": 745742.67,
+   "y": 4460718.3,
+   "seaward": [
+    -0.746641,
+    -0.665227
+   ],
+   "bbox": [
+    745492.67,
+    4460468.3,
+    745992.67,
+    4460968.3
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_046.jpg",
+   "lat": 40.260866,
+   "lon": 17.889731
+  },
+  {
+   "id": "lecce/cp_047",
+   "number": 197,
+   "municipality": "Porto Cesareo (LECCE)",
+   "x": 742790.23,
+   "y": 4463356.1,
+   "seaward": [
+    -0.280902,
+    -0.959736
+   ],
+   "bbox": [
+    742540.23,
+    4463106.1,
+    743040.23,
+    4463606.1
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_047.jpg",
+   "lat": 40.285463,
+   "lon": 17.856052
+  },
+  {
+   "id": "lecce/cp_048",
+   "number": 198,
+   "municipality": "Porto Cesareo (LECCE)",
+   "x": 738881.28,
+   "y": 4463730.01,
+   "seaward": [
+    -0.038096,
+    -0.999274
+   ],
+   "bbox": [
+    738631.28,
+    4463480.01,
+    739131.28,
+    4463980.01
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_048.jpg",
+   "lat": 40.289953,
+   "lon": 17.810262
+  },
+  {
+   "id": "lecce/cp_049",
+   "number": 199,
+   "municipality": "Porto Cesareo (LECCE)",
+   "x": 734889.64,
+   "y": 4463998.99,
+   "seaward": [
+    -0.518403,
+    -0.855137
+   ],
+   "bbox": [
+    734639.64,
+    4463748.99,
+    735139.64,
+    4464248.99
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_049.jpg",
+   "lat": 40.293504,
+   "lon": 17.763454
+  },
+  {
+   "id": "lecce/cp_050",
+   "number": 200,
+   "municipality": "Porto Cesareo (LECCE)",
+   "x": 745532.14,
+   "y": 4460048.64,
+   "seaward": [
+    -0.230058,
+    -0.973177
+   ],
+   "bbox": [
+    745282.14,
+    4459798.64,
+    745782.14,
+    4460298.64
+   ],
+   "chip_px": 1000,
+   "image": "lecce_cp_050.jpg",
+   "lat": 40.254903,
+   "lon": 17.887002
+  },
+  {
+   "id": "taranto/cp_001",
+   "number": 201,
+   "municipality": "Manduria (TARANTO)",
+   "x": 733882.28,
+   "y": 4464263.56,
+   "seaward": [
+    0.220357,
+    -0.975419
+   ],
+   "bbox": [
+    733632.28,
+    4464013.56,
+    734132.28,
+    4464513.56
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_001.jpg",
+   "lat": 40.296168,
+   "lon": 17.751712
+  },
+  {
+   "id": "taranto/cp_002",
+   "number": 202,
+   "municipality": "Manduria (TARANTO)",
+   "x": 731767.39,
+   "y": 4464635.48,
+   "seaward": [
+    -0.169204,
+    -0.985581
+   ],
+   "bbox": [
+    731517.39,
+    4464385.48,
+    732017.39,
+    4464885.48
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_002.jpg",
+   "lat": 40.300104,
+   "lon": 17.726991
+  },
+  {
+   "id": "taranto/cp_003",
+   "number": 203,
+   "municipality": "Manduria (TARANTO)",
+   "x": 729516.86,
+   "y": 4464897.48,
+   "seaward": [
+    -0.087635,
+    -0.996153
+   ],
+   "bbox": [
+    729266.86,
+    4464647.48,
+    729766.86,
+    4465147.48
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_003.jpg",
+   "lat": 40.303082,
+   "lon": 17.700633
+  },
+  {
+   "id": "taranto/cp_004",
+   "number": 204,
+   "municipality": "Manduria (TARANTO)",
+   "x": 727253.89,
+   "y": 4464997.51,
+   "seaward": [
+    0.007651,
+    -0.999971
+   ],
+   "bbox": [
+    727003.89,
+    4464747.51,
+    727503.89,
+    4465247.51
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_004.jpg",
+   "lat": 40.304601,
+   "lon": 17.674069
+  },
+  {
+   "id": "taranto/cp_005",
+   "number": 205,
+   "municipality": "Manduria (TARANTO)",
+   "x": 724996.28,
+   "y": 4464812.48,
+   "seaward": [
+    0.117069,
+    -0.993124
+   ],
+   "bbox": [
+    724746.28,
+    4464562.48,
+    725246.28,
+    4465062.48
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_005.jpg",
+   "lat": 40.303546,
+   "lon": 17.647466
+  },
+  {
+   "id": "taranto/cp_006",
+   "number": 206,
+   "municipality": "Manduria (TARANTO)",
+   "x": 722747.98,
+   "y": 4464529.05,
+   "seaward": [
+    0.157051,
+    -0.987591
+   ],
+   "bbox": [
+    722497.98,
+    4464279.05,
+    722997.98,
+    4464779.05
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_006.jpg",
+   "lat": 40.301598,
+   "lon": 17.620938
+  },
+  {
+   "id": "taranto/cp_007",
+   "number": 207,
+   "municipality": "Maruggio (TARANTO)",
+   "x": 720500.8,
+   "y": 4464243.73,
+   "seaward": [
+    0.066657,
+    -0.997776
+   ],
+   "bbox": [
+    720250.8,
+    4463993.73,
+    720750.8,
+    4464493.73
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_007.jpg",
+   "lat": 40.299626,
+   "lon": 17.594425
+  },
+  {
+   "id": "taranto/cp_008",
+   "number": 208,
+   "municipality": "Maruggio (TARANTO)",
+   "x": 718247.79,
+   "y": 4464010.64,
+   "seaward": [
+    0.135575,
+    -0.990767
+   ],
+   "bbox": [
+    717997.79,
+    4463760.64,
+    718497.79,
+    4464260.64
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_008.jpg",
+   "lat": 40.298119,
+   "lon": 17.567862
+  },
+  {
+   "id": "taranto/cp_009",
+   "number": 209,
+   "municipality": "Maruggio (TARANTO)",
+   "x": 715999.49,
+   "y": 4463749.65,
+   "seaward": [
+    0.186689,
+    -0.982419
+   ],
+   "bbox": [
+    715749.49,
+    4463499.65,
+    716249.49,
+    4463999.65
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_009.jpg",
+   "lat": 40.296354,
+   "lon": 17.541345
+  },
+  {
+   "id": "taranto/cp_010",
+   "number": 210,
+   "municipality": "Maruggio (TARANTO)",
+   "x": 713751.68,
+   "y": 4463498.18,
+   "seaward": [
+    0.041935,
+    -0.99912
+   ],
+   "bbox": [
+    713501.68,
+    4463248.18,
+    714001.68,
+    4463748.18
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_010.jpg",
+   "lat": 40.294668,
+   "lon": 17.514839
+  },
+  {
+   "id": "taranto/cp_011",
+   "number": 211,
+   "municipality": "Torricella (TARANTO)",
+   "x": 712350.91,
+   "y": 4464824.54,
+   "seaward": [
+    -0.723312,
+    -0.690522
+   ],
+   "bbox": [
+    712100.91,
+    4464574.54,
+    712600.91,
+    4465074.54
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_011.jpg",
+   "lat": 40.306963,
+   "lon": 17.498813
+  },
+  {
+   "id": "taranto/cp_012",
+   "number": 212,
+   "municipality": "Torricella (TARANTO)",
+   "x": 710251.14,
+   "y": 4465500.63,
+   "seaward": [
+    -0.218811,
+    -0.975767
+   ],
+   "bbox": [
+    710001.14,
+    4465250.63,
+    710501.14,
+    4465750.63
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_012.jpg",
+   "lat": 40.31358,
+   "lon": 17.474349
+  },
+  {
+   "id": "taranto/cp_013",
+   "number": 213,
+   "municipality": "Lizzano (TARANTO)",
+   "x": 708414.21,
+   "y": 4466531.08,
+   "seaward": [
+    -0.847324,
+    -0.531077
+   ],
+   "bbox": [
+    708164.21,
+    4466281.08,
+    708664.21,
+    4466781.08
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_013.jpg",
+   "lat": 40.323315,
+   "lon": 17.453086
+  },
+  {
+   "id": "taranto/cp_014",
+   "number": 214,
+   "municipality": "Taranto (TARANTO)",
+   "x": 706433.27,
+   "y": 4467443.47,
+   "seaward": [
+    -0.249012,
+    -0.9685
+   ],
+   "bbox": [
+    706183.27,
+    4467193.47,
+    706683.27,
+    4467693.47
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_014.jpg",
+   "lat": 40.33202,
+   "lon": 17.430084
+  },
+  {
+   "id": "taranto/cp_015",
+   "number": 215,
+   "municipality": "Taranto (TARANTO)",
+   "x": 704178.86,
+   "y": 4467351.11,
+   "seaward": [
+    0.080281,
+    -0.996772
+   ],
+   "bbox": [
+    703928.86,
+    4467101.11,
+    704428.86,
+    4467601.11
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_015.jpg",
+   "lat": 40.331743,
+   "lon": 17.403538
+  },
+  {
+   "id": "taranto/cp_016",
+   "number": 216,
+   "municipality": "Pulsano (TARANTO)",
+   "x": 702436.01,
+   "y": 4468317.36,
+   "seaward": [
+    -0.88282,
+    -0.469712
+   ],
+   "bbox": [
+    702186.01,
+    4468067.36,
+    702686.01,
+    4468567.36
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_016.jpg",
+   "lat": 40.340865,
+   "lon": 17.383345
+  },
+  {
+   "id": "taranto/cp_017",
+   "number": 217,
+   "municipality": "Pulsano (TARANTO)",
+   "x": 700642.79,
+   "y": 4469435.64,
+   "seaward": [
+    -0.655235,
+    -0.755425
+   ],
+   "bbox": [
+    700392.79,
+    4469185.64,
+    700892.79,
+    4469685.64
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_017.jpg",
+   "lat": 40.351364,
+   "lon": 17.362601
+  },
+  {
+   "id": "taranto/cp_018",
+   "number": 218,
+   "municipality": "Pulsano (TARANTO)",
+   "x": 698754.19,
+   "y": 4470470.67,
+   "seaward": [
+    -0.654002,
+    -0.756493
+   ],
+   "bbox": [
+    698504.19,
+    4470220.67,
+    699004.19,
+    4470720.67
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_018.jpg",
+   "lat": 40.361133,
+   "lon": 17.340703
+  },
+  {
+   "id": "taranto/cp_019",
+   "number": 219,
+   "municipality": "Leporano (TARANTO)",
+   "x": 696617.82,
+   "y": 4470889.85,
+   "seaward": [
+    -0.493349,
+    -0.869832
+   ],
+   "bbox": [
+    696367.82,
+    4470639.85,
+    696867.82,
+    4471139.85
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_019.jpg",
+   "lat": 40.365413,
+   "lon": 17.315692
+  },
+  {
+   "id": "taranto/cp_020",
+   "number": 220,
+   "municipality": "Leporano (TARANTO)",
+   "x": 694901.15,
+   "y": 4472343.99,
+   "seaward": [
+    -0.302369,
+    -0.953191
+   ],
+   "bbox": [
+    694651.15,
+    4472093.99,
+    695151.15,
+    4472593.99
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_020.jpg",
+   "lat": 40.378906,
+   "lon": 17.295933
+  },
+  {
+   "id": "taranto/cp_021",
+   "number": 221,
+   "municipality": "Taranto (TARANTO)",
+   "x": 693094.92,
+   "y": 4473092.59,
+   "seaward": [
+    -0.513965,
+    -0.857811
+   ],
+   "bbox": [
+    692844.92,
+    4472842.59,
+    693344.92,
+    4473342.59
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_021.jpg",
+   "lat": 40.386065,
+   "lon": 17.274899
+  },
+  {
+   "id": "taranto/cp_022",
+   "number": 222,
+   "municipality": "Taranto (TARANTO)",
+   "x": 691047.47,
+   "y": 4474062.18,
+   "seaward": [
+    -0.400914,
+    -0.916116
+   ],
+   "bbox": [
+    690797.47,
+    4473812.18,
+    691297.47,
+    4474312.18
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_022.jpg",
+   "lat": 40.395266,
+   "lon": 17.251086
+  },
+  {
+   "id": "taranto/cp_023",
+   "number": 223,
+   "municipality": "Taranto (TARANTO)",
+   "x": 689061.47,
+   "y": 4475137.66,
+   "seaward": [
+    -0.573922,
+    -0.81891
+   ],
+   "bbox": [
+    688811.47,
+    4474887.66,
+    689311.47,
+    4475387.66
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_023.jpg",
+   "lat": 40.4054,
+   "lon": 17.228021
+  },
+  {
+   "id": "taranto/cp_024",
+   "number": 224,
+   "municipality": "Taranto (TARANTO)",
+   "x": 687059.69,
+   "y": 4475639.69,
+   "seaward": [
+    -0.890436,
+    -0.455108
+   ],
+   "bbox": [
+    686809.69,
+    4475389.69,
+    687309.69,
+    4475889.69
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_024.jpg",
+   "lat": 40.410372,
+   "lon": 17.204595
+  },
+  {
+   "id": "taranto/cp_025",
+   "number": 225,
+   "municipality": "Taranto (TARANTO)",
+   "x": 688166.87,
+   "y": 4477176.89,
+   "seaward": [
+    -0.232677,
+    0.972554
+   ],
+   "bbox": [
+    687916.87,
+    4476926.89,
+    688416.87,
+    4477426.89
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_025.jpg",
+   "lat": 40.423961,
+   "lon": 17.218089
+  },
+  {
+   "id": "taranto/cp_026",
+   "number": 226,
+   "municipality": "Taranto (TARANTO)",
+   "x": 690100.32,
+   "y": 4477959.48,
+   "seaward": [
+    -0.789018,
+    0.61437
+   ],
+   "bbox": [
+    689850.32,
+    4477709.48,
+    690350.32,
+    4478209.48
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_026.jpg",
+   "lat": 40.430567,
+   "lon": 17.241098
+  },
+  {
+   "id": "taranto/cp_027",
+   "number": 227,
+   "municipality": "Taranto (TARANTO)",
+   "x": 690907.13,
+   "y": 4480025.2,
+   "seaward": [
+    -0.998437,
+    -0.055897
+   ],
+   "bbox": [
+    690657.13,
+    4479775.2,
+    691157.13,
+    4480275.2
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_027.jpg",
+   "lat": 40.448978,
+   "lon": 17.251223
+  },
+  {
+   "id": "taranto/cp_028",
+   "number": 228,
+   "municipality": "Taranto (TARANTO)",
+   "x": 689995.49,
+   "y": 4482019.96,
+   "seaward": [
+    -0.713763,
+    -0.700388
+   ],
+   "bbox": [
+    689745.49,
+    4481769.96,
+    690245.49,
+    4482269.96
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_028.jpg",
+   "lat": 40.467144,
+   "lon": 17.241078
+  },
+  {
+   "id": "taranto/cp_029",
+   "number": 229,
+   "municipality": "Taranto (TARANTO)",
+   "x": 688332.83,
+   "y": 4483337.93,
+   "seaward": [
+    0.063201,
+    -0.998001
+   ],
+   "bbox": [
+    688082.83,
+    4483087.93,
+    688582.83,
+    4483587.93
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_029.jpg",
+   "lat": 40.479387,
+   "lon": 17.221871
+  },
+  {
+   "id": "taranto/cp_030",
+   "number": 230,
+   "municipality": "Taranto (TARANTO)",
+   "x": 686120.0,
+   "y": 4483018.5,
+   "seaward": [
+    0.027813,
+    -0.999613
+   ],
+   "bbox": [
+    685870.0,
+    4482768.5,
+    686370.0,
+    4483268.5
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_030.jpg",
+   "lat": 40.47701,
+   "lon": 17.19569
+  },
+  {
+   "id": "taranto/cp_031",
+   "number": 231,
+   "municipality": "Taranto (TARANTO)",
+   "x": 684932.42,
+   "y": 4484451.86,
+   "seaward": [
+    -0.993827,
+    -0.110937
+   ],
+   "bbox": [
+    684682.42,
+    4484201.86,
+    685182.42,
+    4484701.86
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_031.jpg",
+   "lat": 40.490179,
+   "lon": 17.182107
+  },
+  {
+   "id": "taranto/cp_032",
+   "number": 232,
+   "municipality": "Taranto (TARANTO)",
+   "x": 683607.65,
+   "y": 4485517.06,
+   "seaward": [
+    -0.671228,
+    -0.741251
+   ],
+   "bbox": [
+    683357.65,
+    4485267.06,
+    683857.65,
+    4485767.06
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_032.jpg",
+   "lat": 40.500063,
+   "lon": 17.166795
+  },
+  {
+   "id": "taranto/cp_033",
+   "number": 233,
+   "municipality": "Taranto (TARANTO)",
+   "x": 683269.49,
+   "y": 4485729.55,
+   "seaward": [
+    -0.694112,
+    0.719867
+   ],
+   "bbox": [
+    683019.49,
+    4485479.55,
+    683519.49,
+    4485979.55
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_033.jpg",
+   "lat": 40.502051,
+   "lon": 17.162868
+  },
+  {
+   "id": "taranto/cp_034",
+   "number": 234,
+   "municipality": "Taranto (TARANTO)",
+   "x": 682075.81,
+   "y": 4485046.56,
+   "seaward": [
+    0.698134,
+    -0.715967
+   ],
+   "bbox": [
+    681825.81,
+    4484796.56,
+    682325.81,
+    4485296.56
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_034.jpg",
+   "lat": 40.496165,
+   "lon": 17.148594
+  },
+  {
+   "id": "taranto/cp_035",
+   "number": 235,
+   "municipality": "Taranto (TARANTO)",
+   "x": 681779.43,
+   "y": 4486583.17,
+   "seaward": [
+    -0.599472,
+    -0.800395
+   ],
+   "bbox": [
+    681529.43,
+    4486333.17,
+    682029.43,
+    4486833.17
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_035.jpg",
+   "lat": 40.510063,
+   "lon": 17.14554
+  },
+  {
+   "id": "taranto/cp_036",
+   "number": 236,
+   "municipality": "Massafra (TARANTO)",
+   "x": 679730.58,
+   "y": 4487491.5,
+   "seaward": [
+    -0.159756,
+    -0.987157
+   ],
+   "bbox": [
+    679480.58,
+    4487241.5,
+    679980.58,
+    4487741.5
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_036.jpg",
+   "lat": 40.518687,
+   "lon": 17.121631
+  },
+  {
+   "id": "taranto/cp_037",
+   "number": 237,
+   "municipality": "Massafra (TARANTO)",
+   "x": 677471.81,
+   "y": 4487604.57,
+   "seaward": [
+    0.035532,
+    -0.999369
+   ],
+   "bbox": [
+    677221.81,
+    4487354.57,
+    677721.81,
+    4487854.57
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_037.jpg",
+   "lat": 40.520191,
+   "lon": 17.095016
+  },
+  {
+   "id": "taranto/cp_038",
+   "number": 238,
+   "municipality": "Massafra (TARANTO)",
+   "x": 675235.42,
+   "y": 4487269.57,
+   "seaward": [
+    0.28715,
+    -0.957886
+   ],
+   "bbox": [
+    674985.42,
+    4487019.57,
+    675485.42,
+    4487519.57
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_038.jpg",
+   "lat": 40.517651,
+   "lon": 17.06854
+  },
+  {
+   "id": "taranto/cp_039",
+   "number": 239,
+   "municipality": "Palagiano (TARANTO)",
+   "x": 673077.41,
+   "y": 4486578.02,
+   "seaward": [
+    0.33149,
+    -0.943459
+   ],
+   "bbox": [
+    672827.41,
+    4486328.02,
+    673327.41,
+    4486828.02
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_039.jpg",
+   "lat": 40.511878,
+   "lon": 17.042892
+  },
+  {
+   "id": "taranto/cp_040",
+   "number": 240,
+   "municipality": "Palagiano (TARANTO)",
+   "x": 671000.48,
+   "y": 4485674.32,
+   "seaward": [
+    0.464073,
+    -0.885797
+   ],
+   "bbox": [
+    670750.48,
+    4485424.32,
+    671250.48,
+    4485924.32
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_040.jpg",
+   "lat": 40.504172,
+   "lon": 17.018148
+  },
+  {
+   "id": "taranto/cp_041",
+   "number": 241,
+   "municipality": "Palagiano (TARANTO)",
+   "x": 669030.51,
+   "y": 4484554.7,
+   "seaward": [
+    0.550916,
+    -0.83456
+   ],
+   "bbox": [
+    668780.51,
+    4484304.7,
+    669280.51,
+    4484804.7
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_041.jpg",
+   "lat": 40.494495,
+   "lon": 16.994613
+  },
+  {
+   "id": "taranto/cp_042",
+   "number": 242,
+   "municipality": "Castellaneta (TARANTO)",
+   "x": 667182.16,
+   "y": 4483244.57,
+   "seaward": [
+    0.599391,
+    -0.800456
+   ],
+   "bbox": [
+    666932.16,
+    4482994.57,
+    667432.16,
+    4483494.57
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_042.jpg",
+   "lat": 40.483073,
+   "lon": 16.972469
+  },
+  {
+   "id": "taranto/cp_043",
+   "number": 243,
+   "municipality": "Castellaneta (TARANTO)",
+   "x": 665405.18,
+   "y": 4481838.53,
+   "seaward": [
+    0.642994,
+    -0.765871
+   ],
+   "bbox": [
+    665155.18,
+    4481588.53,
+    665655.18,
+    4482088.53
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_043.jpg",
+   "lat": 40.47077,
+   "lon": 16.951149
+  },
+  {
+   "id": "taranto/cp_044",
+   "number": 244,
+   "municipality": "Castellaneta (TARANTO)",
+   "x": 663722.84,
+   "y": 4480320.6,
+   "seaward": [
+    0.695956,
+    -0.718084
+   ],
+   "bbox": [
+    663472.84,
+    4480070.6,
+    663972.84,
+    4480570.6
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_044.jpg",
+   "lat": 40.457435,
+   "lon": 16.930923
+  },
+  {
+   "id": "taranto/cp_045",
+   "number": 245,
+   "municipality": "Castellaneta (TARANTO)",
+   "x": 662143.58,
+   "y": 4478696.42,
+   "seaward": [
+    0.742044,
+    -0.670351
+   ],
+   "bbox": [
+    661893.58,
+    4478446.42,
+    662393.58,
+    4478946.42
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_045.jpg",
+   "lat": 40.443121,
+   "lon": 16.911892
+  },
+  {
+   "id": "taranto/cp_046",
+   "number": 246,
+   "municipality": "Ginosa (TARANTO)",
+   "x": 660695.36,
+   "y": 4476958.13,
+   "seaward": [
+    0.807618,
+    -0.589706
+   ],
+   "bbox": [
+    660445.36,
+    4476708.13,
+    660945.36,
+    4477208.13
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_046.jpg",
+   "lat": 40.42775,
+   "lon": 16.894385
+  },
+  {
+   "id": "taranto/cp_047",
+   "number": 247,
+   "municipality": "Ginosa (TARANTO)",
+   "x": 659370.37,
+   "y": 4475119.5,
+   "seaward": [
+    0.817896,
+    -0.575366
+   ],
+   "bbox": [
+    659120.37,
+    4474869.5,
+    659620.37,
+    4475369.5
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_047.jpg",
+   "lat": 40.411449,
+   "lon": 16.878313
+  },
+  {
+   "id": "taranto/cp_048",
+   "number": 248,
+   "municipality": "Taranto (TARANTO)",
+   "x": 682197.6,
+   "y": 4480116.26,
+   "seaward": [
+    -0.444046,
+    0.896004
+   ],
+   "bbox": [
+    681947.6,
+    4479866.26,
+    682447.6,
+    4480366.26
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_048.jpg",
+   "lat": 40.451752,
+   "lon": 17.148615
+  },
+  {
+   "id": "taranto/cp_049",
+   "number": 249,
+   "municipality": "Taranto (TARANTO)",
+   "x": 683623.02,
+   "y": 4479660.56,
+   "seaward": [
+    0.488725,
+    -0.872438
+   ],
+   "bbox": [
+    683373.02,
+    4479410.56,
+    683873.02,
+    4479910.56
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_049.jpg",
+   "lat": 40.447336,
+   "lon": 17.165281
+  },
+  {
+   "id": "taranto/cp_050",
+   "number": 250,
+   "municipality": "Taranto (TARANTO)",
+   "x": 684427.15,
+   "y": 4478939.72,
+   "seaward": [
+    0.058187,
+    0.998306
+   ],
+   "bbox": [
+    684177.15,
+    4478689.72,
+    684677.15,
+    4479189.72
+   ],
+   "chip_px": 1000,
+   "image": "taranto_cp_050.jpg",
+   "lat": 40.440668,
+   "lon": 17.174548
+  }
+ ]
+}

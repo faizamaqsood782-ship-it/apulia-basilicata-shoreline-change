@@ -1,0 +1,1043 @@
+{
+ "items": [
+  {
+   "id": "2024-25",
+   "year": 2024,
+   "region_id": 25,
+   "role": "training",
+   "area_ha": 6442.0,
+   "municipality": "Ischitella",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.87829,
+   "lon": 15.74275,
+   "image": "2024_25.png"
+  },
+  {
+   "id": "2024-28",
+   "year": 2024,
+   "region_id": 28,
+   "role": "training",
+   "area_ha": 4393.1,
+   "municipality": "Lesina",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.88625,
+   "lon": 15.42735,
+   "image": "2024_28.png"
+  },
+  {
+   "id": "2024-121",
+   "year": 2024,
+   "region_id": 121,
+   "role": "training",
+   "area_ha": 963.8,
+   "municipality": "Zapponeta",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.41084,
+   "lon": 16.03784,
+   "image": "2024_121.png"
+  },
+  {
+   "id": "2024-114",
+   "year": 2024,
+   "region_id": 114,
+   "role": "training",
+   "area_ha": 471.7,
+   "municipality": "Zapponeta",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 98,
+   "draft_land_pct": 2,
+   "lat": 41.42145,
+   "lon": 15.98272,
+   "image": "2024_114.png"
+  },
+  {
+   "id": "2024-26",
+   "year": 2024,
+   "region_id": 26,
+   "role": "training",
+   "area_ha": 43.5,
+   "municipality": "Lesina",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 94,
+   "draft_land_pct": 6,
+   "lat": 41.90878,
+   "lon": 15.56043,
+   "image": "2024_26.png"
+  },
+  {
+   "id": "2024-99",
+   "year": 2024,
+   "region_id": 99,
+   "role": "training",
+   "area_ha": 24.9,
+   "municipality": "Manfredonia",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 99,
+   "draft_land_pct": 1,
+   "lat": 41.49805,
+   "lon": 15.91846,
+   "image": "2024_99.png"
+  },
+  {
+   "id": "2024-73",
+   "year": 2024,
+   "region_id": 73,
+   "role": "training",
+   "area_ha": 20.9,
+   "municipality": "Manfredonia",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 3,
+   "draft_land_pct": 97,
+   "lat": 41.61994,
+   "lon": 15.91551,
+   "image": "2024_73.png"
+  },
+  {
+   "id": "2024-69",
+   "year": 2024,
+   "region_id": 69,
+   "role": "training",
+   "area_ha": 14.8,
+   "municipality": "Manfredonia",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.62281,
+   "lon": 15.94544,
+   "image": "2024_69.png"
+  },
+  {
+   "id": "2024-44",
+   "year": 2024,
+   "region_id": 44,
+   "role": "training",
+   "area_ha": 14.8,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.82542,
+   "lon": 16.19677,
+   "image": "2024_44.png"
+  },
+  {
+   "id": "2024-36",
+   "year": 2024,
+   "region_id": 36,
+   "role": "training",
+   "area_ha": 10.3,
+   "municipality": "Vieste",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 1,
+   "draft_land_pct": 99,
+   "lat": 41.88844,
+   "lon": 16.1777,
+   "image": "2024_36.png"
+  },
+  {
+   "id": "2024-41",
+   "year": 2024,
+   "region_id": 41,
+   "role": "training",
+   "area_ha": 9.5,
+   "municipality": "Vieste",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.83751,
+   "lon": 16.19013,
+   "image": "2024_41.png"
+  },
+  {
+   "id": "2024-12",
+   "year": 2024,
+   "region_id": 12,
+   "role": "training",
+   "area_ha": 8.6,
+   "municipality": "Rodi Garganico",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 41.93237,
+   "lon": 15.88902,
+   "image": "2024_12.png"
+  },
+  {
+   "id": "2024-64",
+   "year": 2024,
+   "region_id": 64,
+   "role": "training",
+   "area_ha": 6.8,
+   "municipality": "Mattinata",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.69312,
+   "lon": 16.06219,
+   "image": "2024_64.png"
+  },
+  {
+   "id": "2024-70",
+   "year": 2024,
+   "region_id": 70,
+   "role": "training",
+   "area_ha": 6.5,
+   "municipality": "Manfredonia",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.6246,
+   "lon": 15.9244,
+   "image": "2024_70.png"
+  },
+  {
+   "id": "2024-60",
+   "year": 2024,
+   "region_id": 60,
+   "role": "training",
+   "area_ha": 6.5,
+   "municipality": "Mattinata",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.73113,
+   "lon": 16.11494,
+   "image": "2024_60.png"
+  },
+  {
+   "id": "2024-37",
+   "year": 2024,
+   "region_id": 37,
+   "role": "training",
+   "area_ha": 5.3,
+   "municipality": "Vieste",
+   "reasons": [
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.88918,
+   "lon": 16.18386,
+   "image": "2024_37.png"
+  },
+  {
+   "id": "2024-54",
+   "year": 2024,
+   "region_id": 54,
+   "role": "training",
+   "area_ha": 5.3,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.78685,
+   "lon": 16.18955,
+   "image": "2024_54.png"
+  },
+  {
+   "id": "2024-18",
+   "year": 2024,
+   "region_id": 18,
+   "role": "training",
+   "area_ha": 5.1,
+   "municipality": "Cagnano Varano",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 60,
+   "draft_land_pct": 40,
+   "lat": 41.9205,
+   "lon": 15.66781,
+   "image": "2024_18.png"
+  },
+  {
+   "id": "2024-13",
+   "year": 2024,
+   "region_id": 13,
+   "role": "training",
+   "area_ha": 4.9,
+   "municipality": "Vieste",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.92762,
+   "lon": 16.10931,
+   "image": "2024_13.png"
+  },
+  {
+   "id": "2024-55",
+   "year": 2024,
+   "region_id": 55,
+   "role": "training",
+   "area_ha": 4.9,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.78237,
+   "lon": 16.19182,
+   "image": "2024_55.png"
+  },
+  {
+   "id": "2024-15",
+   "year": 2024,
+   "region_id": 15,
+   "role": "training",
+   "area_ha": 4.8,
+   "municipality": "San Nicandro Garganico",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.9266,
+   "lon": 15.64037,
+   "image": "2024_15.png"
+  },
+  {
+   "id": "2024-24",
+   "year": 2024,
+   "region_id": 24,
+   "role": "training",
+   "area_ha": 4.5,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.90897,
+   "lon": 16.15076,
+   "image": "2024_24.png"
+  },
+  {
+   "id": "2024-33",
+   "year": 2024,
+   "region_id": 33,
+   "role": "training",
+   "area_ha": 4.5,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.89442,
+   "lon": 16.16081,
+   "image": "2024_33.png"
+  },
+  {
+   "id": "2024-47",
+   "year": 2024,
+   "region_id": 47,
+   "role": "training",
+   "area_ha": 3.7,
+   "municipality": "Vieste",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.81377,
+   "lon": 16.19962,
+   "image": "2024_47.png"
+  },
+  {
+   "id": "2024-3",
+   "year": 2024,
+   "region_id": 3,
+   "role": "training",
+   "area_ha": 3.0,
+   "municipality": "Peschici",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.94796,
+   "lon": 16.04379,
+   "image": "2024_3.png"
+  },
+  {
+   "id": "2024-43",
+   "year": 2024,
+   "region_id": 43,
+   "role": "training",
+   "area_ha": 2.9,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.82873,
+   "lon": 16.19015,
+   "image": "2024_43.png"
+  },
+  {
+   "id": "2024-40",
+   "year": 2024,
+   "region_id": 40,
+   "role": "training",
+   "area_ha": 2.9,
+   "municipality": "Vieste",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.84415,
+   "lon": 16.18845,
+   "image": "2024_40.png"
+  },
+  {
+   "id": "2024-17",
+   "year": 2024,
+   "region_id": 17,
+   "role": "training",
+   "area_ha": 2.7,
+   "municipality": "Ischitella",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.92145,
+   "lon": 15.79462,
+   "image": "2024_17.png"
+  },
+  {
+   "id": "2024-45",
+   "year": 2024,
+   "region_id": 45,
+   "role": "training",
+   "area_ha": 2.6,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.8203,
+   "lon": 16.19487,
+   "image": "2024_45.png"
+  },
+  {
+   "id": "2024-1",
+   "year": 2024,
+   "region_id": 1,
+   "role": "training",
+   "area_ha": 2.5,
+   "municipality": "Peschici",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 64,
+   "draft_land_pct": 36,
+   "lat": 41.94908,
+   "lon": 16.0087,
+   "image": "2024_1.png"
+  },
+  {
+   "id": "2024-51",
+   "year": 2024,
+   "region_id": 51,
+   "role": "training",
+   "area_ha": 2.3,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.79964,
+   "lon": 16.19394,
+   "image": "2024_51.png"
+  },
+  {
+   "id": "2024-95",
+   "year": 2024,
+   "region_id": 95,
+   "role": "training",
+   "area_ha": 2.2,
+   "municipality": "Manfredonia",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 96,
+   "draft_land_pct": 4,
+   "lat": 41.50322,
+   "lon": 15.91386,
+   "image": "2024_95.png"
+  },
+  {
+   "id": "2018-26",
+   "year": 2018,
+   "region_id": 26,
+   "role": "test",
+   "area_ha": 6437.7,
+   "municipality": "Ischitella",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.87843,
+   "lon": 15.74293,
+   "image": "2018_26.png"
+  },
+  {
+   "id": "2018-29",
+   "year": 2018,
+   "region_id": 29,
+   "role": "test",
+   "area_ha": 4390.2,
+   "municipality": "Lesina",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.88625,
+   "lon": 15.42753,
+   "image": "2018_29.png"
+  },
+  {
+   "id": "2018-133",
+   "year": 2018,
+   "region_id": 133,
+   "role": "test",
+   "area_ha": 1033.5,
+   "municipality": "Zapponeta",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 99,
+   "draft_land_pct": 1,
+   "lat": 41.41077,
+   "lon": 16.04555,
+   "image": "2018_133.png"
+  },
+  {
+   "id": "2018-126",
+   "year": 2018,
+   "region_id": 126,
+   "role": "test",
+   "area_ha": 571.1,
+   "municipality": "Zapponeta",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 98,
+   "draft_land_pct": 2,
+   "lat": 41.42132,
+   "lon": 15.98272,
+   "image": "2018_126.png"
+  },
+  {
+   "id": "2018-27",
+   "year": 2018,
+   "region_id": 27,
+   "role": "test",
+   "area_ha": 53.5,
+   "municipality": "Lesina",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 96,
+   "draft_land_pct": 4,
+   "lat": 41.90864,
+   "lon": 15.56061,
+   "image": "2018_27.png"
+  },
+  {
+   "id": "2018-108",
+   "year": 2018,
+   "region_id": 108,
+   "role": "test",
+   "area_ha": 23.3,
+   "municipality": "Manfredonia",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.49805,
+   "lon": 15.91828,
+   "image": "2018_108.png"
+  },
+  {
+   "id": "2018-78",
+   "year": 2018,
+   "region_id": 78,
+   "role": "test",
+   "area_ha": 17.0,
+   "municipality": "Manfredonia",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.61994,
+   "lon": 15.91551,
+   "image": "2018_78.png"
+  },
+  {
+   "id": "2018-74",
+   "year": 2018,
+   "region_id": 74,
+   "role": "test",
+   "area_ha": 14.9,
+   "municipality": "Manfredonia",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.62281,
+   "lon": 15.94544,
+   "image": "2018_74.png"
+  },
+  {
+   "id": "2018-48",
+   "year": 2018,
+   "region_id": 48,
+   "role": "test",
+   "area_ha": 14.8,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.82542,
+   "lon": 16.19677,
+   "image": "2018_48.png"
+  },
+  {
+   "id": "2018-44",
+   "year": 2018,
+   "region_id": 44,
+   "role": "test",
+   "area_ha": 9.6,
+   "municipality": "Vieste",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.83765,
+   "lon": 16.19013,
+   "image": "2018_44.png"
+  },
+  {
+   "id": "2018-12",
+   "year": 2018,
+   "region_id": 12,
+   "role": "test",
+   "area_ha": 8.6,
+   "municipality": "Rodi Garganico",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 20,
+   "draft_land_pct": 80,
+   "lat": 41.93237,
+   "lon": 15.88902,
+   "image": "2018_12.png"
+  },
+  {
+   "id": "2018-68",
+   "year": 2018,
+   "region_id": 68,
+   "role": "test",
+   "area_ha": 6.8,
+   "municipality": "Mattinata",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.69312,
+   "lon": 16.06219,
+   "image": "2018_68.png"
+  },
+  {
+   "id": "2018-64",
+   "year": 2018,
+   "region_id": 64,
+   "role": "test",
+   "area_ha": 6.5,
+   "municipality": "Mattinata",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.73113,
+   "lon": 16.11494,
+   "image": "2018_64.png"
+  },
+  {
+   "id": "2018-75",
+   "year": 2018,
+   "region_id": 75,
+   "role": "test",
+   "area_ha": 5.8,
+   "municipality": "Manfredonia",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.6246,
+   "lon": 15.9244,
+   "image": "2018_75.png"
+  },
+  {
+   "id": "2018-18",
+   "year": 2018,
+   "region_id": 18,
+   "role": "test",
+   "area_ha": 5.6,
+   "municipality": "Cagnano Varano",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 65,
+   "draft_land_pct": 35,
+   "lat": 41.92064,
+   "lon": 15.66763,
+   "image": "2018_18.png"
+  },
+  {
+   "id": "2018-37",
+   "year": 2018,
+   "region_id": 37,
+   "role": "test",
+   "area_ha": 5.3,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.88899,
+   "lon": 16.17662,
+   "image": "2018_37.png"
+  },
+  {
+   "id": "2018-58",
+   "year": 2018,
+   "region_id": 58,
+   "role": "test",
+   "area_ha": 5.3,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.78699,
+   "lon": 16.18956,
+   "image": "2018_58.png"
+  },
+  {
+   "id": "2018-38",
+   "year": 2018,
+   "region_id": 38,
+   "role": "test",
+   "area_ha": 5.1,
+   "municipality": "Vieste",
+   "reasons": [
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.88918,
+   "lon": 16.18386,
+   "image": "2018_38.png"
+  },
+  {
+   "id": "2018-59",
+   "year": 2018,
+   "region_id": 59,
+   "role": "test",
+   "area_ha": 4.9,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.78237,
+   "lon": 16.19182,
+   "image": "2018_59.png"
+  },
+  {
+   "id": "2018-13",
+   "year": 2018,
+   "region_id": 13,
+   "role": "test",
+   "area_ha": 4.7,
+   "municipality": "Vieste",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.92762,
+   "lon": 16.10931,
+   "image": "2018_13.png"
+  },
+  {
+   "id": "2018-15",
+   "year": 2018,
+   "region_id": 15,
+   "role": "test",
+   "area_ha": 4.6,
+   "municipality": "San Nicandro Garganico",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.9266,
+   "lon": 15.64037,
+   "image": "2018_15.png"
+  },
+  {
+   "id": "2018-25",
+   "year": 2018,
+   "region_id": 25,
+   "role": "test",
+   "area_ha": 4.5,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.90897,
+   "lon": 16.15076,
+   "image": "2018_25.png"
+  },
+  {
+   "id": "2018-32",
+   "year": 2018,
+   "region_id": 32,
+   "role": "test",
+   "area_ha": 4.2,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.89442,
+   "lon": 16.16081,
+   "image": "2018_32.png"
+  },
+  {
+   "id": "2018-51",
+   "year": 2018,
+   "region_id": 51,
+   "role": "test",
+   "area_ha": 3.7,
+   "municipality": "Vieste",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.81377,
+   "lon": 16.19962,
+   "image": "2018_51.png"
+  },
+  {
+   "id": "2018-40",
+   "year": 2018,
+   "region_id": 40,
+   "role": "test",
+   "area_ha": 3.6,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.88761,
+   "lon": 16.17949,
+   "image": "2018_40.png"
+  },
+  {
+   "id": "2018-3",
+   "year": 2018,
+   "region_id": 3,
+   "role": "test",
+   "area_ha": 3.0,
+   "municipality": "Peschici",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.94796,
+   "lon": 16.04379,
+   "image": "2018_3.png"
+  },
+  {
+   "id": "2018-47",
+   "year": 2018,
+   "region_id": 47,
+   "role": "test",
+   "area_ha": 3.0,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.82873,
+   "lon": 16.19015,
+   "image": "2018_47.png"
+  },
+  {
+   "id": "2018-43",
+   "year": 2018,
+   "region_id": 43,
+   "role": "test",
+   "area_ha": 2.9,
+   "municipality": "Vieste",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.84415,
+   "lon": 16.18845,
+   "image": "2018_43.png"
+  },
+  {
+   "id": "2018-17",
+   "year": 2018,
+   "region_id": 17,
+   "role": "test",
+   "area_ha": 2.7,
+   "municipality": "Ischitella",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.92158,
+   "lon": 15.79463,
+   "image": "2018_17.png"
+  },
+  {
+   "id": "2018-49",
+   "year": 2018,
+   "region_id": 49,
+   "role": "test",
+   "area_ha": 2.6,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.8203,
+   "lon": 16.19487,
+   "image": "2018_49.png"
+  },
+  {
+   "id": "2018-55",
+   "year": 2018,
+   "region_id": 55,
+   "role": "test",
+   "area_ha": 2.3,
+   "municipality": "Vieste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.79964,
+   "lon": 16.19394,
+   "image": "2018_55.png"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+year,archive_file_id,file,bytes,sha256,source_page,license,downloaded_utc
+2001,17,ispra_tide_constituents_2001.pdf,116747,9fef9b398089369577fdb5762278fa3719f78ba014eeb11d9cf29e71352ba73e,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:12+00:00
+2002,18,ispra_tide_constituents_2002.pdf,69119,1206c88aa92c233020e593c5e7cd38d78d04c26b70813b2db1d0c91350b0c04c,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:13+00:00
+2003,683,ispra_tide_constituents_2003.pdf,69452,5ea7829efe79b3c33c122d55a29b64a4a3f68502631a8d3048deaef4bb3db0c9,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:15+00:00
+2004,684,ispra_tide_constituents_2004.pdf,97834,d2c0df3d332ca325acc2c49c9a746d477965902dae7f5497df4f10e597c68593,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:16+00:00
+2005,685,ispra_tide_constituents_2005.pdf,97934,51edd748b484861b571dc864b85f8641222d18933d1655fb53e8588fb37179db,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:17+00:00
+2006,686,ispra_tide_constituents_2006.pdf,87173,db51dbbbd8c950be5bedb7d70e6b06e650bda46f287b8d4ba944543bc2056e5a,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:18+00:00
+2007,687,ispra_tide_constituents_2007.pdf,87316,ca96d8e84f3783f6e07c4cfd532cea5573f7968db15cc7bee2a59b8bae6936bf,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:20+00:00
+2008,692,ispra_tide_constituents_2008.pdf,87080,0ab807acb646b56bc07fc899ad0411ed18c02093dab0dc8a9588ae3b9a65adbd,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:21+00:00
+2009,693,ispra_tide_constituents_2009.pdf,87109,063de22e6dea3c2b1ef0ff1408b5fa2f61edeeb0ff47680a100b88291e345212,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:22+00:00
+2010,694,ispra_tide_constituents_2010.pdf,113621,641e0c24df145d69f640d223d8e92191110dc376e7920c1e22a66a5eec616197,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:23+00:00
+2011,695,ispra_tide_constituents_2011.pdf,139128,04ce4cff9cc21710d66c9e97fb2cf52b91a3403b80715bcbb7aae4dbfc577b96,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:25+00:00
+2012,696,ispra_tide_constituents_2012.pdf,148466,017d9f7a11c0d624307cc0bd0f1ea4a63348c4b2e04080681b9c74ece7162fe8,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:26+00:00
+2013,697,ispra_tide_constituents_2013.pdf,147811,97e65c5b756dd0f659735ed4285bdba08eee516b586c86a5c214c811e2409cee,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:27+00:00
+2014,698,ispra_tide_constituents_2014.pdf,156394,3d22f9156602ab6640d178bee1b7943e79892615c61478fb8266532bb7139ce5,https://www.mareografico.it/en/data-archive.html,CC-BY-4.0,2026-11-23T11:08:28+00:00

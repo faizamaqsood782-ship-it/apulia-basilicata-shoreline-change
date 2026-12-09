@@ -1,0 +1,17 @@
+series,sector,transects_complete,mean_LRR_main,sector_rate,ci95,shared_year_sd_m
+Sentinel-2 2016-2024,Foggia,1415,-0.05,-0.05,0.38,1.24
+Sentinel-2 2016-2024,BAT,375,-0.19,-0.19,0.68,2.23
+Sentinel-2 2016-2024,Bari,669,-0.09,-0.09,0.47,1.54
+Sentinel-2 2016-2024,Brindisi,626,-0.03,-0.03,0.55,1.8
+Sentinel-2 2016-2024,Lecce,1780,-0.23,-0.23,0.23,0.76
+Sentinel-2 2016-2024,Taranto,836,0.4,0.4,0.48,1.57
+Sentinel-2 2016-2024,Ionian Basilicata,290,-1.98,-1.98,1.61,5.29
+Sentinel-2 2016-2024,Region,5991,-0.15,-0.15,0.23,0.75
+Landsat 5/7 1990-2009,Foggia,1530,0.01,0.01,0.56,2.66
+Landsat 5/7 1990-2009,BAT,453,0.02,0.02,0.53,2.5
+Landsat 5/7 1990-2009,Bari,590,-0.13,-0.13,0.3,1.43
+Landsat 5/7 1990-2009,Brindisi,683,-0.32,-0.32,0.47,2.23
+Landsat 5/7 1990-2009,Lecce,1834,-0.04,-0.04,0.45,2.14
+Landsat 5/7 1990-2009,Taranto,882,-0.05,-0.05,0.32,1.53
+Landsat 5/7 1990-2009,Ionian Basilicata,340,-1.29,-1.29,2.12,10.02
+Landsat 5/7 1990-2009,Region,6312,-0.13,-0.13,0.38,1.82

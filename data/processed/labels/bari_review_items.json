@@ -1,0 +1,830 @@
+{
+ "items": [
+  {
+   "id": "2024-36",
+   "year": 2024,
+   "region_id": 36,
+   "role": "training",
+   "area_ha": 28.7,
+   "municipality": "Bari",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 3,
+   "draft_land_pct": 97,
+   "lat": 41.13293,
+   "lon": 16.85407,
+   "image": "2024_36.png"
+  },
+  {
+   "id": "2024-31",
+   "year": 2024,
+   "region_id": 31,
+   "role": "training",
+   "area_ha": 15.4,
+   "municipality": "Bari",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.13775,
+   "lon": 16.86475,
+   "image": "2024_31.png"
+  },
+  {
+   "id": "2024-11",
+   "year": 2024,
+   "region_id": 11,
+   "role": "training",
+   "area_ha": 11.1,
+   "municipality": "Molfetta",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.21359,
+   "lon": 16.5919,
+   "image": "2024_11.png"
+  },
+  {
+   "id": "2024-14",
+   "year": 2024,
+   "region_id": 14,
+   "role": "training",
+   "area_ha": 11.1,
+   "municipality": "Molfetta",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.20894,
+   "lon": 16.59608,
+   "image": "2024_14.png"
+  },
+  {
+   "id": "2024-38",
+   "year": 2024,
+   "region_id": 38,
+   "role": "training",
+   "area_ha": 9.2,
+   "municipality": "Bari",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 1,
+   "draft_land_pct": 99,
+   "lat": 41.12933,
+   "lon": 16.87612,
+   "image": "2024_38.png"
+  },
+  {
+   "id": "2024-51",
+   "year": 2024,
+   "region_id": 51,
+   "role": "training",
+   "area_ha": 8.7,
+   "municipality": "Mola di Bari",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 41.06288,
+   "lon": 17.09398,
+   "image": "2024_51.png"
+  },
+  {
+   "id": "2024-70",
+   "year": 2024,
+   "region_id": 70,
+   "role": "training",
+   "area_ha": 5.4,
+   "municipality": "Monopoli",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.94338,
+   "lon": 17.31614,
+   "image": "2024_70.png"
+  },
+  {
+   "id": "2024-13",
+   "year": 2024,
+   "region_id": 13,
+   "role": "training",
+   "area_ha": 5.4,
+   "municipality": "Molfetta",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.21036,
+   "lon": 16.58162,
+   "image": "2024_13.png"
+  },
+  {
+   "id": "2024-64",
+   "year": 2024,
+   "region_id": 64,
+   "role": "training",
+   "area_ha": 5.3,
+   "municipality": "Monopoli",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.95737,
+   "lon": 17.30558,
+   "image": "2024_64.png"
+  },
+  {
+   "id": "2024-40",
+   "year": 2024,
+   "region_id": 40,
+   "role": "training",
+   "area_ha": 4.5,
+   "municipality": "Bari",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 41.12241,
+   "lon": 16.88611,
+   "image": "2024_40.png"
+  },
+  {
+   "id": "2024-21",
+   "year": 2024,
+   "region_id": 21,
+   "role": "training",
+   "area_ha": 4.0,
+   "municipality": "Bari",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 69,
+   "draft_land_pct": 31,
+   "lat": 41.16468,
+   "lon": 16.75055,
+   "image": "2024_21.png"
+  },
+  {
+   "id": "2024-62",
+   "year": 2024,
+   "region_id": 62,
+   "role": "training",
+   "area_ha": 4.0,
+   "municipality": "Monopoli",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.96237,
+   "lon": 17.29221,
+   "image": "2024_62.png"
+  },
+  {
+   "id": "2024-66",
+   "year": 2024,
+   "region_id": 66,
+   "role": "training",
+   "area_ha": 3.7,
+   "municipality": "Monopoli",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.95332,
+   "lon": 17.30579,
+   "image": "2024_66.png"
+  },
+  {
+   "id": "2024-57",
+   "year": 2024,
+   "region_id": 57,
+   "role": "training",
+   "area_ha": 3.6,
+   "municipality": "Polignano a Mare",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.00518,
+   "lon": 17.20309,
+   "image": "2024_57.png"
+  },
+  {
+   "id": "2024-26",
+   "year": 2024,
+   "region_id": 26,
+   "role": "training",
+   "area_ha": 3.2,
+   "municipality": "Bari",
+   "reasons": [
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.14662,
+   "lon": 16.85088,
+   "image": "2024_26.png"
+  },
+  {
+   "id": "2024-22",
+   "year": 2024,
+   "region_id": 22,
+   "role": "training",
+   "area_ha": 3.1,
+   "municipality": "Bari",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.16333,
+   "lon": 16.75892,
+   "image": "2024_22.png"
+  },
+  {
+   "id": "2024-47",
+   "year": 2024,
+   "region_id": 47,
+   "role": "training",
+   "area_ha": 3.1,
+   "municipality": "Mola di Bari",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.07978,
+   "lon": 17.04845,
+   "image": "2024_47.png"
+  },
+  {
+   "id": "2024-46",
+   "year": 2024,
+   "region_id": 46,
+   "role": "training",
+   "area_ha": 3.1,
+   "municipality": "Bari",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.08898,
+   "lon": 17.00141,
+   "image": "2024_46.png"
+  },
+  {
+   "id": "2024-52",
+   "year": 2024,
+   "region_id": 52,
+   "role": "training",
+   "area_ha": 3.0,
+   "municipality": "Mola di Bari",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.05963,
+   "lon": 17.10173,
+   "image": "2024_52.png"
+  },
+  {
+   "id": "2024-28",
+   "year": 2024,
+   "region_id": 28,
+   "role": "training",
+   "area_ha": 2.7,
+   "municipality": "Bari",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.14042,
+   "lon": 16.85053,
+   "image": "2024_28.png"
+  },
+  {
+   "id": "2024-18",
+   "year": 2024,
+   "region_id": 18,
+   "role": "training",
+   "area_ha": 2.3,
+   "municipality": "Giovinazzo",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.19054,
+   "lon": 16.67379,
+   "image": "2024_18.png"
+  },
+  {
+   "id": "2024-37",
+   "year": 2024,
+   "region_id": 37,
+   "role": "training",
+   "area_ha": 2.3,
+   "municipality": "Bari",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.13328,
+   "lon": 16.86552,
+   "image": "2024_37.png"
+  },
+  {
+   "id": "2018-43",
+   "year": 2018,
+   "region_id": 43,
+   "role": "test",
+   "area_ha": 16.3,
+   "municipality": "Bari",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.13775,
+   "lon": 16.86475,
+   "image": "2018_43.png"
+  },
+  {
+   "id": "2018-70",
+   "year": 2018,
+   "region_id": 70,
+   "role": "test",
+   "area_ha": 11.8,
+   "municipality": "Mola di Bari",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 41.06207,
+   "lon": 17.09378,
+   "image": "2018_70.png"
+  },
+  {
+   "id": "2018-48",
+   "year": 2018,
+   "region_id": 48,
+   "role": "test",
+   "area_ha": 11.6,
+   "municipality": "Bari",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 3,
+   "draft_land_pct": 97,
+   "lat": 41.1338,
+   "lon": 16.85016,
+   "image": "2018_48.png"
+  },
+  {
+   "id": "2018-15",
+   "year": 2018,
+   "region_id": 15,
+   "role": "test",
+   "area_ha": 11.5,
+   "municipality": "Molfetta",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 1,
+   "draft_land_pct": 99,
+   "lat": 41.20894,
+   "lon": 16.59608,
+   "image": "2018_15.png"
+  },
+  {
+   "id": "2018-51",
+   "year": 2018,
+   "region_id": 51,
+   "role": "test",
+   "area_ha": 10.5,
+   "municipality": "Bari",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 3,
+   "draft_land_pct": 97,
+   "lat": 41.13094,
+   "lon": 16.86027,
+   "image": "2018_51.png"
+  },
+  {
+   "id": "2018-56",
+   "year": 2018,
+   "region_id": 56,
+   "role": "test",
+   "area_ha": 9.9,
+   "municipality": "Bari",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.12242,
+   "lon": 16.88558,
+   "image": "2018_56.png"
+  },
+  {
+   "id": "2018-52",
+   "year": 2018,
+   "region_id": 52,
+   "role": "test",
+   "area_ha": 8.3,
+   "municipality": "Bari",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 1,
+   "draft_land_pct": 99,
+   "lat": 41.12933,
+   "lon": 16.87612,
+   "image": "2018_52.png"
+  },
+  {
+   "id": "2018-91",
+   "year": 2018,
+   "region_id": 91,
+   "role": "test",
+   "area_ha": 6.3,
+   "municipality": "Monopoli",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.95739,
+   "lon": 17.30487,
+   "image": "2018_91.png"
+  },
+  {
+   "id": "2018-80",
+   "year": 2018,
+   "region_id": 80,
+   "role": "test",
+   "area_ha": 6.2,
+   "municipality": "Polignano a Mare",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 14,
+   "draft_land_pct": 86,
+   "lat": 41.00532,
+   "lon": 17.20291,
+   "image": "2018_80.png"
+  },
+  {
+   "id": "2018-97",
+   "year": 2018,
+   "region_id": 97,
+   "role": "test",
+   "area_ha": 5.5,
+   "municipality": "Monopoli",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.94338,
+   "lon": 17.31614,
+   "image": "2018_97.png"
+  },
+  {
+   "id": "2018-12",
+   "year": 2018,
+   "region_id": 12,
+   "role": "test",
+   "area_ha": 5.3,
+   "municipality": "Molfetta",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.21364,
+   "lon": 16.5885,
+   "image": "2018_12.png"
+  },
+  {
+   "id": "2018-35",
+   "year": 2018,
+   "region_id": 35,
+   "role": "test",
+   "area_ha": 5.2,
+   "municipality": "Bari",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.14565,
+   "lon": 16.85264,
+   "image": "2018_35.png"
+  },
+  {
+   "id": "2018-14",
+   "year": 2018,
+   "region_id": 14,
+   "role": "test",
+   "area_ha": 5.1,
+   "municipality": "Molfetta",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.21036,
+   "lon": 16.58162,
+   "image": "2018_14.png"
+  },
+  {
+   "id": "2018-28",
+   "year": 2018,
+   "region_id": 28,
+   "role": "test",
+   "area_ha": 4.7,
+   "municipality": "Bari",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 46,
+   "draft_land_pct": 54,
+   "lat": 41.16454,
+   "lon": 16.75055,
+   "image": "2018_28.png"
+  },
+  {
+   "id": "2018-50",
+   "year": 2018,
+   "region_id": 50,
+   "role": "test",
+   "area_ha": 4.5,
+   "municipality": "Bari",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.1326,
+   "lon": 16.86585,
+   "image": "2018_50.png"
+  },
+  {
+   "id": "2018-94",
+   "year": 2018,
+   "region_id": 94,
+   "role": "test",
+   "area_ha": 4.0,
+   "municipality": "Monopoli",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.95332,
+   "lon": 17.30544,
+   "image": "2018_94.png"
+  },
+  {
+   "id": "2018-63",
+   "year": 2018,
+   "region_id": 63,
+   "role": "test",
+   "area_ha": 4.0,
+   "municipality": "Bari",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.08884,
+   "lon": 17.00194,
+   "image": "2018_63.png"
+  },
+  {
+   "id": "2018-29",
+   "year": 2018,
+   "region_id": 29,
+   "role": "test",
+   "area_ha": 4.0,
+   "municipality": "Bari",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.16333,
+   "lon": 16.75892,
+   "image": "2018_29.png"
+  },
+  {
+   "id": "2018-88",
+   "year": 2018,
+   "region_id": 88,
+   "role": "test",
+   "area_ha": 4.0,
+   "municipality": "Monopoli",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.96237,
+   "lon": 17.29221,
+   "image": "2018_88.png"
+  },
+  {
+   "id": "2018-38",
+   "year": 2018,
+   "region_id": 38,
+   "role": "test",
+   "area_ha": 4.0,
+   "municipality": "Bari",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.13948,
+   "lon": 16.85014,
+   "image": "2018_38.png"
+  },
+  {
+   "id": "2018-65",
+   "year": 2018,
+   "region_id": 65,
+   "role": "test",
+   "area_ha": 3.4,
+   "municipality": "Mola di Bari",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.07979,
+   "lon": 17.04792,
+   "image": "2018_65.png"
+  },
+  {
+   "id": "2018-71",
+   "year": 2018,
+   "region_id": 71,
+   "role": "test",
+   "area_ha": 3.1,
+   "municipality": "Mola di Bari",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.05963,
+   "lon": 17.10173,
+   "image": "2018_71.png"
+  },
+  {
+   "id": "2018-21",
+   "year": 2018,
+   "region_id": 21,
+   "role": "test",
+   "area_ha": 2.5,
+   "municipality": "Giovinazzo",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.19068,
+   "lon": 16.6738,
+   "image": "2018_21.png"
+  },
+  {
+   "id": "2018-93",
+   "year": 2018,
+   "region_id": 93,
+   "role": "test",
+   "area_ha": 2.4,
+   "municipality": "Monopoli",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 7,
+   "draft_land_pct": 93,
+   "lat": 40.95516,
+   "lon": 17.30158,
+   "image": "2018_93.png"
+  },
+  {
+   "id": "2018-45",
+   "year": 2018,
+   "region_id": 45,
+   "role": "test",
+   "area_ha": 2.3,
+   "municipality": "Bari",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.13864,
+   "lon": 16.82599,
+   "image": "2018_45.png"
+  },
+  {
+   "id": "2018-41",
+   "year": 2018,
+   "region_id": 41,
+   "role": "test",
+   "area_ha": 2.2,
+   "municipality": "Bari",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.14038,
+   "lon": 16.81871,
+   "image": "2018_41.png"
+  }
+ ]
+}

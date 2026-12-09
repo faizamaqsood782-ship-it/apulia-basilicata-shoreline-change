@@ -1,0 +1,17 @@
+group,method,points,no_crossing,median_error_m,mae_m,sd_m,within_30m_pct,within_60m_pct
+artificial,Canny-Otsu,59.0,1.0,23.6,46.1,56.4,49.2,76.3
+artificial,DeepLabV3+ (pooled),55.0,5.0,29.5,52.9,60.2,43.6,61.8
+artificial,NDWI-Otsu,60.0,0.0,31.1,54.1,62.1,40.0,73.3
+artificial,U-Net (pooled),57.0,3.0,26.7,48.6,60.0,50.9,73.7
+rocky,Canny-Otsu,150.0,1.0,29.7,35.0,31.6,49.3,92.7
+rocky,DeepLabV3+ (pooled),150.0,1.0,38.6,44.7,40.5,38.0,78.7
+rocky,NDWI-Otsu,150.0,1.0,34.6,40.3,35.5,44.0,86.0
+rocky,U-Net (pooled),150.0,1.0,26.3,34.4,32.6,55.3,88.7
+sandy,Canny-Otsu,139.0,0.0,11.6,16.2,16.9,86.3,98.6
+sandy,DeepLabV3+ (pooled),139.0,0.0,25.7,26.3,20.1,59.0,95.7
+sandy,NDWI-Otsu,139.0,0.0,17.1,20.3,17.3,77.7,97.8
+sandy,U-Net (pooled),139.0,0.0,18.5,21.9,18.5,71.9,98.6
+all,Canny-Otsu,348.0,2.0,19.9,29.3,34.4,64.1,92.2
+all,DeepLabV3+ (pooled),344.0,6.0,30.3,38.6,38.9,47.4,82.8
+all,NDWI-Otsu,349.0,1.0,25.7,34.7,37.8,56.7,88.5
+all,U-Net (pooled),346.0,4.0,23.6,31.7,35.1,61.3,90.2

@@ -1,0 +1,1007 @@
+{
+ "items": [
+  {
+   "id": "2024-67",
+   "year": 2024,
+   "region_id": 67,
+   "role": "training",
+   "area_ha": 29.2,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 27,
+   "draft_land_pct": 73,
+   "lat": 40.64804,
+   "lon": 17.97038,
+   "image": "2024_67.png"
+  },
+  {
+   "id": "2024-59",
+   "year": 2024,
+   "region_id": 59,
+   "role": "training",
+   "area_ha": 19.2,
+   "municipality": "Brindisi",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 12,
+   "draft_land_pct": 88,
+   "lat": 40.65971,
+   "lon": 17.96292,
+   "image": "2024_59.png"
+  },
+  {
+   "id": "2024-101",
+   "year": 2024,
+   "region_id": 101,
+   "role": "training",
+   "area_ha": 18.7,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree"
+   ],
+   "draft_water_pct": 29,
+   "draft_land_pct": 71,
+   "lat": 40.61728,
+   "lon": 18.02079,
+   "image": "2024_101.png"
+  },
+  {
+   "id": "2024-66",
+   "year": 2024,
+   "region_id": 66,
+   "role": "training",
+   "area_ha": 15.1,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 24,
+   "draft_land_pct": 76,
+   "lat": 40.6485,
+   "lon": 17.95249,
+   "image": "2024_66.png"
+  },
+  {
+   "id": "2024-80",
+   "year": 2024,
+   "region_id": 80,
+   "role": "training",
+   "area_ha": 12.6,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.64108,
+   "lon": 17.98852,
+   "image": "2024_80.png"
+  },
+  {
+   "id": "2024-79",
+   "year": 2024,
+   "region_id": 79,
+   "role": "training",
+   "area_ha": 12.0,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.64097,
+   "lon": 18.01902,
+   "image": "2024_79.png"
+  },
+  {
+   "id": "2024-65",
+   "year": 2024,
+   "region_id": 65,
+   "role": "training",
+   "area_ha": 12.0,
+   "municipality": "Brindisi",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.65281,
+   "lon": 17.99986,
+   "image": "2024_65.png"
+  },
+  {
+   "id": "2024-56",
+   "year": 2024,
+   "region_id": 56,
+   "role": "training",
+   "area_ha": 11.5,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.66317,
+   "lon": 17.98613,
+   "image": "2024_56.png"
+  },
+  {
+   "id": "2024-96",
+   "year": 2024,
+   "region_id": 96,
+   "role": "training",
+   "area_ha": 7.5,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 80,
+   "draft_land_pct": 20,
+   "lat": 40.63571,
+   "lon": 17.9505,
+   "image": "2024_96.png"
+  },
+  {
+   "id": "2024-45",
+   "year": 2024,
+   "region_id": 45,
+   "role": "training",
+   "area_ha": 7.5,
+   "municipality": "Carovigno",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.71586,
+   "lon": 17.79726,
+   "image": "2024_45.png"
+  },
+  {
+   "id": "2024-72",
+   "year": 2024,
+   "region_id": 72,
+   "role": "training",
+   "area_ha": 6.4,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 10,
+   "draft_land_pct": 90,
+   "lat": 40.64511,
+   "lon": 17.97912,
+   "image": "2024_72.png"
+  },
+  {
+   "id": "2024-68",
+   "year": 2024,
+   "region_id": 68,
+   "role": "training",
+   "area_ha": 6.0,
+   "municipality": "Brindisi",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 16,
+   "draft_land_pct": 84,
+   "lat": 40.64804,
+   "lon": 17.98581,
+   "image": "2024_68.png"
+  },
+  {
+   "id": "2024-61",
+   "year": 2024,
+   "region_id": 61,
+   "role": "training",
+   "area_ha": 5.6,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 61,
+   "draft_land_pct": 39,
+   "lat": 40.6615,
+   "lon": 17.97204,
+   "image": "2024_61.png"
+  },
+  {
+   "id": "2024-5",
+   "year": 2024,
+   "region_id": 5,
+   "role": "training",
+   "area_ha": 5.1,
+   "municipality": "Fasano",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.87413,
+   "lon": 17.4118,
+   "image": "2024_5.png"
+  },
+  {
+   "id": "2024-53",
+   "year": 2024,
+   "region_id": 53,
+   "role": "training",
+   "area_ha": 4.8,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 13,
+   "draft_land_pct": 87,
+   "lat": 40.67788,
+   "lon": 17.94473,
+   "image": "2024_53.png"
+  },
+  {
+   "id": "2024-71",
+   "year": 2024,
+   "region_id": 71,
+   "role": "training",
+   "area_ha": 4.7,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.64612,
+   "lon": 17.96072,
+   "image": "2024_71.png"
+  },
+  {
+   "id": "2024-103",
+   "year": 2024,
+   "region_id": 103,
+   "role": "training",
+   "area_ha": 4.4,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.59484,
+   "lon": 18.04158,
+   "image": "2024_103.png"
+  },
+  {
+   "id": "2024-64",
+   "year": 2024,
+   "region_id": 64,
+   "role": "training",
+   "area_ha": 4.3,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.65511,
+   "lon": 17.96839,
+   "image": "2024_64.png"
+  },
+  {
+   "id": "2024-26",
+   "year": 2024,
+   "region_id": 26,
+   "role": "training",
+   "area_ha": 4.2,
+   "municipality": "Ostuni",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 6,
+   "draft_land_pct": 94,
+   "lat": 40.79115,
+   "lon": 17.58745,
+   "image": "2024_26.png"
+  },
+  {
+   "id": "2024-105",
+   "year": 2024,
+   "region_id": 105,
+   "role": "training",
+   "area_ha": 4.0,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.5804,
+   "lon": 18.0411,
+   "image": "2024_105.png"
+  },
+  {
+   "id": "2024-51",
+   "year": 2024,
+   "region_id": 51,
+   "role": "training",
+   "area_ha": 3.6,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 15,
+   "draft_land_pct": 85,
+   "lat": 40.68328,
+   "lon": 17.93947,
+   "image": "2024_51.png"
+  },
+  {
+   "id": "2024-49",
+   "year": 2024,
+   "region_id": 49,
+   "role": "training",
+   "area_ha": 3.6,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.68772,
+   "lon": 17.87062,
+   "image": "2024_49.png"
+  },
+  {
+   "id": "2024-16",
+   "year": 2024,
+   "region_id": 16,
+   "role": "training",
+   "area_ha": 3.5,
+   "municipality": "Fasano",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.84131,
+   "lon": 17.46878,
+   "image": "2024_16.png"
+  },
+  {
+   "id": "2024-110",
+   "year": 2024,
+   "region_id": 110,
+   "role": "training",
+   "area_ha": 3.1,
+   "municipality": "San Pietro Vernotico",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree"
+   ],
+   "draft_water_pct": 40,
+   "draft_land_pct": 60,
+   "lat": 40.54142,
+   "lon": 18.06926,
+   "image": "2024_110.png"
+  },
+  {
+   "id": "2024-81",
+   "year": 2024,
+   "region_id": 81,
+   "role": "training",
+   "area_ha": 2.9,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.64335,
+   "lon": 17.93701,
+   "image": "2024_81.png"
+  },
+  {
+   "id": "2024-38",
+   "year": 2024,
+   "region_id": 38,
+   "role": "training",
+   "area_ha": 2.8,
+   "municipality": "Carovigno",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.7441,
+   "lon": 17.7352,
+   "image": "2024_38.png"
+  },
+  {
+   "id": "2024-91",
+   "year": 2024,
+   "region_id": 91,
+   "role": "training",
+   "area_ha": 2.7,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.63979,
+   "lon": 17.92851,
+   "image": "2024_91.png"
+  },
+  {
+   "id": "2024-63",
+   "year": 2024,
+   "region_id": 63,
+   "role": "training",
+   "area_ha": 2.5,
+   "municipality": "Brindisi",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.65652,
+   "lon": 17.9924,
+   "image": "2024_63.png"
+  },
+  {
+   "id": "2024-36",
+   "year": 2024,
+   "region_id": 36,
+   "role": "training",
+   "area_ha": 2.5,
+   "municipality": "Carovigno",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.74946,
+   "lon": 17.72583,
+   "image": "2024_36.png"
+  },
+  {
+   "id": "2024-48",
+   "year": 2024,
+   "region_id": 48,
+   "role": "training",
+   "area_ha": 2.5,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 40.70358,
+   "lon": 17.82461,
+   "image": "2024_48.png"
+  },
+  {
+   "id": "2024-88",
+   "year": 2024,
+   "region_id": 88,
+   "role": "training",
+   "area_ha": 2.4,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.64146,
+   "lon": 17.94242,
+   "image": "2024_88.png"
+  },
+  {
+   "id": "2024-34",
+   "year": 2024,
+   "region_id": 34,
+   "role": "training",
+   "area_ha": 2.4,
+   "municipality": "Carovigno",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 48,
+   "draft_land_pct": 52,
+   "lat": 40.75739,
+   "lon": 17.70483,
+   "image": "2024_34.png"
+  },
+  {
+   "id": "2024-46",
+   "year": 2024,
+   "region_id": 46,
+   "role": "training",
+   "area_ha": 2.3,
+   "municipality": "Carovigno",
+   "reasons": [
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.71392,
+   "lon": 17.80481,
+   "image": "2024_46.png"
+  },
+  {
+   "id": "2024-78",
+   "year": 2024,
+   "region_id": 78,
+   "role": "training",
+   "area_ha": 2.2,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 40.64285,
+   "lon": 17.95649,
+   "image": "2024_78.png"
+  },
+  {
+   "id": "2024-43",
+   "year": 2024,
+   "region_id": 43,
+   "role": "training",
+   "area_ha": 2.2,
+   "municipality": "Carovigno",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.71804,
+   "lon": 17.79131,
+   "image": "2024_43.png"
+  },
+  {
+   "id": "2018-47",
+   "year": 2018,
+   "region_id": 47,
+   "role": "test",
+   "area_ha": 13.1,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.64122,
+   "lon": 17.98852,
+   "image": "2018_47.png"
+  },
+  {
+   "id": "2018-48",
+   "year": 2018,
+   "region_id": 48,
+   "role": "test",
+   "area_ha": 12.2,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.64097,
+   "lon": 18.01902,
+   "image": "2018_48.png"
+  },
+  {
+   "id": "2018-59",
+   "year": 2018,
+   "region_id": 59,
+   "role": "test",
+   "area_ha": 11.5,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree"
+   ],
+   "draft_water_pct": 91,
+   "draft_land_pct": 9,
+   "lat": 40.61688,
+   "lon": 18.02042,
+   "image": "2018_59.png"
+  },
+  {
+   "id": "2018-37",
+   "year": 2018,
+   "region_id": 37,
+   "role": "test",
+   "area_ha": 11.2,
+   "municipality": "Brindisi",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.65268,
+   "lon": 17.99986,
+   "image": "2018_37.png"
+  },
+  {
+   "id": "2018-29",
+   "year": 2018,
+   "region_id": 29,
+   "role": "test",
+   "area_ha": 10.6,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.66329,
+   "lon": 17.98667,
+   "image": "2018_29.png"
+  },
+  {
+   "id": "2018-39",
+   "year": 2018,
+   "region_id": 39,
+   "role": "test",
+   "area_ha": 7.8,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 3,
+   "draft_land_pct": 97,
+   "lat": 40.64976,
+   "lon": 17.9717,
+   "image": "2018_39.png"
+  },
+  {
+   "id": "2018-17",
+   "year": 2018,
+   "region_id": 17,
+   "role": "test",
+   "area_ha": 6.8,
+   "municipality": "Carovigno",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.71599,
+   "lon": 17.79762,
+   "image": "2018_17.png"
+  },
+  {
+   "id": "2018-42",
+   "year": 2018,
+   "region_id": 42,
+   "role": "test",
+   "area_ha": 6.8,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.64687,
+   "lon": 17.96838,
+   "image": "2018_42.png"
+  },
+  {
+   "id": "2018-53",
+   "year": 2018,
+   "region_id": 53,
+   "role": "test",
+   "area_ha": 6.2,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.6357,
+   "lon": 17.95086,
+   "image": "2018_53.png"
+  },
+  {
+   "id": "2018-46",
+   "year": 2018,
+   "region_id": 46,
+   "role": "test",
+   "area_ha": 6.2,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.64411,
+   "lon": 17.94981,
+   "image": "2018_46.png"
+  },
+  {
+   "id": "2018-36",
+   "year": 2018,
+   "region_id": 36,
+   "role": "test",
+   "area_ha": 4.1,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.65511,
+   "lon": 17.96839,
+   "image": "2018_36.png"
+  },
+  {
+   "id": "2018-38",
+   "year": 2018,
+   "region_id": 38,
+   "role": "test",
+   "area_ha": 4.1,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 87,
+   "draft_land_pct": 13,
+   "lat": 40.65141,
+   "lon": 17.95474,
+   "image": "2018_38.png"
+  },
+  {
+   "id": "2018-32",
+   "year": 2018,
+   "region_id": 32,
+   "role": "test",
+   "area_ha": 4.0,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 5,
+   "draft_land_pct": 95,
+   "lat": 40.65944,
+   "lon": 17.9629,
+   "image": "2018_32.png"
+  },
+  {
+   "id": "2018-60",
+   "year": 2018,
+   "region_id": 60,
+   "role": "test",
+   "area_ha": 3.7,
+   "municipality": "Brindisi",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.59499,
+   "lon": 18.04105,
+   "image": "2018_60.png"
+  },
+  {
+   "id": "2018-62",
+   "year": 2018,
+   "region_id": 62,
+   "role": "test",
+   "area_ha": 3.7,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.58026,
+   "lon": 18.04109,
+   "image": "2018_62.png"
+  },
+  {
+   "id": "2018-34",
+   "year": 2018,
+   "region_id": 34,
+   "role": "test",
+   "area_ha": 3.1,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.66123,
+   "lon": 17.97221,
+   "image": "2018_34.png"
+  },
+  {
+   "id": "2018-21",
+   "year": 2018,
+   "region_id": 21,
+   "role": "test",
+   "area_ha": 3.0,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.68772,
+   "lon": 17.87062,
+   "image": "2018_21.png"
+  },
+  {
+   "id": "2018-26",
+   "year": 2018,
+   "region_id": 26,
+   "role": "test",
+   "area_ha": 2.9,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.67648,
+   "lon": 17.94645,
+   "image": "2018_26.png"
+  },
+  {
+   "id": "2018-1",
+   "year": 2018,
+   "region_id": 1,
+   "role": "test",
+   "area_ha": 2.9,
+   "municipality": "Fasano",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.87426,
+   "lon": 17.41216,
+   "image": "2018_1.png"
+  },
+  {
+   "id": "2018-40",
+   "year": 2018,
+   "region_id": 40,
+   "role": "test",
+   "area_ha": 2.7,
+   "municipality": "Brindisi",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.64777,
+   "lon": 17.9858,
+   "image": "2018_40.png"
+  },
+  {
+   "id": "2018-10",
+   "year": 2018,
+   "region_id": 10,
+   "role": "test",
+   "area_ha": 2.5,
+   "municipality": "Carovigno",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.74946,
+   "lon": 17.72583,
+   "image": "2018_10.png"
+  },
+  {
+   "id": "2018-33",
+   "year": 2018,
+   "region_id": 33,
+   "role": "test",
+   "area_ha": 2.5,
+   "municipality": "Brindisi",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.66144,
+   "lon": 17.95891,
+   "image": "2018_33.png"
+  },
+  {
+   "id": "2018-20",
+   "year": 2018,
+   "region_id": 20,
+   "role": "test",
+   "area_ha": 2.5,
+   "municipality": "Brindisi",
+   "reasons": [
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.70358,
+   "lon": 17.82461,
+   "image": "2018_20.png"
+  },
+  {
+   "id": "2018-35",
+   "year": 2018,
+   "region_id": 35,
+   "role": "test",
+   "area_ha": 2.4,
+   "municipality": "Brindisi",
+   "reasons": [
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.65666,
+   "lon": 17.99241,
+   "image": "2018_35.png"
+  },
+  {
+   "id": "2018-12",
+   "year": 2018,
+   "region_id": 12,
+   "role": "test",
+   "area_ha": 2.4,
+   "municipality": "Carovigno",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.74437,
+   "lon": 17.73521,
+   "image": "2018_12.png"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+series,coast_type,usable,mean_LRR,median_LRR,p10_LRR,p90_LRR,pct_erosion_robust,pct_accretion_robust,share_of_robust_erosion_pct
+Landsat 5/7 1990-2009,sandy,2790,-0.27,0.0,-1.41,0.92,6.16,2.69,85.57
+Landsat 5/7 1990-2009,rocky,2968,-0.04,0.0,-0.79,0.53,0.3,0.44,4.48
+Landsat 5/7 1990-2009,artificial,593,0.21,0.0,-0.87,1.4,1.52,2.02,4.48
+Landsat 5/7 1990-2009,river,31,-2.97,-1.89,-7.12,0.29,35.48,0.0,5.47
+Sentinel-2 2016-2024,sandy,2696,-0.28,-0.09,-1.67,1.1,14.43,7.27,78.9
+Sentinel-2 2016-2024,rocky,2847,-0.0,0.0,-0.47,0.47,2.18,1.97,12.58
+Sentinel-2 2016-2024,artificial,357,-0.21,-0.12,-1.12,0.48,8.12,3.08,5.88
+Sentinel-2 2016-2024,river,24,-1.58,-1.68,-4.08,0.35,37.5,4.17,1.83

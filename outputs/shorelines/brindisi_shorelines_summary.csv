@@ -1,0 +1,9 @@
+year,sensor,threshold,pieces,length_km,weak_view_px_in_zone
+1990,landsat_5,0.0162,1,124.16,0
+1993,landsat_5,-0.0724,1,119.63,0
+1998,landsat_5,-0.0311,1,124.2,0
+2002,landsat_7,-0.0484,1,121.39,0
+2009,landsat_5,-0.0715,1,120.34,0
+2014,landsat_8,0.103,3,123.11,0
+2018,landsat_8,0.1468,1,133.15,0
+2024,landsat_9,0.1353,1,122.88,0

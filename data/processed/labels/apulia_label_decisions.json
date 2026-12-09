@@ -1,0 +1,1376 @@
+{
+ "decisions": {
+  "foggia/2024-25": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:02+00:00"
+  },
+  "foggia/2024-28": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:05+00:00"
+  },
+  "foggia/2024-121": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:06+00:00"
+  },
+  "foggia/2024-114": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:08+00:00"
+  },
+  "foggia/2024-26": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:08+00:00"
+  },
+  "foggia/2024-99": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:08+00:00"
+  },
+  "foggia/2024-73": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:09+00:00"
+  },
+  "foggia/2024-69": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:10+00:00"
+  },
+  "foggia/2024-44": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:10+00:00"
+  },
+  "foggia/2024-36": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:10+00:00"
+  },
+  "foggia/2024-41": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:10+00:00"
+  },
+  "foggia/2024-12": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:11+00:00"
+  },
+  "foggia/2024-64": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:12+00:00"
+  },
+  "foggia/2024-70": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:12+00:00"
+  },
+  "foggia/2024-60": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:12+00:00"
+  },
+  "foggia/2024-37": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:12+00:00"
+  },
+  "foggia/2024-54": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:12+00:00"
+  },
+  "foggia/2024-18": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:12+00:00"
+  },
+  "foggia/2024-13": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:13+00:00"
+  },
+  "foggia/2024-55": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:13+00:00"
+  },
+  "foggia/2024-15": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:13+00:00"
+  },
+  "foggia/2024-24": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:13+00:00"
+  },
+  "foggia/2024-33": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:13+00:00"
+  },
+  "foggia/2024-47": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:14+00:00"
+  },
+  "foggia/2024-3": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:14+00:00"
+  },
+  "foggia/2024-43": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:14+00:00"
+  },
+  "foggia/2024-40": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:14+00:00"
+  },
+  "foggia/2024-17": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:14+00:00"
+  },
+  "foggia/2024-45": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:14+00:00"
+  },
+  "foggia/2024-1": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:15+00:00"
+  },
+  "foggia/2024-51": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:15+00:00"
+  },
+  "foggia/2024-95": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:15+00:00"
+  },
+  "foggia/2018-26": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:15+00:00"
+  },
+  "foggia/2018-29": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:15+00:00"
+  },
+  "foggia/2018-133": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:21+00:00"
+  },
+  "foggia/2018-126": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:22+00:00"
+  },
+  "foggia/2018-27": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:45+00:00"
+  },
+  "foggia/2018-108": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:48+00:00"
+  },
+  "foggia/2018-78": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:48+00:00"
+  },
+  "foggia/2018-74": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:48+00:00"
+  },
+  "foggia/2018-48": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:49+00:00"
+  },
+  "foggia/2018-44": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:49+00:00"
+  },
+  "foggia/2018-12": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:50+00:00"
+  },
+  "foggia/2018-68": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:50+00:00"
+  },
+  "foggia/2018-64": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:50+00:00"
+  },
+  "foggia/2018-75": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:50+00:00"
+  },
+  "foggia/2018-18": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:51+00:00"
+  },
+  "foggia/2018-37": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:51+00:00"
+  },
+  "foggia/2018-58": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:51+00:00"
+  },
+  "foggia/2018-38": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:51+00:00"
+  },
+  "foggia/2018-59": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:51+00:00"
+  },
+  "foggia/2018-13": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:52+00:00"
+  },
+  "foggia/2018-15": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:52+00:00"
+  },
+  "foggia/2018-25": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:52+00:00"
+  },
+  "foggia/2018-32": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:52+00:00"
+  },
+  "foggia/2018-51": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:52+00:00"
+  },
+  "foggia/2018-40": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:53+00:00"
+  },
+  "foggia/2018-3": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:53+00:00"
+  },
+  "foggia/2018-47": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:53+00:00"
+  },
+  "foggia/2018-43": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:53+00:00"
+  },
+  "foggia/2018-17": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:53+00:00"
+  },
+  "foggia/2018-49": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:53+00:00"
+  },
+  "foggia/2018-55": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:54+00:00"
+  },
+  "bat/2024-2": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:54+00:00"
+  },
+  "bat/2024-13": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:54+00:00"
+  },
+  "bat/2024-14": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:54+00:00"
+  },
+  "bat/2024-26": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:54+00:00"
+  },
+  "bat/2024-33": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:55+00:00"
+  },
+  "bat/2024-36": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:56+00:00"
+  },
+  "bat/2024-22": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:56+00:00"
+  },
+  "bat/2024-25": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:57+00:00"
+  },
+  "bat/2024-30": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:57+00:00"
+  },
+  "bat/2024-12": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:57+00:00"
+  },
+  "bat/2024-29": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:57+00:00"
+  },
+  "bat/2024-38": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:57+00:00"
+  },
+  "bat/2024-31": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:58+00:00"
+  },
+  "bat/2018-2": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:58+00:00"
+  },
+  "bat/2018-23": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:58+00:00"
+  },
+  "bat/2018-8": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:58+00:00"
+  },
+  "bat/2018-30": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:58+00:00"
+  },
+  "bat/2018-34": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:59+00:00"
+  },
+  "bat/2018-22": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:59+00:00"
+  },
+  "bat/2018-19": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:59+00:00"
+  },
+  "bat/2018-26": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:59+00:00"
+  },
+  "bat/2018-35": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:28:59+00:00"
+  },
+  "bat/2018-5": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:00+00:00"
+  },
+  "bat/2018-25": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:00+00:00"
+  },
+  "bat/2018-27": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:00+00:00"
+  },
+  "bat/2018-32": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:01+00:00"
+  },
+  "brindisi/2024-67": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:01+00:00"
+  },
+  "brindisi/2024-59": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:01+00:00"
+  },
+  "brindisi/2024-101": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:01+00:00"
+  },
+  "brindisi/2024-66": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:01+00:00"
+  },
+  "brindisi/2024-80": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:01+00:00"
+  },
+  "brindisi/2024-79": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:02+00:00"
+  },
+  "brindisi/2024-65": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:02+00:00"
+  },
+  "brindisi/2024-56": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:02+00:00"
+  },
+  "brindisi/2024-96": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:02+00:00"
+  },
+  "brindisi/2024-45": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:03+00:00"
+  },
+  "brindisi/2024-72": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:04+00:00"
+  },
+  "brindisi/2024-68": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:04+00:00"
+  },
+  "brindisi/2024-61": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:04+00:00"
+  },
+  "brindisi/2024-5": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:04+00:00"
+  },
+  "brindisi/2024-53": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:04+00:00"
+  },
+  "brindisi/2024-71": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:04+00:00"
+  },
+  "brindisi/2024-103": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:05+00:00"
+  },
+  "brindisi/2024-64": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:05+00:00"
+  },
+  "brindisi/2024-26": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:05+00:00"
+  },
+  "brindisi/2024-105": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:05+00:00"
+  },
+  "brindisi/2024-51": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:05+00:00"
+  },
+  "brindisi/2024-49": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:05+00:00"
+  },
+  "brindisi/2024-16": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:06+00:00"
+  },
+  "brindisi/2024-110": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:06+00:00"
+  },
+  "brindisi/2024-81": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:06+00:00"
+  },
+  "brindisi/2024-38": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:06+00:00"
+  },
+  "brindisi/2024-91": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:06+00:00"
+  },
+  "brindisi/2024-63": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:06+00:00"
+  },
+  "brindisi/2024-36": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:07+00:00"
+  },
+  "brindisi/2024-48": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:07+00:00"
+  },
+  "brindisi/2024-88": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:07+00:00"
+  },
+  "brindisi/2024-34": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:07+00:00"
+  },
+  "brindisi/2024-46": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:07+00:00"
+  },
+  "brindisi/2024-78": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:07+00:00"
+  },
+  "brindisi/2024-43": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:08+00:00"
+  },
+  "brindisi/2018-47": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:08+00:00"
+  },
+  "brindisi/2018-48": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:08+00:00"
+  },
+  "brindisi/2018-59": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:08+00:00"
+  },
+  "brindisi/2018-37": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:08+00:00"
+  },
+  "brindisi/2018-29": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:08+00:00"
+  },
+  "brindisi/2018-39": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:09+00:00"
+  },
+  "brindisi/2018-17": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:09+00:00"
+  },
+  "brindisi/2018-42": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:09+00:00"
+  },
+  "brindisi/2018-53": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:09+00:00"
+  },
+  "brindisi/2018-46": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:09+00:00"
+  },
+  "brindisi/2018-36": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:10+00:00"
+  },
+  "brindisi/2018-38": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:10+00:00"
+  },
+  "brindisi/2018-32": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:10+00:00"
+  },
+  "brindisi/2018-60": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:10+00:00"
+  },
+  "brindisi/2018-62": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:10+00:00"
+  },
+  "brindisi/2018-34": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:10+00:00"
+  },
+  "brindisi/2018-21": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:11+00:00"
+  },
+  "brindisi/2018-26": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:11+00:00"
+  },
+  "brindisi/2018-1": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:11+00:00"
+  },
+  "brindisi/2018-40": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:11+00:00"
+  },
+  "brindisi/2018-10": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:12+00:00"
+  },
+  "brindisi/2018-33": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:12+00:00"
+  },
+  "brindisi/2018-20": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:12+00:00"
+  },
+  "brindisi/2018-35": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:12+00:00"
+  },
+  "brindisi/2018-12": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:12+00:00"
+  },
+  "lecce/2024-58": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:12+00:00"
+  },
+  "lecce/2024-129": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:13+00:00"
+  },
+  "lecce/2024-21": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:13+00:00"
+  },
+  "lecce/2024-12": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:13+00:00"
+  },
+  "lecce/2024-86": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:13+00:00"
+  },
+  "lecce/2024-92": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:13+00:00"
+  },
+  "lecce/2024-85": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:13+00:00"
+  },
+  "lecce/2024-50": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:14+00:00"
+  },
+  "lecce/2024-180": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:14+00:00"
+  },
+  "lecce/2024-103": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:14+00:00"
+  },
+  "lecce/2024-79": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:14+00:00"
+  },
+  "lecce/2024-52": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:14+00:00"
+  },
+  "lecce/2024-19": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:14+00:00"
+  },
+  "lecce/2024-87": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:15+00:00"
+  },
+  "lecce/2024-182": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:15+00:00"
+  },
+  "lecce/2024-130": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:15+00:00"
+  },
+  "lecce/2024-192": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:15+00:00"
+  },
+  "lecce/2024-63": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:15+00:00"
+  },
+  "lecce/2024-77": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:16+00:00"
+  },
+  "lecce/2024-118": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:16+00:00"
+  },
+  "lecce/2024-9": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:16+00:00"
+  },
+  "lecce/2024-47": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:16+00:00"
+  },
+  "lecce/2024-26": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:16+00:00"
+  },
+  "lecce/2024-158": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:16+00:00"
+  },
+  "lecce/2024-81": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:17+00:00"
+  },
+  "lecce/2024-41": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:17+00:00"
+  },
+  "lecce/2024-125": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:17+00:00"
+  },
+  "lecce/2024-199": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:17+00:00"
+  },
+  "lecce/2024-42": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:17+00:00"
+  },
+  "lecce/2024-38": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:17+00:00"
+  },
+  "lecce/2024-23": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-161": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-43": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-17": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-178": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-131": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-185": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-33": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-168": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-78": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-72": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-197": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-154": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-139": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-93": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-55": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-95": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-16": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-136": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-191": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-175": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-121": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-179": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-128": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-160": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-137": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-65": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:18+00:00"
+  },
+  "lecce/2024-66": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2024-109": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2024-149": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2024-18": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2024-29": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2024-84": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2024-45": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-61": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-19": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-105": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-11": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-50": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-135": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-18": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-53": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-146": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-64": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-144": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-99": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-74": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-46": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-76": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-8": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-24": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-138": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-100": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-21": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-81": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-40": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-151": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-42": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-38": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-82": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-16": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-118": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-80": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-41": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-79": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-26": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-123": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-30": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-133": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:19+00:00"
+  },
+  "lecce/2018-72": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-110": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-87": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-117": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-58": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-150": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-107": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-17": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-15": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-132": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-131": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-95": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-108": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-67": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-44": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-66": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-113": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-101": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-149": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "lecce/2018-78": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-4": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-24": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-56": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-6": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-11": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-30": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-28": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-43": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-57": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-8": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-35": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-17": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-16": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-14": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-49": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-15": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-33": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-53": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-27": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-41": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-60": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-9": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:20+00:00"
+  },
+  "taranto/2024-19": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-38": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-54": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-58": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-36": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-47": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-18": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-52": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-5": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-61": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-26": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-59": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2024-45": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-4": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-29": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-62": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-8": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-14": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-35": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-63": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-10": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-33": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-17": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-49": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-21": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-40": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-19": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-55": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-16": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-12": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-38": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-59": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-11": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-47": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-69": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-23": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-44": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:21+00:00"
+  },
+  "taranto/2018-34": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:22+00:00"
+  },
+  "taranto/2018-60": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:22+00:00"
+  },
+  "taranto/2018-36": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:22+00:00"
+  },
+  "taranto/2018-42": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:22+00:00"
+  },
+  "taranto/2018-53": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:23+00:00"
+  },
+  "taranto/2018-64": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:23+00:00"
+  },
+  "taranto/2018-58": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:23+00:00"
+  },
+  "taranto/2018-51": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:23+00:00"
+  },
+  "taranto/2018-67": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:23+00:00"
+  },
+  "taranto/2018-70": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:24+00:00"
+  },
+  "taranto/2018-31": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:24+00:00"
+  },
+  "taranto/2018-6": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:24+00:00"
+  },
+  "taranto/2018-13": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:29:32+00:00"
+  },
+  "lecce/2024-134": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:30:30+00:00"
+  },
+  "taranto/2024-31": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:30:32+00:00"
+  },
+  "taranto/2024-13": {
+   "decision": "keep",
+   "decided_utc": "2026-11-30T12:30:34+00:00"
+  }
+ }
+}

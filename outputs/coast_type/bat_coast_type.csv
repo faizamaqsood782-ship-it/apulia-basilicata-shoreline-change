@@ -1,0 +1,514 @@
+TransectID,ispra,ispra_detail,sand_fraction,imagery,coast_type,source,method
+1,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+2,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+3,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+4,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+5,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+6,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+7,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+8,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+9,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+10,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+11,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+12,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+13,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.5714285714285714,sandy,artificial,ISPRA 2006,canny_otsu
+14,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+15,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+16,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+17,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+18,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+19,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+20,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+21,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+22,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+23,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+24,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+25,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.7142857142857143,sandy,artificial,ISPRA 2006,canny_otsu
+26,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.7142857142857143,sandy,artificial,ISPRA 2006,canny_otsu
+27,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+28,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+29,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+30,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+31,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+32,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+33,artificial,Opere di difesa costiera-Foci armate,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+34,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+35,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+36,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+37,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+38,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+39,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+40,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+41,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+42,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+43,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+44,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+45,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+46,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+47,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+48,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+49,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+50,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+51,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+52,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+53,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+54,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+55,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+56,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.7142857142857143,sandy,artificial,ISPRA 2006,canny_otsu
+57,artificial,Opere di difesa costiera-Opere miste,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+58,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+59,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+60,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+61,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+62,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+63,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+64,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+65,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+66,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.7142857142857143,sandy,artificial,ISPRA 2006,canny_otsu
+67,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+68,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+69,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+70,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+71,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+72,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+73,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+74,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+75,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+76,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+77,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+78,artificial,Opere di difesa costiera-Opere miste,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+79,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+80,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+81,artificial,"Altro (lidi, pontili, ecc.)",0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+82,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+83,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+84,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+85,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+86,artificial,Opere di difesa costiera-Scogliere emerse con varchi,0.5714285714285714,sandy,artificial,ISPRA 2006,canny_otsu
+87,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+88,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+89,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+90,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+91,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+92,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+93,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+94,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+95,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+96,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+97,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+98,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+99,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+100,artificial,Opere Portuali,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+101,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+102,artificial,Opere Portuali,0.7142857142857143,sandy,artificial,ISPRA 2006,canny_otsu
+103,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+104,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+105,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+106,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+107,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+108,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+109,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+110,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+111,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+112,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+113,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+114,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+115,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+116,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+117,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+118,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+119,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+120,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+121,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+122,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+123,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+124,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+125,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+126,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+127,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+128,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+129,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+130,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+131,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+132,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+133,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+134,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+135,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+136,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+137,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+138,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+139,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+140,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+141,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+142,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+143,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+144,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+145,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+146,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+147,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+148,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+149,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+150,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+151,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+152,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+153,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+154,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+155,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+156,river,Sponde del fiume,0.2857142857142857,not sandy,river,ISPRA 2006,canny_otsu
+157,river,Sponde del fiume,0.0,not sandy,river,ISPRA 2006,canny_otsu
+158,river,Sponde del fiume,0.0,not sandy,river,ISPRA 2006,canny_otsu
+159,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+160,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+161,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+162,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+163,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+164,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+165,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+166,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+167,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+168,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+169,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+170,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+171,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+172,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+173,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+174,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+175,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+176,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+177,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+178,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+179,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+180,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+181,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+182,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+183,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+184,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+185,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+186,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+187,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+188,artificial,"Altro (lidi, pontili, ecc.)",0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+189,artificial,"Altro (lidi, pontili, ecc.)",0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+190,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+191,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+192,artificial,Opere di difesa costiera-Pennelli ortogonali emersi,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+193,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+194,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+195,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+196,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+197,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+198,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+199,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+200,artificial,Opere di difesa costiera-Radente a gettata,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+201,artificial,Opere di difesa costiera-Radente a gettata,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+202,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+203,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+204,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+205,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+206,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+207,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+208,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+209,sandy,Sabbiosa Bassa,0.8571428571428571,sandy,sandy,ISPRA 2006,unet
+210,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+211,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+212,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+213,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+214,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+215,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+216,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+217,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+218,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+219,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+220,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+221,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+222,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+223,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+224,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+225,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+226,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+227,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+228,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+229,river,Collegamento foce del fiume,0.5714285714285714,sandy,river,ISPRA 2006,canny_otsu
+230,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+231,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+232,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+233,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+234,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+235,artificial,Opere Portuali,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+236,artificial,Opere Portuali,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+237,artificial,Opere Portuali,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+238,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+239,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+240,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+241,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+242,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+243,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+244,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+245,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+246,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+247,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+248,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+249,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+250,artificial,Opere Portuali,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+251,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+252,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+253,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+254,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+255,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+256,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+257,artificial,Opere Portuali,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+258,artificial,Opere Portuali,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+259,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+260,artificial,Opere Portuali,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+261,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+262,artificial,Opere Portuali,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+263,artificial,Opere Portuali,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+264,artificial,Opere Portuali,0.7142857142857143,sandy,artificial,ISPRA 2006,canny_otsu
+265,artificial,Opere Portuali,0.5714285714285714,sandy,artificial,ISPRA 2006,canny_otsu
+266,artificial,Opere Portuali,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+267,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+268,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+269,artificial,Opere Portuali,0.8571428571428571,sandy,artificial,ISPRA 2006,canny_otsu
+270,artificial,Opere Portuali,0.8571428571428571,sandy,artificial,ISPRA 2006,canny_otsu
+271,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+272,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+273,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+274,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+275,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+276,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+277,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+278,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+279,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+280,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+281,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+282,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+283,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+284,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+285,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+286,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+287,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+288,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+289,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+290,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+291,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+292,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+293,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+294,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+295,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+296,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+297,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+298,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+299,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+300,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+301,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+302,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+303,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+304,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+305,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+306,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+307,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+308,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+309,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+310,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+311,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+312,artificial,Opere di difesa costiera-Radente a gettata,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+313,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+314,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+315,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+316,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+317,sandy,Sabbiosa Bassa,0.5714285714285714,sandy,sandy,ISPRA 2006,unet
+318,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+319,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+320,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+321,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+322,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+323,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+324,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+325,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+326,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+327,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+328,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+329,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+330,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+331,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+332,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+333,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+334,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+335,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+336,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+337,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+338,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+339,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+340,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+341,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+342,artificial,Opere di difesa costiera-Radente a gettata,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+343,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+344,artificial,Opere di difesa costiera-Radente a gettata,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+345,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+346,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+347,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+348,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+349,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+350,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+351,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+352,rocky,Rocciosa Bassa,0.5714285714285714,sandy,rocky,ISPRA 2006,canny_otsu
+353,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+354,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+355,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+356,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+357,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+358,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+359,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+360,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+361,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+362,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+363,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+364,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+365,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+366,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+367,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+368,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+369,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+370,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+371,artificial,"Altro (lidi, pontili, ecc.)",0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+372,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+373,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+374,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+375,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+376,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+377,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+378,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+379,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+380,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+381,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+382,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+383,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+384,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+385,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+386,artificial,Opere Portuali,0.42857142857142855,not sandy,artificial,ISPRA 2006,canny_otsu
+387,artificial,Opere Portuali,0.8571428571428571,sandy,artificial,ISPRA 2006,canny_otsu
+388,artificial,Opere Portuali,1.0,sandy,artificial,ISPRA 2006,canny_otsu
+389,artificial,Opere Portuali,1.0,sandy,artificial,ISPRA 2006,canny_otsu
+390,artificial,Opere Portuali,1.0,sandy,artificial,ISPRA 2006,canny_otsu
+391,artificial,Opere Portuali,1.0,sandy,artificial,ISPRA 2006,canny_otsu
+392,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+393,artificial,Opere Portuali,0.7142857142857143,sandy,artificial,ISPRA 2006,canny_otsu
+394,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+395,artificial,Opere Portuali,0.5714285714285714,sandy,artificial,ISPRA 2006,canny_otsu
+396,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+397,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+398,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+399,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+400,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+401,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+402,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+403,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+404,artificial,Opere di difesa costiera-Radente a gettata,0.5714285714285714,sandy,artificial,ISPRA 2006,canny_otsu
+405,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+406,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+407,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+408,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+409,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+410,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+411,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+412,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+413,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+414,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+415,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+416,sandy,Sabbiosa Bassa,1.0,sandy,sandy,ISPRA 2006,unet
+417,artificial,Opere di difesa costiera-Radente a gettata,0.8571428571428571,sandy,artificial,ISPRA 2006,canny_otsu
+418,artificial,Opere di difesa costiera-Radente a gettata,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+419,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+420,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+421,sandy,Sabbiosa Bassa,0.14285714285714285,not sandy,sandy,ISPRA 2006,unet
+422,sandy,Sabbiosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+423,sandy,Sabbiosa Bassa,0.7142857142857143,sandy,sandy,ISPRA 2006,unet
+424,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+425,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+426,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+427,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+428,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+429,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+430,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+431,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+432,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+433,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+434,sandy,Sabbiosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+435,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+436,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+437,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+438,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+439,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+440,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+441,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+442,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+443,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+444,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+445,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+446,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+447,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+448,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+449,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+450,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+451,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+452,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+453,artificial,Opere di difesa costiera-Radente a gettata,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+454,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+455,artificial,Opere di difesa costiera-Radente a gettata,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+456,artificial,Opere di difesa costiera-Radente a gettata,0.5714285714285714,sandy,artificial,ISPRA 2006,canny_otsu
+457,sandy,Ciottolosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+458,sandy,Ciottolosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+459,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+460,artificial,Opere di difesa costiera-Radente a gettata,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+461,sandy,Ciottolosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+462,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+463,sandy,Ciottolosa Bassa,0.42857142857142855,not sandy,sandy,ISPRA 2006,unet
+464,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+465,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+466,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+467,sandy,Ciottolosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+468,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+469,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+470,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+471,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+472,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+473,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+474,artificial,Opere Portuali,0.2857142857142857,not sandy,artificial,ISPRA 2006,canny_otsu
+475,artificial,Opere Portuali,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+476,artificial,Opere Portuali,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+477,sandy,Ciottolosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+478,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+479,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+480,artificial,Opere di difesa costiera-Radente a gettata,0.14285714285714285,not sandy,artificial,ISPRA 2006,canny_otsu
+481,sandy,Ciottolosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+482,artificial,Opere di difesa costiera-Radente a gettata,0.0,not sandy,artificial,ISPRA 2006,canny_otsu
+483,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+484,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+485,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+486,sandy,Ciottolosa Bassa,0.2857142857142857,not sandy,sandy,ISPRA 2006,unet
+487,rocky,Rocciosa Bassa,0.2857142857142857,not sandy,rocky,ISPRA 2006,canny_otsu
+488,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+489,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+490,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+491,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+492,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+493,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+494,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+495,sandy,Sabbiosa Bassa,0.0,not sandy,sandy,ISPRA 2006,unet
+496,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+497,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+498,rocky,Rocciosa Bassa,0.42857142857142855,not sandy,rocky,ISPRA 2006,canny_otsu
+499,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+500,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+501,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+502,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+503,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+504,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+505,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+506,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+507,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+508,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+509,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+510,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu
+511,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+512,rocky,Rocciosa Bassa,0.0,not sandy,rocky,ISPRA 2006,canny_otsu
+513,rocky,Rocciosa Bassa,0.14285714285714285,not sandy,rocky,ISPRA 2006,canny_otsu

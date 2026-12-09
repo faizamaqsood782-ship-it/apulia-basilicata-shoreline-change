@@ -1,0 +1,24 @@
+{
+ "service": "https://sinacloud.isprambiente.it/arcgisina/rest/services/coste/coste/MapServer",
+ "bbox_wgs84": [
+  15.0,
+  39.8,
+  18.6,
+  42.3
+ ],
+ "downloaded_utc": "2026-11-30T11:35:57+00:00",
+ "layers": {
+  "litologia_2006": {
+   "layer_id": 13,
+   "features": 8971
+  },
+  "descrizione_linea_costa_2006": {
+   "layer_id": 12,
+   "features": 8971
+  },
+  "spiagge_2006": {
+   "layer_id": 19,
+   "features": 661
+  }
+ }
+}

@@ -1,0 +1,310 @@
+sector,TransOrder,all_same,all_sig
+BAT,26,True,False
+BAT,68,True,False
+BAT,95,True,False
+BAT,99,True,False
+BAT,104,True,False
+BAT,105,True,True
+BAT,106,True,True
+BAT,107,True,False
+BAT,108,True,False
+BAT,109,True,True
+BAT,110,True,True
+BAT,111,True,True
+BAT,112,True,True
+BAT,113,True,False
+BAT,114,True,False
+BAT,115,True,True
+BAT,116,True,False
+BAT,117,True,False
+BAT,118,True,False
+BAT,119,True,False
+BAT,120,True,False
+BAT,121,True,False
+BAT,122,True,False
+BAT,123,True,False
+BAT,124,True,False
+BAT,125,True,False
+BAT,126,True,True
+BAT,128,True,False
+BAT,129,True,False
+BAT,130,True,False
+BAT,131,True,False
+BAT,145,True,False
+BAT,146,True,False
+BAT,147,True,False
+BAT,148,True,True
+BAT,149,True,False
+BAT,150,True,True
+BAT,151,True,True
+BAT,152,True,False
+BAT,153,True,True
+BAT,154,True,True
+BAT,155,True,True
+BAT,156,True,True
+BAT,157,True,True
+BAT,158,True,True
+BAT,159,True,True
+BAT,160,True,False
+BAT,161,True,True
+BAT,162,True,True
+BAT,163,True,False
+BAT,164,True,False
+BAT,165,True,True
+BAT,166,True,True
+BAT,167,True,True
+BAT,168,True,False
+BAT,169,True,False
+BAT,170,True,False
+BAT,171,True,False
+BAT,172,True,False
+BAT,181,True,False
+BAT,182,True,False
+BAT,183,True,False
+BAT,185,True,False
+BAT,197,True,False
+BAT,225,True,False
+BAT,288,True,False
+BAT,302,True,False
+BAT,311,True,False
+BAT,368,True,False
+BAT,415,True,False
+BAT,422,True,False
+Bari,18,True,False
+Bari,29,True,False
+Bari,255,True,False
+Bari,456,True,False
+Bari,568,True,False
+Brindisi,122,True,False
+Brindisi,169,True,False
+Brindisi,353,True,False
+Brindisi,422,True,False
+Brindisi,521,True,False
+Brindisi,525,True,False
+Brindisi,675,True,False
+Brindisi,699,True,False
+Brindisi,735,True,False
+Brindisi,760,True,False
+Brindisi,762,True,False
+Brindisi,781,True,False
+Foggia,23,True,False
+Foggia,53,True,False
+Foggia,100,True,False
+Foggia,107,True,False
+Foggia,108,True,False
+Foggia,109,True,False
+Foggia,111,True,True
+Foggia,112,True,False
+Foggia,113,True,False
+Foggia,114,True,False
+Foggia,115,True,False
+Foggia,116,True,False
+Foggia,129,True,False
+Foggia,130,True,False
+Foggia,131,True,False
+Foggia,132,True,False
+Foggia,133,True,True
+Foggia,134,True,False
+Foggia,135,True,False
+Foggia,136,True,True
+Foggia,137,True,False
+Foggia,138,True,False
+Foggia,139,True,False
+Foggia,141,True,False
+Foggia,142,True,False
+Foggia,145,True,False
+Foggia,156,True,False
+Foggia,188,True,False
+Foggia,189,True,False
+Foggia,190,True,False
+Foggia,191,True,False
+Foggia,193,True,False
+Foggia,196,True,False
+Foggia,197,True,False
+Foggia,198,True,False
+Foggia,203,True,False
+Foggia,209,True,False
+Foggia,216,True,False
+Foggia,251,True,False
+Foggia,290,True,False
+Foggia,294,True,False
+Foggia,320,True,False
+Foggia,465,True,False
+Foggia,554,True,False
+Foggia,558,True,False
+Foggia,559,True,False
+Foggia,563,True,False
+Foggia,655,True,False
+Foggia,656,True,False
+Foggia,657,True,False
+Foggia,658,True,False
+Foggia,659,True,False
+Foggia,661,True,False
+Foggia,662,True,False
+Foggia,671,True,False
+Foggia,780,True,False
+Foggia,914,True,False
+Foggia,915,True,True
+Foggia,916,True,False
+Foggia,917,True,True
+Foggia,918,True,False
+Foggia,989,True,False
+Foggia,990,True,False
+Foggia,991,True,False
+Foggia,992,True,False
+Foggia,1224,True,False
+Foggia,1409,True,False
+Foggia,1454,True,False
+Foggia,1492,True,False
+Foggia,1496,True,False
+Foggia,1519,True,False
+Foggia,1542,True,False
+Foggia,1544,True,False
+Foggia,1546,True,False
+Foggia,1554,True,False
+Foggia,1555,True,False
+Foggia,1556,True,False
+Foggia,1557,True,True
+Foggia,1558,True,False
+Foggia,1559,True,False
+Ionian Basilicata,6,True,False
+Ionian Basilicata,8,True,False
+Ionian Basilicata,9,True,False
+Ionian Basilicata,10,True,False
+Ionian Basilicata,11,True,False
+Ionian Basilicata,26,True,False
+Ionian Basilicata,27,True,False
+Ionian Basilicata,28,True,False
+Ionian Basilicata,29,True,True
+Ionian Basilicata,30,True,False
+Ionian Basilicata,31,True,False
+Ionian Basilicata,32,True,True
+Ionian Basilicata,33,True,True
+Ionian Basilicata,34,True,True
+Ionian Basilicata,35,True,False
+Ionian Basilicata,36,True,True
+Ionian Basilicata,37,True,False
+Ionian Basilicata,38,True,True
+Ionian Basilicata,39,True,False
+Ionian Basilicata,40,True,False
+Ionian Basilicata,41,True,False
+Ionian Basilicata,42,True,True
+Ionian Basilicata,45,True,False
+Ionian Basilicata,46,True,False
+Ionian Basilicata,47,True,False
+Ionian Basilicata,48,True,False
+Ionian Basilicata,49,True,False
+Ionian Basilicata,56,True,False
+Ionian Basilicata,74,True,False
+Ionian Basilicata,80,True,False
+Ionian Basilicata,92,True,False
+Ionian Basilicata,93,True,False
+Ionian Basilicata,95,True,False
+Ionian Basilicata,140,True,False
+Ionian Basilicata,141,True,False
+Ionian Basilicata,142,True,False
+Ionian Basilicata,147,True,False
+Ionian Basilicata,150,True,False
+Ionian Basilicata,192,True,False
+Ionian Basilicata,205,True,False
+Ionian Basilicata,206,True,False
+Ionian Basilicata,207,True,False
+Ionian Basilicata,208,True,True
+Ionian Basilicata,209,True,False
+Ionian Basilicata,210,True,False
+Ionian Basilicata,214,True,False
+Ionian Basilicata,215,True,True
+Ionian Basilicata,216,True,True
+Ionian Basilicata,217,True,True
+Ionian Basilicata,218,True,False
+Ionian Basilicata,220,True,False
+Ionian Basilicata,221,True,False
+Ionian Basilicata,222,True,False
+Ionian Basilicata,231,True,False
+Ionian Basilicata,256,True,False
+Ionian Basilicata,258,True,False
+Ionian Basilicata,301,True,False
+Ionian Basilicata,304,True,False
+Ionian Basilicata,305,True,False
+Ionian Basilicata,307,True,False
+Ionian Basilicata,308,True,False
+Ionian Basilicata,309,True,False
+Ionian Basilicata,310,True,False
+Ionian Basilicata,311,True,True
+Ionian Basilicata,312,True,False
+Ionian Basilicata,321,True,True
+Ionian Basilicata,324,True,False
+Ionian Basilicata,325,True,True
+Ionian Basilicata,326,True,True
+Ionian Basilicata,327,True,True
+Ionian Basilicata,328,True,True
+Ionian Basilicata,329,True,True
+Ionian Basilicata,330,True,True
+Ionian Basilicata,331,True,True
+Ionian Basilicata,332,True,False
+Ionian Basilicata,333,True,False
+Ionian Basilicata,334,True,False
+Ionian Basilicata,335,True,False
+Ionian Basilicata,336,True,False
+Ionian Basilicata,337,True,False
+Ionian Basilicata,338,True,True
+Ionian Basilicata,339,True,False
+Ionian Basilicata,340,True,False
+Ionian Basilicata,341,True,False
+Ionian Basilicata,342,True,False
+Ionian Basilicata,343,True,False
+Ionian Basilicata,344,True,False
+Ionian Basilicata,345,True,False
+Ionian Basilicata,346,True,False
+Lecce,42,True,False
+Lecce,45,True,False
+Lecce,52,True,False
+Lecce,59,True,False
+Lecce,154,True,False
+Lecce,235,True,False
+Lecce,255,True,False
+Lecce,285,True,True
+Lecce,384,True,False
+Lecce,473,True,False
+Lecce,494,True,False
+Lecce,570,True,False
+Lecce,797,True,False
+Lecce,808,True,False
+Lecce,809,True,False
+Lecce,810,True,False
+Lecce,812,True,False
+Lecce,813,True,False
+Lecce,814,True,False
+Lecce,859,True,False
+Lecce,899,True,False
+Lecce,904,True,False
+Lecce,967,True,False
+Lecce,1032,True,False
+Lecce,1270,True,False
+Lecce,1292,True,False
+Lecce,1293,True,False
+Lecce,1294,True,False
+Lecce,1295,True,False
+Lecce,1296,True,False
+Lecce,1297,True,False
+Lecce,1298,True,False
+Lecce,1299,True,False
+Lecce,1301,True,False
+Lecce,1334,True,True
+Lecce,1335,True,False
+Lecce,1336,True,False
+Lecce,1705,True,False
+Lecce,1874,True,False
+Lecce,2044,True,False
+Taranto,3,True,False
+Taranto,4,True,False
+Taranto,109,True,False
+Taranto,141,True,False
+Taranto,345,True,False
+Taranto,438,True,False
+Taranto,597,True,False
+Taranto,662,True,False
+Taranto,665,True,False
+Taranto,776,True,False
+Taranto,786,True,False
+Taranto,1007,True,False

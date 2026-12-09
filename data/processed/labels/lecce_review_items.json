@@ -1,0 +1,1997 @@
+{
+ "items": [
+  {
+   "id": "2024-58",
+   "year": 2024,
+   "region_id": 58,
+   "role": "training",
+   "area_ha": 115.8,
+   "municipality": "Otranto",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.20596,
+   "lon": 18.44772,
+   "image": "2024_58.png"
+  },
+  {
+   "id": "2024-129",
+   "year": 2024,
+   "region_id": 129,
+   "role": "training",
+   "area_ha": 90.5,
+   "municipality": "Gallipoli",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 42,
+   "draft_land_pct": 58,
+   "lat": 40.04934,
+   "lon": 17.95036,
+   "image": "2024_129.png"
+  },
+  {
+   "id": "2024-21",
+   "year": 2024,
+   "region_id": 21,
+   "role": "training",
+   "area_ha": 46.8,
+   "municipality": "Vernole",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree"
+   ],
+   "draft_water_pct": 88,
+   "draft_land_pct": 12,
+   "lat": 40.35804,
+   "lon": 18.33855,
+   "image": "2024_21.png"
+  },
+  {
+   "id": "2024-12",
+   "year": 2024,
+   "region_id": 12,
+   "role": "training",
+   "area_ha": 33.8,
+   "municipality": "Lecce",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.44246,
+   "lon": 18.23964,
+   "image": "2024_12.png"
+  },
+  {
+   "id": "2024-86",
+   "year": 2024,
+   "region_id": 86,
+   "role": "training",
+   "area_ha": 31.3,
+   "municipality": "Nard\u00c3\u00b2",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 85,
+   "draft_land_pct": 15,
+   "lat": 40.15146,
+   "lon": 17.96182,
+   "image": "2024_86.png"
+  },
+  {
+   "id": "2024-92",
+   "year": 2024,
+   "region_id": 92,
+   "role": "training",
+   "area_ha": 21.7,
+   "municipality": "Nard\u00c3\u00b2",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 94,
+   "draft_land_pct": 6,
+   "lat": 40.13945,
+   "lon": 17.97715,
+   "image": "2024_92.png"
+  },
+  {
+   "id": "2024-85",
+   "year": 2024,
+   "region_id": 85,
+   "role": "training",
+   "area_ha": 17.8,
+   "municipality": "Otranto",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.1415,
+   "lon": 18.511,
+   "image": "2024_85.png"
+  },
+  {
+   "id": "2024-50",
+   "year": 2024,
+   "region_id": 50,
+   "role": "training",
+   "area_ha": 16.7,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 5,
+   "draft_land_pct": 95,
+   "lat": 40.25865,
+   "lon": 17.8852,
+   "image": "2024_50.png"
+  },
+  {
+   "id": "2024-180",
+   "year": 2024,
+   "region_id": 180,
+   "role": "training",
+   "area_ha": 15.6,
+   "municipality": "Ugento",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 76,
+   "draft_land_pct": 24,
+   "lat": 39.8524,
+   "lon": 18.17313,
+   "image": "2024_180.png"
+  },
+  {
+   "id": "2024-103",
+   "year": 2024,
+   "region_id": 103,
+   "role": "training",
+   "area_ha": 12.6,
+   "municipality": "Otranto",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 86,
+   "draft_land_pct": 14,
+   "lat": 40.09761,
+   "lon": 18.5105,
+   "image": "2024_103.png"
+  },
+  {
+   "id": "2024-79",
+   "year": 2024,
+   "region_id": 79,
+   "role": "training",
+   "area_ha": 10.6,
+   "municipality": "Nard\u00c3\u00b2",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.16857,
+   "lon": 17.93721,
+   "image": "2024_79.png"
+  },
+  {
+   "id": "2024-52",
+   "year": 2024,
+   "region_id": 52,
+   "role": "training",
+   "area_ha": 9.9,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.25605,
+   "lon": 17.89196,
+   "image": "2024_52.png"
+  },
+  {
+   "id": "2024-19",
+   "year": 2024,
+   "region_id": 19,
+   "role": "training",
+   "area_ha": 9.4,
+   "municipality": "Vernole",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 70,
+   "draft_land_pct": 30,
+   "lat": 40.36707,
+   "lon": 18.32557,
+   "image": "2024_19.png"
+  },
+  {
+   "id": "2024-87",
+   "year": 2024,
+   "region_id": 87,
+   "role": "training",
+   "area_ha": 8.3,
+   "municipality": "Otranto",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 30,
+   "draft_land_pct": 70,
+   "lat": 40.13471,
+   "lon": 18.51663,
+   "image": "2024_87.png"
+  },
+  {
+   "id": "2024-182",
+   "year": 2024,
+   "region_id": 182,
+   "role": "training",
+   "area_ha": 8.1,
+   "municipality": "Gagliano del Capo",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 98,
+   "draft_land_pct": 2,
+   "lat": 39.83862,
+   "lon": 18.3879,
+   "image": "2024_182.png"
+  },
+  {
+   "id": "2024-130",
+   "year": 2024,
+   "region_id": 130,
+   "role": "training",
+   "area_ha": 8.0,
+   "municipality": "Gallipoli",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 80,
+   "draft_land_pct": 20,
+   "lat": 40.05267,
+   "lon": 17.96791,
+   "image": "2024_130.png"
+  },
+  {
+   "id": "2024-192",
+   "year": 2024,
+   "region_id": 192,
+   "role": "training",
+   "area_ha": 8.0,
+   "municipality": "Pat\u00c3\u00b9",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.81581,
+   "lon": 18.30741,
+   "image": "2024_192.png"
+  },
+  {
+   "id": "2024-63",
+   "year": 2024,
+   "region_id": 63,
+   "role": "training",
+   "area_ha": 7.8,
+   "municipality": "Nard\u00c3\u00b2",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.21492,
+   "lon": 17.92105,
+   "image": "2024_63.png"
+  },
+  {
+   "id": "2024-77",
+   "year": 2024,
+   "region_id": 77,
+   "role": "training",
+   "area_ha": 6.9,
+   "municipality": "Otranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.15346,
+   "lon": 18.49084,
+   "image": "2024_77.png"
+  },
+  {
+   "id": "2024-118",
+   "year": 2024,
+   "region_id": 118,
+   "role": "training",
+   "area_ha": 6.8,
+   "municipality": "Gallipoli",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.06478,
+   "lon": 17.9964,
+   "image": "2024_118.png"
+  },
+  {
+   "id": "2024-9",
+   "year": 2024,
+   "region_id": 9,
+   "role": "training",
+   "area_ha": 6.7,
+   "municipality": "Lecce",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47826,
+   "lon": 18.17183,
+   "image": "2024_9.png"
+  },
+  {
+   "id": "2024-47",
+   "year": 2024,
+   "region_id": 47,
+   "role": "training",
+   "area_ha": 6.7,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.26992,
+   "lon": 17.86663,
+   "image": "2024_47.png"
+  },
+  {
+   "id": "2024-26",
+   "year": 2024,
+   "region_id": 26,
+   "role": "training",
+   "area_ha": 6.6,
+   "municipality": "Melendugno",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 40.30336,
+   "lon": 18.40679,
+   "image": "2024_26.png"
+  },
+  {
+   "id": "2024-158",
+   "year": 2024,
+   "region_id": 158,
+   "role": "training",
+   "area_ha": 6.1,
+   "municipality": "Alliste",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.91251,
+   "lon": 18.06835,
+   "image": "2024_158.png"
+  },
+  {
+   "id": "2024-81",
+   "year": 2024,
+   "region_id": 81,
+   "role": "training",
+   "area_ha": 5.5,
+   "municipality": "Otranto",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.14765,
+   "lon": 18.49547,
+   "image": "2024_81.png"
+  },
+  {
+   "id": "2024-41",
+   "year": 2024,
+   "region_id": 41,
+   "role": "training",
+   "area_ha": 5.2,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.28203,
+   "lon": 17.84156,
+   "image": "2024_41.png"
+  },
+  {
+   "id": "2024-125",
+   "year": 2024,
+   "region_id": 125,
+   "role": "training",
+   "area_ha": 4.9,
+   "municipality": "Gallipoli",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 48,
+   "draft_land_pct": 52,
+   "lat": 40.05849,
+   "lon": 17.98364,
+   "image": "2024_125.png"
+  },
+  {
+   "id": "2024-199",
+   "year": 2024,
+   "region_id": 199,
+   "role": "training",
+   "area_ha": 4.8,
+   "municipality": "Castrignano del Capo",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 39.7944,
+   "lon": 18.3612,
+   "image": "2024_199.png"
+  },
+  {
+   "id": "2024-42",
+   "year": 2024,
+   "region_id": 42,
+   "role": "training",
+   "area_ha": 4.7,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.28125,
+   "lon": 17.86746,
+   "image": "2024_42.png"
+  },
+  {
+   "id": "2024-38",
+   "year": 2024,
+   "region_id": 38,
+   "role": "training",
+   "area_ha": 4.5,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.29227,
+   "lon": 17.7647,
+   "image": "2024_38.png"
+  },
+  {
+   "id": "2024-23",
+   "year": 2024,
+   "region_id": 23,
+   "role": "training",
+   "area_ha": 4.5,
+   "municipality": "Vernole",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.3479,
+   "lon": 18.35288,
+   "image": "2024_23.png"
+  },
+  {
+   "id": "2024-161",
+   "year": 2024,
+   "region_id": 161,
+   "role": "training",
+   "area_ha": 4.4,
+   "municipality": "Alliste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 39.9067,
+   "lon": 18.07862,
+   "image": "2024_161.png"
+  },
+  {
+   "id": "2024-43",
+   "year": 2024,
+   "region_id": 43,
+   "role": "training",
+   "area_ha": 4.3,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.27608,
+   "lon": 17.87447,
+   "image": "2024_43.png"
+  },
+  {
+   "id": "2024-134",
+   "year": 2024,
+   "region_id": 134,
+   "role": "training",
+   "area_ha": 4.3,
+   "municipality": "Gallipoli",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.0452,
+   "lon": 17.95388,
+   "image": "2024_134.png"
+  },
+  {
+   "id": "2024-17",
+   "year": 2024,
+   "region_id": 17,
+   "role": "training",
+   "area_ha": 4.1,
+   "municipality": "Lecce",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.39128,
+   "lon": 18.30574,
+   "image": "2024_17.png"
+  },
+  {
+   "id": "2024-178",
+   "year": 2024,
+   "region_id": 178,
+   "role": "training",
+   "area_ha": 4.0,
+   "municipality": "Ugento",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.85615,
+   "lon": 18.16945,
+   "image": "2024_178.png"
+  },
+  {
+   "id": "2024-131",
+   "year": 2024,
+   "region_id": 131,
+   "role": "training",
+   "area_ha": 4.0,
+   "municipality": "Santa Cesarea Terme",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.03837,
+   "lon": 18.4679,
+   "image": "2024_131.png"
+  },
+  {
+   "id": "2024-185",
+   "year": 2024,
+   "region_id": 185,
+   "role": "training",
+   "area_ha": 3.9,
+   "municipality": "Salve",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 2,
+   "draft_land_pct": 98,
+   "lat": 39.8373,
+   "lon": 18.20644,
+   "image": "2024_185.png"
+  },
+  {
+   "id": "2024-33",
+   "year": 2024,
+   "region_id": 33,
+   "role": "training",
+   "area_ha": 3.9,
+   "municipality": "Melendugno",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.28196,
+   "lon": 18.43165,
+   "image": "2024_33.png"
+  },
+  {
+   "id": "2024-168",
+   "year": 2024,
+   "region_id": 168,
+   "role": "training",
+   "area_ha": 3.8,
+   "municipality": "Ugento",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 14,
+   "draft_land_pct": 86,
+   "lat": 39.88588,
+   "lon": 18.11434,
+   "image": "2024_168.png"
+  },
+  {
+   "id": "2024-78",
+   "year": 2024,
+   "region_id": 78,
+   "role": "training",
+   "area_ha": 3.8,
+   "municipality": "Otranto",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.15388,
+   "lon": 18.49491,
+   "image": "2024_78.png"
+  },
+  {
+   "id": "2024-72",
+   "year": 2024,
+   "region_id": 72,
+   "role": "training",
+   "area_ha": 3.7,
+   "municipality": "Otranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.17157,
+   "lon": 18.48173,
+   "image": "2024_72.png"
+  },
+  {
+   "id": "2024-197",
+   "year": 2024,
+   "region_id": 197,
+   "role": "training",
+   "area_ha": 3.4,
+   "municipality": "Castrignano del Capo",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 5,
+   "draft_land_pct": 95,
+   "lat": 39.79603,
+   "lon": 18.36111,
+   "image": "2024_197.png"
+  },
+  {
+   "id": "2024-154",
+   "year": 2024,
+   "region_id": 154,
+   "role": "training",
+   "area_ha": 3.4,
+   "municipality": "Tricase",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 39.91101,
+   "lon": 18.39339,
+   "image": "2024_154.png"
+  },
+  {
+   "id": "2024-139",
+   "year": 2024,
+   "region_id": 139,
+   "role": "training",
+   "area_ha": 3.4,
+   "municipality": "Castro",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.0133,
+   "lon": 18.43413,
+   "image": "2024_139.png"
+  },
+  {
+   "id": "2024-93",
+   "year": 2024,
+   "region_id": 93,
+   "role": "training",
+   "area_ha": 3.4,
+   "municipality": "Nard\u00c3\u00b2",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.13469,
+   "lon": 17.98891,
+   "image": "2024_93.png"
+  },
+  {
+   "id": "2024-55",
+   "year": 2024,
+   "region_id": 55,
+   "role": "training",
+   "area_ha": 3.3,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.23783,
+   "lon": 17.90723,
+   "image": "2024_55.png"
+  },
+  {
+   "id": "2024-95",
+   "year": 2024,
+   "region_id": 95,
+   "role": "training",
+   "area_ha": 3.3,
+   "municipality": "Otranto",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.11433,
+   "lon": 18.51593,
+   "image": "2024_95.png"
+  },
+  {
+   "id": "2024-16",
+   "year": 2024,
+   "region_id": 16,
+   "role": "training",
+   "area_ha": 3.1,
+   "municipality": "Lecce",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.39757,
+   "lon": 18.29368,
+   "image": "2024_16.png"
+  },
+  {
+   "id": "2024-136",
+   "year": 2024,
+   "region_id": 136,
+   "role": "training",
+   "area_ha": 3.1,
+   "municipality": "Santa Cesarea Terme",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.03068,
+   "lon": 18.44502,
+   "image": "2024_136.png"
+  },
+  {
+   "id": "2024-191",
+   "year": 2024,
+   "region_id": 191,
+   "role": "training",
+   "area_ha": 3.1,
+   "municipality": "Gagliano del Capo",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.81494,
+   "lon": 18.38901,
+   "image": "2024_191.png"
+  },
+  {
+   "id": "2024-175",
+   "year": 2024,
+   "region_id": 175,
+   "role": "training",
+   "area_ha": 3.0,
+   "municipality": "Ugento",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.86432,
+   "lon": 18.15229,
+   "image": "2024_175.png"
+  },
+  {
+   "id": "2024-121",
+   "year": 2024,
+   "region_id": 121,
+   "role": "training",
+   "area_ha": 2.8,
+   "municipality": "Gallipoli",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.06213,
+   "lon": 17.9838,
+   "image": "2024_121.png"
+  },
+  {
+   "id": "2024-179",
+   "year": 2024,
+   "region_id": 179,
+   "role": "training",
+   "area_ha": 2.8,
+   "municipality": "Gagliano del Capo",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.84853,
+   "lon": 18.39101,
+   "image": "2024_179.png"
+  },
+  {
+   "id": "2024-128",
+   "year": 2024,
+   "region_id": 128,
+   "role": "training",
+   "area_ha": 2.6,
+   "municipality": "Gallipoli",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 28,
+   "draft_land_pct": 72,
+   "lat": 40.05423,
+   "lon": 17.98082,
+   "image": "2024_128.png"
+  },
+  {
+   "id": "2024-160",
+   "year": 2024,
+   "region_id": 160,
+   "role": "training",
+   "area_ha": 2.5,
+   "municipality": "Alliste",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.90863,
+   "lon": 18.07204,
+   "image": "2024_160.png"
+  },
+  {
+   "id": "2024-137",
+   "year": 2024,
+   "region_id": 137,
+   "role": "training",
+   "area_ha": 2.4,
+   "municipality": "Santa Cesarea Terme",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.03012,
+   "lon": 18.45009,
+   "image": "2024_137.png"
+  },
+  {
+   "id": "2024-65",
+   "year": 2024,
+   "region_id": 65,
+   "role": "training",
+   "area_ha": 2.4,
+   "municipality": "Nard\u00c3\u00b2",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 89,
+   "draft_land_pct": 11,
+   "lat": 40.20693,
+   "lon": 17.92177,
+   "image": "2024_65.png"
+  },
+  {
+   "id": "2024-66",
+   "year": 2024,
+   "region_id": 66,
+   "role": "training",
+   "area_ha": 2.3,
+   "municipality": "Otranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.18864,
+   "lon": 18.47115,
+   "image": "2024_66.png"
+  },
+  {
+   "id": "2024-109",
+   "year": 2024,
+   "region_id": 109,
+   "role": "training",
+   "area_ha": 2.3,
+   "municipality": "Otranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.08031,
+   "lon": 18.4885,
+   "image": "2024_109.png"
+  },
+  {
+   "id": "2024-149",
+   "year": 2024,
+   "region_id": 149,
+   "role": "training",
+   "area_ha": 2.3,
+   "municipality": "Racale",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.94749,
+   "lon": 18.03305,
+   "image": "2024_149.png"
+  },
+  {
+   "id": "2024-18",
+   "year": 2024,
+   "region_id": 18,
+   "role": "training",
+   "area_ha": 2.2,
+   "municipality": "Vernole",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree"
+   ],
+   "draft_water_pct": 76,
+   "draft_land_pct": 24,
+   "lat": 40.36904,
+   "lon": 18.31808,
+   "image": "2024_18.png"
+  },
+  {
+   "id": "2024-29",
+   "year": 2024,
+   "region_id": 29,
+   "role": "training",
+   "area_ha": 2.2,
+   "municipality": "Melendugno",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.29356,
+   "lon": 18.42324,
+   "image": "2024_29.png"
+  },
+  {
+   "id": "2024-84",
+   "year": 2024,
+   "region_id": 84,
+   "role": "training",
+   "area_ha": 2.1,
+   "municipality": "Otranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.14634,
+   "lon": 18.5028,
+   "image": "2024_84.png"
+  },
+  {
+   "id": "2024-45",
+   "year": 2024,
+   "region_id": 45,
+   "role": "training",
+   "area_ha": 2.1,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.27312,
+   "lon": 17.8687,
+   "image": "2024_45.png"
+  },
+  {
+   "id": "2018-61",
+   "year": 2018,
+   "region_id": 61,
+   "role": "test",
+   "area_ha": 113.8,
+   "municipality": "Otranto",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.20596,
+   "lon": 18.44772,
+   "image": "2018_61.png"
+  },
+  {
+   "id": "2018-19",
+   "year": 2018,
+   "region_id": 19,
+   "role": "test",
+   "area_ha": 56.9,
+   "municipality": "Vernole",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 97,
+   "draft_land_pct": 3,
+   "lat": 40.35928,
+   "lon": 18.33791,
+   "image": "2018_19.png"
+  },
+  {
+   "id": "2018-105",
+   "year": 2018,
+   "region_id": 105,
+   "role": "test",
+   "area_ha": 52.9,
+   "municipality": "Gallipoli",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 2,
+   "draft_land_pct": 98,
+   "lat": 40.04907,
+   "lon": 17.95035,
+   "image": "2018_105.png"
+  },
+  {
+   "id": "2018-11",
+   "year": 2018,
+   "region_id": 11,
+   "role": "test",
+   "area_ha": 34.6,
+   "municipality": "Lecce",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.44246,
+   "lon": 18.23964,
+   "image": "2018_11.png"
+  },
+  {
+   "id": "2018-50",
+   "year": 2018,
+   "region_id": 50,
+   "role": "test",
+   "area_ha": 17.0,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 40.25865,
+   "lon": 17.8852,
+   "image": "2018_50.png"
+  },
+  {
+   "id": "2018-135",
+   "year": 2018,
+   "region_id": 135,
+   "role": "test",
+   "area_ha": 15.8,
+   "municipality": "Ugento",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 75,
+   "draft_land_pct": 25,
+   "lat": 39.8524,
+   "lon": 18.17313,
+   "image": "2018_135.png"
+  },
+  {
+   "id": "2018-18",
+   "year": 2018,
+   "region_id": 18,
+   "role": "test",
+   "area_ha": 12.1,
+   "municipality": "Vernole",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 86,
+   "draft_land_pct": 14,
+   "lat": 40.36653,
+   "lon": 18.32537,
+   "image": "2018_18.png"
+  },
+  {
+   "id": "2018-53",
+   "year": 2018,
+   "region_id": 53,
+   "role": "test",
+   "area_ha": 10.7,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 1,
+   "draft_land_pct": 99,
+   "lat": 40.25592,
+   "lon": 17.89196,
+   "image": "2018_53.png"
+  },
+  {
+   "id": "2018-146",
+   "year": 2018,
+   "region_id": 146,
+   "role": "test",
+   "area_ha": 8.8,
+   "municipality": "Gagliano del Capo",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 98,
+   "draft_land_pct": 2,
+   "lat": 39.80852,
+   "lon": 18.38239,
+   "image": "2018_146.png"
+  },
+  {
+   "id": "2018-64",
+   "year": 2018,
+   "region_id": 64,
+   "role": "test",
+   "area_ha": 8.0,
+   "municipality": "Nard\u00c3\u00b2",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.21493,
+   "lon": 17.92088,
+   "image": "2018_64.png"
+  },
+  {
+   "id": "2018-144",
+   "year": 2018,
+   "region_id": 144,
+   "role": "test",
+   "area_ha": 7.8,
+   "municipality": "Pat\u00c3\u00b9",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.81568,
+   "lon": 18.3074,
+   "image": "2018_144.png"
+  },
+  {
+   "id": "2018-99",
+   "year": 2018,
+   "region_id": 99,
+   "role": "test",
+   "area_ha": 7.3,
+   "municipality": "Gallipoli",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.06478,
+   "lon": 17.9964,
+   "image": "2018_99.png"
+  },
+  {
+   "id": "2018-74",
+   "year": 2018,
+   "region_id": 74,
+   "role": "test",
+   "area_ha": 6.9,
+   "municipality": "Otranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.15346,
+   "lon": 18.49084,
+   "image": "2018_74.png"
+  },
+  {
+   "id": "2018-46",
+   "year": 2018,
+   "region_id": 46,
+   "role": "test",
+   "area_ha": 6.7,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.26992,
+   "lon": 17.86663,
+   "image": "2018_46.png"
+  },
+  {
+   "id": "2018-76",
+   "year": 2018,
+   "region_id": 76,
+   "role": "test",
+   "area_ha": 6.6,
+   "municipality": "Otranto",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 1,
+   "draft_land_pct": 99,
+   "lat": 40.14752,
+   "lon": 18.49529,
+   "image": "2018_76.png"
+  },
+  {
+   "id": "2018-8",
+   "year": 2018,
+   "region_id": 8,
+   "role": "test",
+   "area_ha": 6.6,
+   "municipality": "Lecce",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.4784,
+   "lon": 18.17166,
+   "image": "2018_8.png"
+  },
+  {
+   "id": "2018-24",
+   "year": 2018,
+   "region_id": 24,
+   "role": "test",
+   "area_ha": 6.2,
+   "municipality": "Melendugno",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 40.30336,
+   "lon": 18.40679,
+   "image": "2018_24.png"
+  },
+  {
+   "id": "2018-138",
+   "year": 2018,
+   "region_id": 138,
+   "role": "test",
+   "area_ha": 6.2,
+   "municipality": "Salve",
+   "reasons": [
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 39.83746,
+   "lon": 18.20539,
+   "image": "2018_138.png"
+  },
+  {
+   "id": "2018-100",
+   "year": 2018,
+   "region_id": 100,
+   "role": "test",
+   "area_ha": 6.0,
+   "municipality": "Gallipoli",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 79,
+   "draft_land_pct": 21,
+   "lat": 40.06023,
+   "lon": 17.98952,
+   "image": "2018_100.png"
+  },
+  {
+   "id": "2018-21",
+   "year": 2018,
+   "region_id": 21,
+   "role": "test",
+   "area_ha": 5.8,
+   "municipality": "Vernole",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.34777,
+   "lon": 18.35288,
+   "image": "2018_21.png"
+  },
+  {
+   "id": "2018-81",
+   "year": 2018,
+   "region_id": 81,
+   "role": "test",
+   "area_ha": 5.6,
+   "municipality": "Otranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.13473,
+   "lon": 18.5161,
+   "image": "2018_81.png"
+  },
+  {
+   "id": "2018-40",
+   "year": 2018,
+   "region_id": 40,
+   "role": "test",
+   "area_ha": 5.5,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.28203,
+   "lon": 17.84156,
+   "image": "2018_40.png"
+  },
+  {
+   "id": "2018-151",
+   "year": 2018,
+   "region_id": 151,
+   "role": "test",
+   "area_ha": 4.8,
+   "municipality": "Castrignano del Capo",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 39.79441,
+   "lon": 18.36103,
+   "image": "2018_151.png"
+  },
+  {
+   "id": "2018-42",
+   "year": 2018,
+   "region_id": 42,
+   "role": "test",
+   "area_ha": 4.7,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.27621,
+   "lon": 17.87448,
+   "image": "2018_42.png"
+  },
+  {
+   "id": "2018-38",
+   "year": 2018,
+   "region_id": 38,
+   "role": "test",
+   "area_ha": 4.5,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.29227,
+   "lon": 17.7647,
+   "image": "2018_38.png"
+  },
+  {
+   "id": "2018-82",
+   "year": 2018,
+   "region_id": 82,
+   "role": "test",
+   "area_ha": 4.5,
+   "municipality": "Nard\u00c3\u00b2",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.14884,
+   "lon": 17.96417,
+   "image": "2018_82.png"
+  },
+  {
+   "id": "2018-16",
+   "year": 2018,
+   "region_id": 16,
+   "role": "test",
+   "area_ha": 4.5,
+   "municipality": "Lecce",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.39128,
+   "lon": 18.30574,
+   "image": "2018_16.png"
+  },
+  {
+   "id": "2018-118",
+   "year": 2018,
+   "region_id": 118,
+   "role": "test",
+   "area_ha": 4.4,
+   "municipality": "Alliste",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 39.9067,
+   "lon": 18.07862,
+   "image": "2018_118.png"
+  },
+  {
+   "id": "2018-80",
+   "year": 2018,
+   "region_id": 80,
+   "role": "test",
+   "area_ha": 4.4,
+   "municipality": "Otranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.1399,
+   "lon": 18.51039,
+   "image": "2018_80.png"
+  },
+  {
+   "id": "2018-41",
+   "year": 2018,
+   "region_id": 41,
+   "role": "test",
+   "area_ha": 4.2,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.28125,
+   "lon": 17.86746,
+   "image": "2018_41.png"
+  },
+  {
+   "id": "2018-79",
+   "year": 2018,
+   "region_id": 79,
+   "role": "test",
+   "area_ha": 4.0,
+   "municipality": "Nard\u00c3\u00b2",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.15694,
+   "lon": 17.95889,
+   "image": "2018_79.png"
+  },
+  {
+   "id": "2018-26",
+   "year": 2018,
+   "region_id": 26,
+   "role": "test",
+   "area_ha": 4.0,
+   "municipality": "Melendugno",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.29428,
+   "lon": 18.42169,
+   "image": "2018_26.png"
+  },
+  {
+   "id": "2018-123",
+   "year": 2018,
+   "region_id": 123,
+   "role": "test",
+   "area_ha": 4.0,
+   "municipality": "Ugento",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 39.88588,
+   "lon": 18.11434,
+   "image": "2018_123.png"
+  },
+  {
+   "id": "2018-30",
+   "year": 2018,
+   "region_id": 30,
+   "role": "test",
+   "area_ha": 3.9,
+   "municipality": "Melendugno",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.28196,
+   "lon": 18.43165,
+   "image": "2018_30.png"
+  },
+  {
+   "id": "2018-133",
+   "year": 2018,
+   "region_id": 133,
+   "role": "test",
+   "area_ha": 3.9,
+   "municipality": "Ugento",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.85615,
+   "lon": 18.16945,
+   "image": "2018_133.png"
+  },
+  {
+   "id": "2018-72",
+   "year": 2018,
+   "region_id": 72,
+   "role": "test",
+   "area_ha": 3.8,
+   "municipality": "Otranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.17143,
+   "lon": 18.4819,
+   "image": "2018_72.png"
+  },
+  {
+   "id": "2018-110",
+   "year": 2018,
+   "region_id": 110,
+   "role": "test",
+   "area_ha": 3.8,
+   "municipality": "Castro",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.01303,
+   "lon": 18.43411,
+   "image": "2018_110.png"
+  },
+  {
+   "id": "2018-87",
+   "year": 2018,
+   "region_id": 87,
+   "role": "test",
+   "area_ha": 3.5,
+   "municipality": "Nard\u00c3\u00b2",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.13469,
+   "lon": 17.98891,
+   "image": "2018_87.png"
+  },
+  {
+   "id": "2018-117",
+   "year": 2018,
+   "region_id": 117,
+   "role": "test",
+   "area_ha": 3.5,
+   "municipality": "Tricase",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 39.91101,
+   "lon": 18.39339,
+   "image": "2018_117.png"
+  },
+  {
+   "id": "2018-58",
+   "year": 2018,
+   "region_id": 58,
+   "role": "test",
+   "area_ha": 3.3,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.23783,
+   "lon": 17.90723,
+   "image": "2018_58.png"
+  },
+  {
+   "id": "2018-150",
+   "year": 2018,
+   "region_id": 150,
+   "role": "test",
+   "area_ha": 3.1,
+   "municipality": "Castrignano del Capo",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 9,
+   "draft_land_pct": 91,
+   "lat": 39.79603,
+   "lon": 18.36111,
+   "image": "2018_150.png"
+  },
+  {
+   "id": "2018-107",
+   "year": 2018,
+   "region_id": 107,
+   "role": "test",
+   "area_ha": 3.0,
+   "municipality": "Santa Cesarea Terme",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.03068,
+   "lon": 18.44502,
+   "image": "2018_107.png"
+  },
+  {
+   "id": "2018-17",
+   "year": 2018,
+   "region_id": 17,
+   "role": "test",
+   "area_ha": 3.0,
+   "municipality": "Vernole",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.36904,
+   "lon": 18.3179,
+   "image": "2018_17.png"
+  },
+  {
+   "id": "2018-15",
+   "year": 2018,
+   "region_id": 15,
+   "role": "test",
+   "area_ha": 2.9,
+   "municipality": "Lecce",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.39772,
+   "lon": 18.29316,
+   "image": "2018_15.png"
+  },
+  {
+   "id": "2018-132",
+   "year": 2018,
+   "region_id": 132,
+   "role": "test",
+   "area_ha": 2.9,
+   "municipality": "Ugento",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.86432,
+   "lon": 18.15229,
+   "image": "2018_132.png"
+  },
+  {
+   "id": "2018-131",
+   "year": 2018,
+   "region_id": 131,
+   "role": "test",
+   "area_ha": 2.8,
+   "municipality": "Alessano",
+   "reasons": [
+    "water indices disagree"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.86514,
+   "lon": 18.39586,
+   "image": "2018_131.png"
+  },
+  {
+   "id": "2018-95",
+   "year": 2018,
+   "region_id": 95,
+   "role": "test",
+   "area_ha": 2.5,
+   "municipality": "Otranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.08031,
+   "lon": 18.4885,
+   "image": "2018_95.png"
+  },
+  {
+   "id": "2018-108",
+   "year": 2018,
+   "region_id": 108,
+   "role": "test",
+   "area_ha": 2.5,
+   "municipality": "Santa Cesarea Terme",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.03012,
+   "lon": 18.45009,
+   "image": "2018_108.png"
+  },
+  {
+   "id": "2018-67",
+   "year": 2018,
+   "region_id": 67,
+   "role": "test",
+   "area_ha": 2.3,
+   "municipality": "Otranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.18864,
+   "lon": 18.47115,
+   "image": "2018_67.png"
+  },
+  {
+   "id": "2018-44",
+   "year": 2018,
+   "region_id": 44,
+   "role": "test",
+   "area_ha": 2.3,
+   "municipality": "Porto Cesareo",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.27298,
+   "lon": 17.86869,
+   "image": "2018_44.png"
+  },
+  {
+   "id": "2018-66",
+   "year": 2018,
+   "region_id": 66,
+   "role": "test",
+   "area_ha": 2.3,
+   "municipality": "Nard\u00c3\u00b2",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 88,
+   "draft_land_pct": 12,
+   "lat": 40.20693,
+   "lon": 17.92177,
+   "image": "2018_66.png"
+  },
+  {
+   "id": "2018-113",
+   "year": 2018,
+   "region_id": 113,
+   "role": "test",
+   "area_ha": 2.2,
+   "municipality": "Racale",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 39.94749,
+   "lon": 18.03305,
+   "image": "2018_113.png"
+  },
+  {
+   "id": "2018-101",
+   "year": 2018,
+   "region_id": 101,
+   "role": "test",
+   "area_ha": 2.2,
+   "municipality": "Gallipoli",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.05782,
+   "lon": 17.98326,
+   "image": "2018_101.png"
+  },
+  {
+   "id": "2018-149",
+   "year": 2018,
+   "region_id": 149,
+   "role": "test",
+   "area_ha": 2.1,
+   "municipality": "Gagliano del Capo",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 61,
+   "draft_land_pct": 39,
+   "lat": 39.80084,
+   "lon": 18.37693,
+   "image": "2018_149.png"
+  },
+  {
+   "id": "2018-78",
+   "year": 2018,
+   "region_id": 78,
+   "role": "test",
+   "area_ha": 2.1,
+   "municipality": "Otranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.14634,
+   "lon": 18.5028,
+   "image": "2018_78.png"
+  }
+ ]
+}

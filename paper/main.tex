@@ -1,0 +1,662 @@
+%% Manuscript: how much satellite-derived shoreline change is real? Apulia and Ionian Basilicata, 1990--2024.
+%% Compiles on Overleaf with pdfLaTeX (or locally with Tectonic). Figures in ./figures, references in references.bib.
+%% v5 (December 2026).
+\documentclass[preprint,11pt,authoryear]{elsarticle}
+
+\usepackage[a4paper,hmargin=2.2cm,vmargin=2.0cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{siunitx}
+\usepackage{xcolor}
+\usepackage{xspace}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\usepackage{lineno}% continuous line numbers for review
+\captionsetup{font=small,labelfont=bf}
+\sisetup{group-separator={,},group-minimum-digits=4}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+
+% \xspace keeps the space after the unit in running text ("m yr-1 sector", not "m yr-1sector").
+\newcommand{\myr}{m\,yr$^{-1}$\xspace}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\tabcolsep}{4pt}
+\setlength{\emergencystretch}{1.5em} % lets TeX loosen a few tight lines instead of overrunning the margin
+
+\journal{Coastal Engineering}
+
+\begin{document}
+\linenumbers
+
+\begin{frontmatter}
+
+\title{How much satellite-derived shoreline change is real? Sensor, threshold and validation artefacts on the micro-tidal coasts of Apulia and Ionian Basilicata (1990--2024)}
+
+\author[a]{Faiza Hasin\corref{cor1}}
+\author[a]{Michele Mossa}
+\author[b]{Mario Alessandro Bochicchio}
+\author[c]{Francesco Nirchio}
+\cortext[cor1]{Corresponding author. Email: faizamaqsood782@gmail.com}
+\affiliation[a]{organization={Department of Civil, Environmental, Land, Building Engineering and Chemistry (DICATECh), Politecnico di Bari},city={Bari},country={Italy}}
+\affiliation[b]{organization={Department of Computer Science, University of Bari Aldo Moro},city={Bari},country={Italy}}
+\affiliation[c]{organization={Agenzia Spaziale Italiana (ASI), Italian Space Agency},city={Matera},country={Italy}}
+
+\begin{abstract}
+Satellite-derived shorelines are increasingly used to plan coastal defence, but part of their apparent change can come from the imagery rather than the coast. We mapped annual shorelines along the mainland coast of Apulia and the Ionian coast of Basilicata (776.7\,km, 7,316 transects at 100\,m) from Landsat (1990--2009) and Sentinel-2 (2016--2024) composites, and quantified three sources of such artefacts. (i)~Against 350 waterline points digitised blind on 20\,cm orthophotos, an edge-guided Otsu threshold on NDWI (Canny--Otsu) was more accurate on sandy coast than U-Net and DeepLabV3+ networks trained on NDWI-derived labels (Landsat mean absolute error 16.2 against 21.9 and 26.3\,m), whereas label agreement ranked them differently. Sentinel-2 reduced the sandy-coast error to 6.3\,m. (ii)~A Landsat record crossing the TM/ETM+ to OLI change classed 29.8\% of transects as significantly accreting, against 1.5\% (Landsat 5/7) and 4.7\% (Sentinel-2) in sensor-consistent series: composite OLI shorelines lay a median 12\,m seaward of TM/ETM+ ones, which alone implies $+0.4$\,\myr. (iii)~Year-to-year changes of the adaptive threshold shifted whole sectors, an error the per-transect confidence interval cannot see. Counting only trends that are significant and keep their sign under seven threshold variants, 8.2\% of usable transects (49\,km) eroded over 2016--2024 and 4.4\% (26\,km) accreted, against a background of about 2\% on rocky coast. Erosion concentrates on sandy coast: Ionian Basilicata ($-1.98$\,\myr with the main method, $-0.91$\,\myr as the median across variants), the Fortore mouth and the Salento Adriatic beaches. We recommend sensor-consistent series, independent accuracy tests by coast type, and threshold-sensitivity bands for engineering use.
+\end{abstract}
+
+\begin{keyword}
+Shoreline change \sep Satellite-derived shorelines \sep Sentinel-2 \sep Landsat \sep Sensor continuity \sep Uncertainty \sep DSAS \sep Mediterranean
+\end{keyword}
+
+\end{frontmatter}
+
+%% ===================================================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Erosion affects a large share of the sandy coasts of the world \citep{luijendijk2018,mentaschi2018} and is a long-standing problem on the low Mediterranean coasts of southern Italy, where reduced river sediment supply, urbanisation of the back coast and piecemeal defence works interact \citep{pranzini2015}. Coastal engineers in charge of such coasts need rates of shoreline change that are spatially continuous, repeatable and accompanied by an honest statement of their uncertainty, because those rates decide where nourishment, breakwaters or managed retreat are justified.
+
+Open satellite archives now make such rates possible at regional scale. Landsat imagery reaches back to the 1980s at 30\,m and Sentinel-2 adds 10\,m imagery from 2015, and cloud platforms such as Google Earth Engine \citep{gorelick2017} remove most of the processing burden. CoastSat and CoastSeg extract shorelines from every clear image \citep{vos2019coastsat,fitzpatrick2024}, Digital Earth Australia Coastlines maps a continent from annual composites contoured at sub-pixel precision \citep{bishoptaylor2021}, and national frameworks stress consistent processing across missions \citep{hung2026natshore}. Satellite monitoring is expected to become operational and to be coupled with forecast models \citep{vitousek2023}. In the central Mediterranean such shorelines have been validated on microtidal Sicilian beaches \citep{caldareri2024,caldareri2025}, used to assess erosion at Ugento in Apulia \citep{zachopoulos2025} and to reconstruct and forecast the retreat of the Ionian coast of Basilicata \citep{colonna2026}. In parallel, convolutional networks are promoted for land--water segmentation \citep{seale2022}; a recent study in Malaysia combined U-Net and DeepLabV3+ with the Digital Shoreline Analysis System (DSAS) and found U-Net more precise at the boundary than thresholding \citep{khurram2025}.
+
+Three issues limit how far such rates can be trusted for engineering decisions.
+\begin{enumerate}
+\item \textit{The accuracy reference.} Reported errors of satellite shorelines are of the order of 10\,m or less on well-surveyed sandy beaches \citep{hagenaars2018,vos2019sub,pardo2012}, and 3.7--13.5\,m RMSE across coast types for Sentinel-2 when the best extraction settings are chosen \citep{pardo2024}. The algorithm and its settings change the result \citep{vos2023,bishoptaylor2019}, water level and run-up add error that only high-frequency surveys separate \citep{mikkelsen2026}, and method choice needs independent validation \citep{khair2026shoreline}. Yet networks are often scored against labels made by thresholding a water index; such agreement measures favour whichever method resembles the labelling procedure and say little about the real waterline or about differences between sandy, rocky and artificial coast.
+\item \textit{Sensor continuity.} Landsat 5/7 TM/ETM+ and Landsat 8/9 OLI differ in spectral response and radiometry \citep{roy2016}, and water indices respond differently to these differences \citep{fisher2016}. Enhancing the imagery does not help unless its spectral properties stay consistent \citep{mo2026super}. A systematic offset of a fraction of a pixel between sensor families, applied at one date, becomes a trend when a regression is fitted across it.
+\item \textit{Errors shared by all transects.} The confidence interval of a per-transect regression treats positions as independent \citep{crowell1991,genz2007}, and non-linear behaviour and interventions already complicate long-term trends \citep{el2026comparative}. An automatic water threshold set once per image or composite shifts the whole shoreline of that date, so a coherent shift in one year can make many neighbouring transects ``significant'' at once.
+\end{enumerate}
+
+This study addresses these issues on a regional coast of 777\,km: the mainland coast of Apulia and the Ionian coast of Basilicata. It answers three research questions:
+\begin{description}
+\item[RQ1 (shoreline accuracy).] How accurately can the land--water boundary be mapped from 30\,m Landsat and 10\,m Sentinel-2 annual composites along a coast that mixes sandy, rocky and artificial stretches, when scored against independent orthophoto evidence by coast type? Do networks trained on threshold-derived labels (U-Net, DeepLabV3+) map it more accurately than an unsupervised edge-guided threshold (Canny--Otsu)?
+\item[RQ2 (change pattern).] What are the magnitude, sign and extent of shoreline change over 1990--2009 and 2016--2024, at the scales of transects, municipalities and provinces?
+\item[RQ3 (robustness).] How much of an apparent rate can come from sensor changes and from the water threshold rather than from coastal processes, and which series design and reporting rules keep such artefacts out of the reported rates?
+\end{description}
+
+The contributions are:
+\begin{enumerate}
+\item evidence that agreement with image-derived labels and errors against an independent waterline rank extraction methods differently, with a blind, coast-type-stratified test design based on paired bootstrap differences;
+\item a measurement of the offsets between sensor families in the composite pipeline itself, and of the false accretion they create in a record that crosses the TM/ETM+ to OLI change;
+\item a quantification of the error that a yearly threshold shares across a sector, a reporting rule that keeps only trends robust to the threshold choice, and sector rates whose confidence interval includes the shared yearly error;
+\item a transect-level assessment of the whole region, made with one method, one parameter set and one uncertainty model.
+\end{enumerate}
+The workflow re-implements and extends \citet{khurram2025} and is driven by one configuration file per coastal sector.
+
+%% ===================================================================================================
+\section{Study area}
+\label{sec:area}
+
+The study area comprises the mainland coast of Apulia on the Adriatic and Ionian seas and the Ionian coast of Basilicata (Fig.~\ref{fig:area}). It is divided into seven sectors that follow the administrative units in which defence works are planned (Table~\ref{tab:sectors}): the provinces of Foggia, Barletta-Andria-Trani (BAT), Bari, Brindisi, Lecce and Taranto in Apulia, and the Ionian coast of the province of Matera (Ionian Basilicata). Sector lengths are measured along the coastline of the ISTAT 2026 generalised boundaries, which also serves as the reference coastline for every later step. The Tremiti islands are excluded. At the Lesina and Varano lagoons only the seaward shore of the barrier is analysed.
+
+The coast is microtidal. The spring-tide range from ISPRA harmonic constituents (95th percentile of the daily range, 2001--2014) is 0.25--0.43\,m (Table~\ref{tab:sectors}). The geomorphology changes strongly along the coast:
+\begin{itemize}
+\item Wide sandy beaches and dune-backed barriers dominate Ionian Basilicata, the Gulf of Manfredonia, the Lesina--Varano barriers, and much of the Taranto and Salento Ionian coast.
+\item Low rocky platforms and cliffs, partly urbanised, dominate Bari, Brindisi and the Adriatic coast of Lecce.
+\item Ports, groynes, detached breakwaters and seawalls are frequent around the provincial capitals and in BAT, where artificial coast is a third of the usable transects.
+\end{itemize}
+Ionian Basilicata is a sediment-starved deltaic coast fed by the Bradano, Basento, Cavone, Agri and Sinni rivers, several of them regulated by large reservoirs (Fig.~\ref{fig:area}). It has been reported to retreat since the second half of the twentieth century \citep{colonna2026}. Erosion of sandy barriers and subsidence of low-lying plains have also been documented in Apulia \citep{dellerose2023,scardino2022}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/fig_study_area.png}
+\caption{Study area: the seven coastal sectors (black ticks mark their limits) with their lengths along the ISTAT 2026 reference coastline; the coast type of each 100\,m transect (ISPRA 2006 lithology, completed from the imagery where ISPRA has no class; Section~\ref{sec:coasttype}); the main ports; the rivers named in the text, with the Occhito, San Giuliano, Pertusillo and Monte Cotugno reservoirs and their dams \citep{osm2026}; the 350 orthophoto checkpoints of the accuracy test (Apulia only; Section~\ref{sec:accuracy}); and the ISPRA tide gauges used for the tidal term. Inset: location in Italy. Shoreline change is mapped in Figs.~\ref{fig:mapS2} and~\ref{fig:mapL}.}
+\label{fig:area}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Coastal sectors. $R$: spring-tide range at the gauge; $U$: shoreline positional uncertainty (Eq.~\ref{eq:U}) for Landsat 5/7 and Sentinel-2. Transects: all cast at 100\,m, and usable in the Sentinel-2 series (at least three positions and no multiple crossing). Coast type: share of usable Sentinel-2 transects (Section~\ref{sec:coasttype}). In Bari, 10\% of transects could not be matched to a coast type.}
+\label{tab:sectors}
+\small
+\begin{tabular}{lrlrrrrrrrr}
+\toprule
+Sector & Length & Gauge & $R$ & \multicolumn{2}{c}{$U$ (m)} & \multicolumn{2}{c}{Transects} & \multicolumn{3}{c}{Coast type (\%)}\\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-11}
+ & (km) & & (m) & L5/7 & S2 & all & usable & sandy & rocky & artif.\\
+\midrule
+Foggia & 170.5 & Vieste & 0.42 & 59.7 & 26.6 & 1,661 & 1,415 & 63.9 & 30.4 & 5.7\\
+BAT & 50.0 & Bari & 0.43 & 59.9 & 27.0 & 513 & 375 & 47.5 & 19.7 & 32.3\\
+Bari & 91.4 & Bari & 0.43 & 59.9 & 27.0 & 869 & 669 & 9.1 & 73.1 & 7.8\\
+Brindisi & 96.4 & Bari$^{a}$ & 0.43 & 59.9 & 27.0 & 800 & 626 & 39.9 & 55.6 & 4.5\\
+Lecce & 218.2 & Otranto & 0.28 & 57.6 & 21.5 & 2,057 & 1,780 & 29.7 & 68.0 & 2.2\\
+Taranto & 113.3 & Taranto & 0.25 & 57.3 & 20.5 & 1,023 & 836 & 60.7 & 35.1 & 4.3\\
+Ionian Basilicata & 36.9 & Taranto & 0.25 & 57.3 & 20.5 & 393 & 290 & 92.4$^{b}$ & 1.0 & 0.0\\
+\midrule
+Total & 776.7 & & & & & 7,316 & 5,991 & 45.0 & 47.5 & 6.0\\
+\bottomrule
+\multicolumn{11}{l}{\footnotesize $^{a}$No gauge in the province; the larger neighbouring range is used. $^{b}$River mouths: 6.6\%.}
+\end{tabular}
+\end{table}
+
+%% ===================================================================================================
+\section{Data}
+\label{sec:data}
+
+All inputs are free and openly licensed (Table~\ref{tab:data}). Imagery was accessed through Google Earth Engine under its non-commercial tier and reprojected to WGS\,84 / UTM zone 33N (EPSG:32633). Only blocks within 1.5\,km of the reference coastline were retrieved.
+
+Landsat composites were built for the dates of \citet{khurram2025}, whose design this study replicates, with 2008 replaced by 2009: Landsat~5 had only 2--6 clear views per coastal pixel at Bari in 2008, against 10--29 in 2009. The 2002 composite uses Landsat~7 before its scan-line failure of May 2003; the other four 1990--2009 dates use Landsat~5. The sparse design limits the 1990--2009 series to five dates, so its sensitivity to each date is tested (Section~\ref{sec:res_l57}). Landsat 8/9 composites of 2014, 2018 and 2024 serve to measure sensor offsets and to test the networks. Sentinel-2 adds nine annual shorelines at 10\,m for 2016--2024. The Level-2A collection holds few 2016 scenes over the region, so the 2016 composites rest on 5--42 clear views per coastal pixel (median by sector), against 32--184 in later years and 8--36 for Landsat (Table~S3).
+
+\begin{table}[!htbp]
+\centering
+\caption{Input data.}
+\label{tab:data}
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.9cm}}
+\toprule
+Dataset & Product & Resolution, period & Role\\
+\midrule
+Landsat 5 TM, 7 ETM+ & Collection 2 Level-2 surface reflectance, Tier 1 & 30\,m; 1990, 1993, 1998, 2002 (L7), 2009 & Historical shorelines\\
+Landsat 8 OLI, 9 OLI-2 & Collection 2 Level-2, Tier 1 & 30\,m; 2014, 2018, 2024 & Sensor offsets; network training (2024) and test (2018)\\
+Sentinel-2 MSI & Level-2A harmonised; Cloud Score+ mask \citep{pasquarella2023} & 10\,m; every year 2016--2024 & Recent shorelines; coast-type check\\
+Boundaries and coastline & ISTAT generalised limits, 1 January 2026 \citep{istat2026} & 2026 & Sectors, municipalities, reference coastline\\
+Coastal lithology & ISPRA \textit{Assetto costiero} \citep{ispra2006} & 2006 & Coast type\\
+Tidal constituents & ISPRA national tide-gauge network \citep{ispraRMN} & 2001--2014 & Tidal error term\\
+Orthophotos & AGEA, Regione Puglia \citep{agea2019} & 0.20\,m; 2019 & Independent accuracy test\\
+Rivers, reservoirs, dams & OpenStreetMap, Overpass API \citep{osm2026} & extracted 2026 & Study-area map\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%% ===================================================================================================
+\section{Methods}
+\label{sec:methods}
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[
+  font=\scriptsize,
+  stp/.style={draw, rounded corners=3pt, align=center, text width=2.85cm, minimum height=2.6cm,
+              fill=blue!6, inner sep=4pt, anchor=north,
+              execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  last/.style={stp, fill=green!8},
+  test/.style={draw, rounded corners=3pt, align=center, text width=7.0cm, fill=orange!12, inner sep=4pt,
+               execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  num/.style={circle, draw, fill=white, font=\scriptsize\bfseries, inner sep=1.5pt, minimum size=0.45cm},
+  lab/.style={font=\scriptsize, inner sep=3pt},
+  arr/.style={-{Stealth[length=2.2mm]}, thick}]
+% Five steps from left to right, tops aligned; the accuracy test sits a fixed distance below the lowest box.
+\node[stp]  (s1) at (0,0)     {\textbf{Yearly composites}\\[3pt] Landsat 5/7 (30\,m, 1990--2009) and \mbox{Sentinel-2} (10\,m, 2016--2024): one annual median composite per year};
+\node[stp]  (s2) at (3.35,0)  {\textbf{Shoreline per year}\\[3pt] water/land threshold on NDWI, found near the coast (\mbox{Canny--Otsu}, Fig.~\ref{fig:cannyotsu})};
+\node[stp]  (s3) at (6.7,0)   {\textbf{Change rates}\\[3pt] transects every 100\,m; regression rate (LRR) within one satellite family};
+\node[stp]  (s4) at (10.05,0) {\textbf{Robustness check}\\[3pt] redo with 7 thresholds; keep a trend only if its sign never changes};
+\node[last] (s5) at (13.4,0)  {\textbf{Results}\\[3pt] erosion and accretion maps; rates by municipality, sector and coast type};
+\foreach \i in {1,...,5} { \node[num, anchor=south, yshift=2pt] at (s\i.north) {\i}; }
+\foreach \i/\j in {1/2,2/3,3/4,4/5} { \draw[arr] (s\i.east) -- (s\j.west); }
+\path (5.025,0 |- s2.south) ++(0,-1.0) coordinate (tpos); % 1 cm below box 2, centred under boxes 2-3
+\node[test, anchor=north] (t) at (tpos) {\textbf{Accuracy test:} 350 waterline points on aerial photos; \mbox{Canny--Otsu} more accurate than U-Net and DeepLabV3+};
+\draw[arr, dashed] (t.north -| s2.south) -- node[lab, left, align=right]{method\\chosen} (s2.south);
+\draw[arr, dashed] (t.north -| s3.south) -- node[lab, right, align=left]{shoreline\\error ($E_\mathrm{pix}$)} (s3.south);
+\end{tikzpicture}
+\caption{Workflow in five steps. Blue: steps that produce the reported shorelines and rates; green: products. Orange: the independent orthophoto test (Section~\ref{sec:accuracy}), which selected Canny--Otsu over the threshold and network alternatives and set the pixel error term $E_\mathrm{pix}$ of Eq.~(\ref{eq:U}). Step~2 is detailed in Fig.~\ref{fig:cannyotsu}. Cloud masking, sensor-consistent series, transect filters and the DSAS statistics are described in this section; coast type comes from the ISPRA 2006 lithology, checked with a Sentinel-2 spectral rule (Section~\ref{sec:coasttype}).}
+\label{fig:workflow}
+\end{figure}
+
+Figure~\ref{fig:workflow} summarises the workflow; each step is described below.
+
+\subsection{Annual composites}
+\label{sec:composites}
+
+For Landsat, all Tier~1 Level-2 scenes of a year are scaled to surface reflectance. Pixels flagged in QA\_PIXEL as fill, cirrus, cloud or cloud shadow are masked. The dilated-cloud flag is deliberately not applied: in tests at Bari it removed bright port and urban pixels at the land--sea boundary. The six reflective bands are reduced with a per-pixel median, and no shoreline is drawn where a composite has fewer than three clear views. For Sentinel-2, scenes with up to 80\% cloud are used, pixels with Cloud Score+ \texttt{cs\_cdf} below 0.6 are masked, and the same six bands (B2, B3, B4, B8, B11, B12) are reduced to an annual median on a 10\,m grid.
+
+A full-year median, as in \citet{khurram2025}, suppresses short-lived waterline positions such as storm set-up, swash and wet sand, and averages out seasonal beach cycles. The resulting shoreline is therefore an annual \emph{median} waterline: approximately the line seaward of which a pixel is water in more than half of its clear views. Because the number and season of clear views differ between years and sensors (Table~S3), the water level that this line represents can also differ; this is one reason why rates are computed within sensor families only (Section~\ref{sec:series}).
+
+\subsection{Shoreline extraction (Canny--Otsu)}
+\label{sec:canny}
+
+The water index is NDWI \citep{mcfeeters1996}, computed from green and near-infrared reflectance and clipped to $[-1,1]$, because negative surface reflectance over dark water can push the ratio outside that range. NDWI was kept for comparability with \citet{khurram2025}; the choice of index and threshold moves the waterline \citep{fisher2016,bishoptaylor2019}, which Section~\ref{sec:robust} tests. The water threshold is set per composite with the edge-guided Otsu approach of \citet{donchyts2016}, in three steps (Fig.~\ref{fig:cannyotsu}):
+\begin{enumerate}
+\item Canny edges \citep{canny1986} are detected on NDWI with a Gaussian of $\sigma=1$ pixel. The hysteresis thresholds are the 90th and 95th percentiles of the gradient magnitude, so only each scene's strongest edges are used.
+\item Edge pixels are dilated by one pixel and restricted to a zone extending 1\,km on either side of the reference coastline. Without this restriction, field boundaries dominated the Landsat~5 scenes and pushed the threshold into the land range.
+\item The Otsu threshold \citep{otsu1979} of the NDWI values at these pixels separates water from land.
+\end{enumerate}
+
+The binary map is then cleaned topologically. The sea is the largest connected water body and the mainland the largest connected land body, so inland lakes and lagoons count as land, and detached breakwaters and islets count as sea. The shoreline is the contour at level 0.5 of the binary mainland--sea map, traced by marching squares \citep{lorensen1987,vanderwalt2014}. It follows pixel edges, with diagonal cuts at corners, and is therefore not a sub-pixel estimate (Section~\ref{sec:limits}). It is clipped to the 1\,km coastal zone. Pieces shorter than 200\,m are removed, and so are pieces whose median distance from the reference coastline exceeds 450\,m. The 450\,m rule removed only shallow turbid water classed as land 500--900\,m offshore (BAT 1993, Lecce 2014 and 2024). It lies well above the largest real net displacement found in the region, about 135--250\,m at the Sinni mouth.
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[
+  font=\footnotesize,
+  box/.style={draw, rounded corners=2pt, align=center, text width=2.65cm, minimum height=1.1cm, inner sep=3pt,
+              execute at begin node={\hyphenpenalty=10000\relax}},
+  inp/.style={box, fill=gray!12},
+  eb/.style={box, fill=orange!10},
+  main/.style={box, fill=blue!7},
+  res/.style={box, fill=green!8},
+  arr/.style={-{Stealth[length=2mm]}, thick},
+  lab/.style={font=\scriptsize, inner sep=2pt}]
+% Row 1: edge branch (sets the threshold). Row 2: main path. Row 3: shoreline tracing, right to left.
+\node[inp]  (coast) at (9.9,1.75)  {Reference coastline (ISTAT 2026)};
+\node[eb] (canny) at (6.6,0)    {Canny edges: Gaussian $\sigma{=}1$\,px; hysteresis at 90th/95th gradient percentile};
+\node[eb] (zone)  at (9.9,0)    {Dilate edges by 1\,px; keep edge pixels within 1\,km of the coastline};
+\node[eb] (otsu)  at (13.2,0)   {Otsu threshold $T$ of the NDWI values at the edge pixels};
+\node[inp]  (in)    at (0,-1.9)   {Annual composite: green and NIR bands (S2: B3, B8)};
+\node[main] (ndwi)  at (3.3,-1.9) {NDWI from green $G$ and NIR $N$:\\$(G-N)/(G+N)$,\\clipped to $[-1,1]$};
+\node[main] (water) at (13.2,-1.9) {Water map: water where NDWI\,$>T$};
+\node[main] (topo)  at (13.2,-3.95) {Topology: sea = largest water body, mainland = largest land body};
+\node[main] (cont)  at (9.9,-3.95)  {Contour of the binary map at 0.5 (marching squares); pixels with $<$3 clear views masked};
+\node[main] (filt)  at (6.6,-3.95)  {Clip to the 1\,km zone; drop pieces $<$200\,m long or $>$450\,m from the coastline};
+\node[res]  (shore) at (3.3,-3.95)  {Annual shoreline (vector line) with its threshold $T$};
+\draw[arr] (in) -- (ndwi);
+\draw[arr] (ndwi.north) |- (canny.west);
+\draw[arr] (canny) -- (zone);
+\draw[arr] (coast) -- (zone);
+\draw[arr] (zone) -- (otsu);
+\draw[arr] (otsu) -- node[right, lab]{$T$} (water);
+\draw[arr] (ndwi) -- node[above, lab]{applied to every pixel} (water);
+\draw[arr] (water) -- (topo);
+\draw[arr] (topo) -- (cont);
+\draw[arr] (cont) -- (filt);
+\draw[arr] (filt) -- (shore);
+\begin{scope}[on background layer]
+\node[draw=orange!70, dashed, rounded corners=4pt, inner sep=5pt, fit=(canny)(zone)(otsu),
+      label={[lab, text=orange!60!black, anchor=south west]north west:edge branch}] {};
+\end{scope}
+\end{tikzpicture}
+\caption{Canny--Otsu shoreline extraction, applied identically to every composite. Orange: the edge branch, which estimates one NDWI threshold $T$ per composite from pixels on strong edges near the coast only, so that inland field boundaries cannot bias it. Blue: the main path, which applies $T$ to all pixels, keeps only the mainland--sea boundary (inland lakes and lagoons count as land; islets and detached breakwaters count as sea) and traces it along pixel edges. Grey: inputs; green: output. Landsat composites use their own green and NIR bands at 30\,m.}
+\label{fig:cannyotsu}
+\end{figure}
+
+\subsection{Convolutional-network alternative}
+\label{sec:cnn}
+
+U-Net \citep{ronneberger2015} and DeepLabV3+ \citep{chen2018} were trained as in \citet{khurram2025}, with two changes for a fair comparison: spatially separated validation and one model pooled across all sectors.
+\begin{itemize}
+\item \textit{Labels.} Draft labels come from the 2024 Landsat composites by NDWI--Otsu, with near-infrared reflectance below 0.05 also counted as water. NDWI alone mislabelled about 2,400 dark offshore pixels as land at Bari. Five automatic rules flagged suspect areas (water not connected to the sea, land patches in the sea, NDWI--MNDWI disagreement near the shore, disagreement with the reference coastline, and fewer than three clear views; Supplementary Section~S1), and every flagged area of at least 2\,ha was reviewed visually (402 areas in the seven sectors). All drafts were kept, except one small area at Bari marked as unsure and left out of the scores. The networks therefore learned from threshold-derived labels.
+\item \textit{Architecture.} A ResNet-34 encoder \citep{he2016} is initialised with ImageNet weights and its first convolution adapted to six bands \citep{iakubovskii2019}.
+\item \textit{Tiles and split.} Tiles are $512\times512$ pixels (15.4\,km at 30\,m) with a step of 128 pixels. Each sector's coast is divided into five contiguous groups and the group at one end is held out \citep{roberts2017}. Training tiles overlapping validation tiles are discarded, leaving 686 training and 230 validation tiles.
+\item \textit{Training.} Binary cross-entropy, Adam (learning rate $10^{-4}$), batch size 8, up to 20 epochs. The learning rate is halved after 3 epochs without improvement, training stops after 5, and the best weights are kept. Augmentation uses rotation up to $15^\circ$, flips and brightness scaling in $[0.8,1.2]$; one seed (42) was used and no hyperparameter search was made.
+\end{itemize}
+The networks' water maps go through the same topology and contouring as Canny--Otsu, so the two families differ only in the water map. The networks were tested on Landsat only.
+
+\subsection{Independent accuracy assessment}
+\label{sec:accuracy}
+
+Checkpoints were placed at equal spacing along the reference coastline: 100 in the Bari sector and 50 in each of the other five Apulian provinces, 350 in total (Fig.~\ref{fig:area}). At each checkpoint a shore-normal transect of $\pm250$\,m was drawn, its direction taken from the coastline within $\pm150$\,m. A 500\,m chip of the 2019 orthophoto was shown at 0.5\,m per pixel. One analyst clicked where the transect meets the waterline, defined as the visible edge where water meets sand, rock or concrete; on hard coasts this is the seaward edge of rocks, cliffs and breakwaters, and on sandy coast the instantaneous water edge, including the swash. The page showed only the photo and the transect, never a satellite shoreline, so the clicks are blind to the methods.
+
+Each candidate water map of 2018 (Canny--Otsu, NDWI--Otsu, U-Net, DeepLabV3+) was sampled every metre along each checkpoint transect. The land--water crossing nearest the click gives the error, positive when the map shoreline lies seaward of the photo waterline. This is the same along-transect measure that DSAS uses. The Sentinel-2 shorelines of 2019 (the photo year) and 2018 were scored in the same way at all 350 checkpoints, on the extracted shoreline lines; on the 2018 Landsat shoreline, line-based and map-based scores agreed within 15\,m at 90\% of checkpoints (median difference 2.3\,m). Landsat composites exist only for the series years, so the Landsat test uses 2018.
+
+We report the mean signed error (bias), the mean (MAE) and median absolute error, and the share of checkpoints within 30\,m (one Landsat pixel), overall and by coast type. Two methods are compared by the paired difference in absolute error at the same checkpoints. Its 95\% confidence interval comes from a percentile bootstrap \citep{efron1993} with 10,000 resamples of checkpoints (seed 20261201). Pairing removes most of the between-checkpoint variance on rocky and artificial coast. Before the test we fixed a decision rule: the network would be used on sandy coast only if its sandy-coast error were significantly lower than that of Canny--Otsu, with the confidence interval of the paired difference excluding zero.
+
+\subsection{Transects and shoreline positions}
+\label{sec:transects}
+
+An offshore baseline is built for each sector. The reference coastline and all shorelines are buffered by 1\,km and the seaward edge of the union is taken, excluding any part within 500\,m of land. Where port breakwaters or islets bring land closer, the baseline is cut, and every piece of at least 2\,km is kept as a separate segment. Transects start on the baseline every 100\,m and are 3\,km long, normal to the baseline chord over a 1\,km window. The position of a shoreline on a transect is the negative of its distance from the baseline at the seaward crossing, so that, as in DSAS, an increase in position means seaward movement. Three rules keep artefacts out of the statistics:
+\begin{itemize}
+\item \textit{Structure flag.} A transect is flagged if any shoreline crosses it more than once, which marks ports, groynes, breakwater shadows, river mouths and lagoon inlets. Flagged transects are excluded and mapped separately. In the Sentinel-2 series they are 17.9\% of all transects (131\,km; 13--27\% by sector, 25\% in Ionian Basilicata), so the most dynamic stretches at river mouths are under-represented.
+\item \textit{Position outliers.} Positions more than 300\,m from the transect median are discarded.
+\item \textit{Minimum record.} A transect needs at least three valid positions. In practice every usable Sentinel-2 transect has all nine positions, and 97.8\% of the usable Landsat 5/7 transects have all five.
+\end{itemize}
+
+\subsection{Uncertainty and rate statistics}
+\label{sec:stats}
+
+Each shoreline carries a positional uncertainty that combines georeferencing, pixel and tidal errors \citep{crowell1991,khurram2025}:
+\begin{equation}
+U=\sqrt{E_\mathrm{geo}^2+E_\mathrm{pix}^2+\left(R/\tan\beta\right)^2},
+\label{eq:U}
+\end{equation}
+where $R$ is the spring-tide range and $\tan\beta$ the foreshore slope. $E_\mathrm{geo}$ is 12\,m for Landsat 8/9 and 11\,m for Sentinel-2. For Landsat 5/7 we set it conservatively to 50\,m, well above the 12\,m geometric RMSE that admits a scene to Tier~1. $E_\mathrm{pix}$ is the standard deviation of the signed checkpoint error at Bari: 24.9\,m for the 2018 Landsat shoreline and 12.0\,m for the 2019 Sentinel-2 shoreline. These values exceed the sandy-coast standard deviations of the region (16.9 and 8.8\,m) and are applied to all sectors. The slope $\tan\beta=0.02$ is assumed throughout. Table~\ref{tab:sectors} gives the resulting values. The tidal term uses the full spring range, although a median composite averages over many tidal states, and wave set-up, run-up and surge are not included; $U$ is therefore an order-of-magnitude budget, not a calibrated error (Section~\ref{sec:limits}).
+
+For a transect with positions $d_i$ at times $t_i$ ($i=1,\dots,n$), the linear regression rate (LRR) is the ordinary least-squares slope $b$ of $d_i=a+bt_i$. Its confidence interval is
+\begin{equation}
+\mathrm{LCI}=t_{0.975,\,n-2}\;\sqrt{\frac{\sum_i (d_i-a-bt_i)^2/(n-2)}{\sum_i (t_i-\bar t)^2}}.
+\label{eq:lci}
+\end{equation}
+A transect is classed as eroding when $b<0$ and $|b|>\mathrm{LCI}$, accreting when $b>0$ and $|b|>\mathrm{LCI}$, and otherwise as showing no significant change. A tolerance of $10^{-6}$\,\myr prevents floating-point noise from classing constant series. The classification thus rests on the scatter of the positions themselves, which contains whatever water-level, extraction and georeferencing noise is actually present, and not on $U$. Within a sensor-consistent series $U$ is the same for every date, so the weighted regression rate (WLR, weights $1/U_i^2$) equals the LRR. The WLR, end point rate (EPR), net shoreline movement (NSM) and shoreline change envelope (SCE) are computed as in DSAS \citep{himmelstoss2021} and given by sector in Table~S1. Our open Python implementation reproduced all twelve DSAS~6.2.104 statistics \citep{henderson2026dsas} on the Bari sector to within $10^{-11}$\,m or \myr; unlike DSAS~6.2.104, it also handles transects whose positions are all identical.
+
+\subsection{Sensor-consistent series and sensor offsets}
+\label{sec:series}
+
+Rates are reported within periods covered by a single sensor family: Landsat 5/7, 1990--2009 (five shorelines: 1990, 1993, 1998, 2002, 2009) and Sentinel-2, 2016--2024 (nine shorelines). The full Landsat record, 1990--2024, which crosses the change from TM/ETM+ to OLI, is analysed only to quantify the sensor artefact.
+
+Inter-sensor offsets were measured, not assumed, in two ways:
+\begin{itemize}
+\item \textit{Composite pipeline.} On every usable transect, the Landsat 8/9 positions of 2018 and 2024 were compared with the Sentinel-2 positions of the same years. The TM/ETM+ to OLI step was estimated per transect by fitting $d_i=a+bt_i+c\,\mathbb{1}[\mathrm{OLI}]_i$ to the eight Landsat dates, so that $c$ is the step after allowing for a linear trend; the 2002 Landsat~7 position was likewise compared with the line through the four Landsat~5 dates.
+\item \textit{Per-image extraction.} On the Ionian Basilicata sector, one MNDWI shoreline \citep{xu2006} was extracted per clear scene and compared with Sentinel-2 shorelines of the same month on the same transects.
+\end{itemize}
+
+\subsection{Threshold sensitivity and robust trends}
+\label{sec:robust}
+
+Because the threshold is set once per composite, its year-to-year variation moves the shoreline of a whole sector together. To measure this effect, every series was re-extracted in seven variants, with transects, years and statistics unchanged:
+\begin{enumerate}
+\item the main method;
+\item the same yearly threshold with a seeded topology, in which sea and land bodies of at least 0.5\,km$^2$ must be reached from seeds 300\,m offshore and inland;
+\item the seeded topology with a threshold estimated on each stretch's own coastal zone;
+\item[4--7.] the seeded topology with fixed NDWI thresholds of $-0.10$, $-0.05$, $0$ and $+0.03$, identical in every year.
+\end{enumerate}
+A transect's trend is called \emph{robust} when the main method classes it as significant erosion (accretion) and its LRR keeps the same sign in all seven variants. As stricter alternatives we also report the shares that are significant in at least four, and in all seven, variants. We report each mean rate as the main-method value, the median across the seven variants and their range. Shares of erosion and accretion, and the maps, use robust trends only. Neither adaptive nor fixed thresholds are free of bias: fixed thresholds ignore radiometric differences between years and sensors, and they do not span the lowest yearly thresholds of Ionian Basilicata ($-0.08$ to $-0.16$). The variant range is therefore a sensitivity band, not a confidence interval.
+
+To estimate the error shared by all transects of a sector in a given year, we averaged, for each year, the position anomalies (position minus the transect's mean position) of all usable transects with a complete record, and regressed these yearly sector means on time. The slope equals the sector-mean LRR, but its 95\% confidence interval, with $n-2$ degrees of freedom for $n$ years, includes the yearly common shifts that the per-transect LCI treats as independent; the residual standard deviation measures their size.
+
+\subsection{Coast type and aggregation}
+\label{sec:coasttype}
+
+Each transect is classed as sandy, rocky, artificial or river. The class comes from the nearest segment of the ISPRA 2006 lithology within 150\,m of the transect's shoreline crossing: sand and gravel beaches are sandy, rock is rocky, river banks are river, and ports and defence works are artificial. A spectral rule on the latest Sentinel-2 composite provides an independent check and fills transects that ISPRA does not cover. Under that rule a transect is sandy when at least half of its samples 0--30\,m landward of the shoreline are bright, unvegetated and dry (visible reflectance $>0.10$, NDVI $<0.15$, MNDWI $<0$). Where both exist, ISPRA decides (7,189 of 7,316 transects); the rule fills 127. The two agreed on 60--86\% of transects per sector, mainly because many ISPRA sandy transects are narrow or vegetated beaches that the rule does not call sandy (Table~S2).
+
+Each transect is assigned to the municipality nearest to its shoreline crossings. Results are summarised by municipality (Table~S5), sector, coast type and region. On the maps, each transect colours the coastline between the midpoints to its neighbours, and line width grows with $|\mathrm{LRR}|$. The same lines are exported as KML for inspection in Google Earth.
+
+\subsection{Implementation and reproducibility}
+\label{sec:repro}
+
+The workflow uses Python~3.11 with earthengine-api~1.7, rasterio~1.4, GeoPandas~1.2, Shapely~2.2, scikit-image~0.26 and SciPy~1.17. The networks use PyTorch and segmentation-models-pytorch. Exact environments are pinned in two files. Networks were trained on an Apple M3 Ultra; nothing in the pipeline depends on this hardware. Sixty-nine unit tests cover tiling, segmentation metrics, checkpoint scoring, the DSAS statistics, shoreline extraction, baselines and coast typing. The tables and figures of this paper are produced by scripts from the stored outputs, with the bootstrap seed fixed.
+
+%% ===================================================================================================
+\section{Results}
+\label{sec:results}
+
+\subsection{Shoreline accuracy (RQ1)}
+\label{sec:res_acc}
+
+All four methods placed the 2018 Landsat shoreline seaward of the 2019 photo waterline (Fig.~\ref{fig:accuracy}a, Table~\ref{tab:accuracy}). The bias was smallest on sandy coast ($+11.5$\,m for Canny--Otsu) and close to one pixel on rocky coast ($+33.0$\,m). The bias did not depend on which way the coast faces ($R^2\leq0.07$ at Bari), so it is not an image shift. Likely causes are mixed land--water pixels and foam at the foot of rocks, which lower NDWI.
+
+On sandy coast, Canny--Otsu was the most accurate Landsat method. Its MAE was 16.2\,m, against 21.9\,m for U-Net and 26.3\,m for DeepLabV3+, and 86\% of its checkpoints lay within 30\,m, against 72\% and 59\%. The paired difference in absolute error was $-5.7$\,m against U-Net (95\% CI $-7.9$ to $-3.6$), $-10.2$\,m against DeepLabV3+ ($-13.2$ to $-7.3$) and $-4.2$\,m against NDWI--Otsu ($-5.9$ to $-2.6$) (Fig.~\ref{fig:accuracy}b). On rocky coast Canny--Otsu and U-Net did not differ (paired difference $+0.6$\,m, CI $-3.1$ to $+4.2$), and both beat DeepLabV3+ and NDWI--Otsu. On artificial coast, errors were large and variable for every method (MAE 46--54\,m), and the confidence intervals of the network comparisons include zero. Over all 350 checkpoints Canny--Otsu was more accurate than U-Net by 2.4\,m (CI $-4.5$ to $-0.2$). Under the pre-set rule (Section~\ref{sec:accuracy}) the network was therefore not adopted, and Canny--Otsu is used for all sectors, years and sensors. Using one method everywhere also avoids method switches between neighbouring transects and within a series.
+
+Scored on the NDWI-derived 2018 labels instead (mean IoU within 300\,m of the coast), U-Net reached 0.957--0.975 and DeepLabV3+ 0.931--0.953, against 0.961--0.985 for Canny--Otsu (Table~\ref{tab:miou}). NDWI--Otsu, the method that made the labels, scored highest or joint highest in four of seven sectors, although it was clearly less accurate than Canny--Otsu at the checkpoints. Label agreement and independent waterline error therefore rank the methods differently.
+
+Sentinel-2 reduced the error on every coast type (Table~\ref{tab:accuracy}). Over all 350 checkpoints, the 2019 Sentinel-2 shoreline had an MAE of 6.3\,m on sandy coast (bias $+2.1$\,m, 99\% within 30\,m), 16.4\,m on rocky and 16.5\,m on artificial coast. Its paired difference from the 2018 Landsat shoreline was $-10.4$\,m on sandy coast (CI $-12.4$ to $-8.4$) and $-19.0$\,m overall ($-22.3$ to $-15.9$). By sector the Sentinel-2 MAE ranged from 6.5\,m (BAT) to 20.1\,m (Taranto, bias $+19.7$\,m). The 2018 Sentinel-2 shoreline scored almost the same (sandy MAE 7.6\,m, all 11.9\,m), so the one-year gap between composites and photos changes the scores little.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{fig_accuracy.png}
+\caption{Independent accuracy test: 2018 Landsat water maps against the waterline digitised on 2019 orthophotos at 350 checkpoints. (a) Signed error by coast type (positive = map shoreline seaward of the photo). Boxes show the interquartile range and whiskers the 10th--90th percentiles; the grey band is $\pm$30\,m (one Landsat pixel); points beyond the axis are drawn at its edge. (b) Which method is closer to the photo: at each checkpoint, the absolute error of Canny--Otsu minus that of the other method, averaged by coast type, with 95\% bootstrap confidence intervals (10,000 resamples). Left of zero (green), Canny--Otsu is more accurate. Filled dots: the interval excludes zero (clear difference); open dots: it includes zero (no clear winner).}
+\label{fig:accuracy}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Positional accuracy against the 2019 orthophoto waterline (checkpoints: sandy 139, rocky 151, artificial 60). Bias: mean signed error (positive seaward). $\leq$30\,m: share of checkpoints within one Landsat pixel. Bold: best Landsat value per coast type. The Sentinel-2 row is scored on the shoreline lines (Section~\ref{sec:accuracy}). Median absolute errors and the 2018 Sentinel-2 scores are given in Table~S6.}
+\label{tab:accuracy}
+\footnotesize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Sandy} & \multicolumn{3}{c}{Rocky} & \multicolumn{3}{c}{Artificial} & \multicolumn{3}{c}{All}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}
+Method & Bias & MAE & $\leq$30\,m & Bias & MAE & $\leq$30\,m & Bias & MAE & $\leq$30\,m & Bias & MAE & $\leq$30\,m\\
+ & (m) & (m) & (\%) & (m) & (m) & (\%) & (m) & (m) & (\%) & (m) & (m) & (\%)\\
+\midrule
+\multicolumn{13}{l}{\textit{Landsat 2018}}\\
+Canny--Otsu & \textbf{11.5} & \textbf{16.2} & \textbf{86} & 33.0 & 35.0 & 49 & \textbf{31.8} & \textbf{46.1} & 49 & \textbf{24.2} & \textbf{29.3} & \textbf{64}\\
+NDWI--Otsu & 17.6 & 20.3 & 78 & 39.1 & 40.3 & 44 & 40.2 & 54.1 & 40 & 30.7 & 34.7 & 57\\
+U-Net & 18.5 & 21.9 & 72 & \textbf{30.4} & \textbf{34.4} & \textbf{55} & 36.5 & 48.6 & \textbf{51} & 26.6 & 31.7 & 61\\
+DeepLabV3+ & 24.2 & 26.3 & 59 & 41.0 & 44.7 & 38 & 37.9 & 52.9 & 44 & 33.7 & 38.6 & 47\\
+\midrule
+\multicolumn{13}{l}{\textit{Sentinel-2 2019}}\\
+Canny--Otsu & 2.1 & 6.3 & 99 & 14.9 & 16.4 & 89 & 14.8 & 16.5 & 86 & 9.7 & 12.3 & 92\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Agreement with the NDWI-derived 2018 reference labels (mean IoU, 300\,m coastal strip). The labels were made by NDWI--Otsu, so this test favours threshold methods and was not used to choose the method.}
+\label{tab:miou}
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Method & Foggia & BAT & Bari & Brindisi & Lecce & Taranto & Ion.\ Basilicata\\
+\midrule
+NDWI--Otsu & 0.995 & 0.990 & 0.961 & 0.982 & 0.956 & 0.985 & 0.999\\
+Canny--Otsu & 0.968 & 0.961 & 0.984 & 0.984 & 0.963 & 0.985 & 0.965\\
+U-Net (pooled) & 0.961 & 0.962 & 0.958 & 0.957 & 0.958 & 0.968 & 0.975\\
+DeepLabV3+ (pooled) & 0.942 & 0.947 & 0.933 & 0.931 & 0.931 & 0.943 & 0.953\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Sensor-change artefacts (RQ3)}
+\label{sec:res_sensor}
+
+The full 1990--2024 Landsat record classed 29.8\% of the region's transects as significantly accreting, with a regional mean LRR of $+0.45$\,\myr (Fig.~\ref{fig:sensor}a). Within sensor-consistent series the accreting share was 1.5\% (Landsat 5/7, 1990--2009) and 4.7\% (Sentinel-2, 2016--2024). The excess appears in every sector, including Bari, whose rocky coast showed almost no significant change within either single-sensor series. Mean rates and erosion/accretion shares for all series are given per Apulian province and per Ionian Basilicata municipality in Figs.~S1--S2.
+
+The composite offsets explain this artefact (Table~\ref{tab:offsets}). Estimated jointly with the trend, the TM/ETM+ to OLI step placed the OLI shorelines a median 11.7\,m seaward of the TM/ETM+ ones, positive on 86\% of transects and in every sector, from $+3.9$\,m (BAT) to $+31.2$\,m (Ionian Basilicata). It was as large on rocky coast ($+12.8$\,m) as on sandy coast ($+9.7$\,m), so it is not coastal change. Over the eight Landsat dates a 1\,m step at 2014 produces an LRR of $+0.036$\,\myr; the regional median step therefore produces $+0.43$\,\myr, close to the observed $+0.45$\,\myr. In the same years, Landsat 8/9 composite shorelines lay a median 15\,m seaward of the Sentinel-2 ones (all sectors except Taranto, where the median was 0). The Landsat~7 composite of 2002 lay on the Landsat~5 line in six sectors (median 0\,m) but 7.1\,m landward of it in Ionian Basilicata.
+
+The per-image MNDWI extraction on Ionian Basilicata gave offsets of the opposite sign. Over 3,000--29,000 paired transect-months it placed the Landsat shorelines landward of Sentinel-2 by 16.0\,m (Landsat~8), 15.3\,m (Landsat~9), 7.0\,m (Landsat~7) and 4.6\,m (Landsat~5) (Fig.~\ref{fig:sensor}b). The sign of an inter-sensor offset therefore depends on the water index and on compositing, not only on the sensors. Offsets must be measured with the pipeline that produces the series, and a correction factor taken from another pipeline could double the error rather than remove it. The full 1990--2024 series is not used for conclusions.
+
+\begin{table}[!htbp]
+\centering
+\caption{Sensor offsets in the composite pipeline (NDWI, annual median, Canny--Otsu), in metres; positive values mean that the first sensor's shoreline lies seaward. L8/9$-$S2: median per-transect difference between same-year composites. TM/ETM+$\to$OLI: per-transect step $c$ fitted jointly with a linear trend on the eight Landsat dates, median [interquartile range] and share of transects with $c>0$. L7$-$L5: 2002 Landsat~7 position minus the Landsat~5 line. Many medians are exactly 0 because pixel-edge shorelines often coincide.}
+\label{tab:offsets}
+\footnotesize
+\begin{tabular}{lrrrrr}
+\toprule
+ & \multicolumn{2}{c}{L8/9$-$S2} & \multicolumn{2}{c}{TM/ETM+$\to$OLI step} & L7$-$L5\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Sector & 2018 & 2024 & median [IQR] & $c>0$ (\%) & 2002\\
+\midrule
+Foggia & $+14.6$ & $+15.4$ & $+9.8$ [$0.0$, $+22.8$] & 81 & $0.0$\\
+BAT & $+21.5$ & $+21.2$ & $+3.9$ [$-0.6$, $+16.8$] & 69 & $+2.3$\\
+Bari & $+20.5$ & $+20.1$ & $+8.1$ [$0.0$, $+21.8$] & 89 & $0.0$\\
+Brindisi & $+20.0$ & $+17.4$ & $+9.3$ [$0.0$, $+21.4$] & 90 & $0.0$\\
+Lecce & $+19.7$ & $+15.6$ & $+18.1$ [$+4.1$, $+32.5$] & 91 & $0.0$\\
+Taranto & $0.0$ & $0.0$ & $+6.1$ [$0.0$, $+19.3$] & 85 & $0.0$\\
+Ionian Basilicata & $+14.0$ & $+8.3$ & $+31.2$ [$+12.9$, $+50.7$] & 90 & $-7.1$\\
+\midrule
+Region & $+15.5$ & $+14.7$ & $+11.7$ [$0.0$, $+25.3$] & 86 & $0.0$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_sensor_artefact.png}
+\caption{Sensor-change artefacts. (a) Share of transects classed as significantly accreting (main method, LRR at 95\%) by sector. Bars: the Landsat record of 1990--2024, which crosses the change from TM/ETM+ to OLI; markers: the single-sensor series, which stay far below the cross-sensor bars (the three-date Landsat 8/9 series has one degree of freedom and resolves almost no change). (b) Ionian Basilicata, per-image MNDWI extraction: mean offset of Landsat shorelines from Sentinel-2 shorelines of the same month; negative values are landward; number of paired transect-months in brackets. The composite pipeline gives offsets of the opposite sign (Table~\ref{tab:offsets}).}
+\label{fig:sensor}
+\end{figure}
+
+\subsection{Shoreline change 2016--2024 (RQ2)}
+\label{sec:res_s2}
+
+Of the 5,991 usable transects, 8.2\% (49.3\,km of coast, or 6.3\% of the 776.7\,km studied) show robust significant erosion and 4.4\% (26.4\,km) robust significant accretion (Fig.~\ref{fig:mapS2}, Table~\ref{tab:rates}). The regional mean LRR is $-0.15$\,\myr and the median is 0. Of all transects classed as significant by the main method, 93.0\% of eroding and 94.6\% of accreting ones are robust. Under the stricter rules the robust erosion share falls to 6.7\% (significant in at least four variants) and 5.1\% (significant in all seven), and the accretion share to 3.4\% and 1.7\%. On rocky coast, which cannot change at such rates, 2.2\% of transects eroded and 2.0\% accreted robustly; we take about 2\% as the false-positive background of the method.
+
+The pattern differs sharply between sectors:
+\begin{itemize}
+\item \textit{Ionian Basilicata} is the most erosive sector, with 38.3\% of transects in robust erosion (25.9\% significant in all variants). Its mean rate is also the least certain: $-1.98$\,\myr with the main method, $-0.91$\,\myr as the median across variants, and between $-0.50$ and $-1.98$\,\myr across them.
+\item \textit{BAT and Foggia} combine erosion and accretion. BAT has 11.7\% robust erosion and 7.5\% robust accretion; Foggia has 9.0\% and 7.4\%.
+\item \textit{Lecce} has 9.3\% robust erosion, concentrated on the Adriatic beaches of Salento.
+\item \textit{Taranto} is the only sector with a positive mean ($+0.40$\,\myr; variants $+0.26$ to $+0.40$), with 12.0\% robust accretion, concentrated on the western Gulf of Taranto.
+\item \textit{Bari and Brindisi}, mostly rocky, show almost no significant change (robust erosion 1.8\% and 3.2\%), at the level of the rocky-coast background.
+\end{itemize}
+Leaving out one year at a time (Table~S4), the regional share of significant erosion ranged from 6.7\% to 9.6\% (8.8\% with all years) and the Ionian Basilicata mean from $-1.59$ to $-2.92$\,\myr. Without the 2016 composite, which rests on few clear views, the Taranto mean fell from $+0.40$ to $+0.13$\,\myr, so the size of the Taranto accretion depends partly on that year.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/change_map_sentinel2_robust.png}
+\caption{Shoreline change 2016--2024 from annual Sentinel-2 composites (nine shorelines). Red: robust significant erosion; blue: robust significant accretion (LRR significant at 95\% and of the same sign under all seven threshold variants); line width: rate band. Light grey: no significant or non-robust change. Dark grey: transects excluded at ports, structures and river mouths. Insets: 1, Ionian Basilicata; 2, Gulf of Manfredonia; 3, Lesina--Varano barriers (each with a 5\,km scale bar). Red and blue are used instead of red and green so that the map can be read with colour-vision deficiency.}
+\label{fig:mapS2}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Shoreline change by sector in the two main series. LRR: mean of usable transects with the main method / median of the seven variant means, with the range of the variant means in brackets. Ero./Acc.: share of transects with significant erosion or accretion (main method) and, after the slash, the share that is robust to the threshold variants.}
+\label{tab:rates}
+\scriptsize
+\setlength{\tabcolsep}{1.7pt}
+\begin{tabular}{lrlrrrlrr}
+\toprule
+ & \multicolumn{4}{c}{Landsat 5/7, 1990--2009} & \multicolumn{4}{c}{Sentinel-2, 2016--2024}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Sector & $n$ & LRR (\myr) & Ero.\ (\%) & Acc.\ (\%) & $n$ & LRR (\myr) & Ero.\ (\%) & Acc.\ (\%)\\
+\midrule
+Foggia & 1,530 & $+0.01$/$+0.28$ [$0.00$, $+0.36$] & 2.9/2.9 & 2.4/2.4 & 1,415 & $-0.05$/$-0.07$ [$-0.10$, $-0.03$] & 9.7/9.0 & 7.6/7.4\\
+BAT & 453 & $+0.02$/$+0.14$ [$+0.02$, $+0.33$] & 8.2/8.2 & 7.5/7.5 & 375 & $-0.19$/$-0.19$ [$-0.46$, $-0.06$] & 13.9/11.7 & 8.0/7.5\\
+Bari & 725 & $-0.08$/$+0.15$ [$-0.08$, $+0.38$] & 0.7/0.7 & 0.0/0.0 & 669 & $-0.09$/$-0.17$ [$-0.24$, $-0.06$] & 1.8/1.8 & 0.4/0.3\\
+Brindisi & 689 & $-0.32$/$-0.10$ [$-0.33$, $+0.01$] & 1.5/1.3 & 0.3/0.3 & 626 & $-0.03$/$-0.16$ [$-0.18$, $-0.03$] & 3.2/3.2 & 1.0/1.0\\
+Lecce & 1,834 & $-0.04$/$+0.13$ [$-0.07$, $+0.20$] & 1.3/1.2 & 0.9/0.9 & 1,780 & $-0.23$/$-0.17$ [$-0.23$, $-0.15$] & 9.5/9.3 & 0.9/0.8\\
+Taranto & 883 & $-0.05$/$+0.24$ [$-0.09$, $+0.33$] & 0.7/0.2 & 0.7/0.7 & 836 & $+0.40$/$+0.35$ [$+0.26$, $+0.40$] & 1.7/1.7 & 12.2/12.0\\
+Ion.\ Basilicata & 341 & $-1.32$/$-0.89$ [$-1.32$, $-0.33$] & 24.3/24.0 & 1.8/1.8 & 290 & $-1.98$/$-0.91$ [$-1.98$, $-0.50$] & 43.4/38.3 & 4.8/2.8\\
+\midrule
+Region & 6,455 & $-0.13$/$+0.11$ [$-0.14$, $+0.24$] & 3.2/3.1 & 1.5/1.5 & 5,991 & $-0.15$/$-0.13$ [$-0.15$, $-0.07$] & 8.8/8.2 & 4.7/4.4\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Shoreline change 1990--2009 (RQ2)}
+\label{sec:res_l57}
+
+The Landsat 5/7 series resolves less change: its shoreline uncertainty is 57--60\,m and it has only five dates (three degrees of freedom per transect). Regionally, 3.1\% of transects (20.1\,km) show robust erosion and 1.5\% (10.0\,km) robust accretion (Fig.~\ref{fig:mapL}). Ionian Basilicata again dominates, with a mean of $-1.32$\,\myr (variant median $-0.89$, range $-0.33$ to $-1.32$) and 24.0\% robust erosion. Among municipalities with at least 20 usable transects, the fastest retreat was at Rotondella ($-5.2$\,\myr, 81\% of transects eroding), followed by Policoro and Bernalda (both $-1.9$\,\myr). BAT combined robust erosion (8.2\%) and accretion (7.5\%), mainly at Margherita di Savoia and Barletta on the Gulf of Manfredonia. Elsewhere robust trends were rare.
+
+The series depends strongly on single dates (Table~S4). Leaving out one date at a time, the regional share of significant erosion ranged from 1.2\% to 2.5\% (3.2\% with all dates), and the Ionian Basilicata mean from $-0.46$\,\myr (without 1990) to $-2.29$\,\myr (without 2009). All 309 transects that were significant with all five dates kept the sign of their rate in every leave-one-out fit, but only 16.8\% stayed significant in all five, partly because four dates leave two degrees of freedom. The 1990--2009 results are therefore indicative of where change occurred, not of its rate.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/change_map_landsat_1990_2009_robust.png}
+\caption{Shoreline change 1990--2009 from annual Landsat 5/7 composites (1990, 1993, 1998, 2002, 2009). Symbols as in Fig.~\ref{fig:mapS2}.}
+\label{fig:mapL}
+\end{figure}
+
+\subsection{Sensitivity to the water threshold (RQ3)}
+\label{sec:res_thr}
+
+The yearly Otsu thresholds varied by 0.03--0.08 NDWI units within each sector over 2016--2024 (Fig.~\ref{fig:threshold}a). They were only weakly correlated between sectors (median $r=0.22$), so the variation reflects each sector's own composites rather than a common radiometric signal.
+
+On sandy coast the threshold moves the shoreline. At Ionian Basilicata the main-method median position fell by 14.4\,m in 2021 and 15.3\,m in 2023, the two years with the lowest thresholds ($-0.133$ and $-0.161$), and recovered in between (Fig.~\ref{fig:threshold}b). Across the nine Sentinel-2 years the threshold and the median position were correlated with $r=0.85$, and with $r=0.86$ ($p=0.006$) after removing the linear trend from both; for the five Landsat 5/7 dates $r=0.82$ (0.67 after detrending, not significant). With fixed thresholds, the same coast retreated by 2.5--6.4\,m over 2016--2024 instead of 7.2\,m, and without the dips. The seeded topology reproduced the main method closely, so the effect comes from the threshold, not from the topology rules.
+
+The sector means respond accordingly (Fig.~\ref{fig:threshold}c, Table~\ref{tab:rates}). On Sentinel-2 the variant range is narrow on rocky sectors (Lecce $-0.23$ to $-0.15$\,\myr) and wide on sandy ones (Ionian Basilicata $-0.50$ to $-1.98$; BAT $-0.06$ to $-0.46$). The main method lies at one end of the band in most sectors, so the median across variants is given as a central value. On Landsat 5/7 the fixed thresholds pushed every sector towards accretion ($+0.2$ to $+0.4$\,\myr). This happened even at Bari, whose rocky coast cannot advance at that rate, which shows that fixed thresholds carry their own bias across TM and ETM+ years.
+
+The shared yearly error is large where the threshold matters (Table~\ref{tab:shared}). The yearly sector-mean positions scattered about their trend by 5.3\,m at Ionian Basilicata on Sentinel-2 and 10.0\,m on Landsat 5/7, against 0.8--2.2\,m in the other sectors. Including this scatter, the Ionian Basilicata rate of 2016--2024 is $-1.98\pm1.61$\,\myr (95\% CI), still significant at sector level, whereas that of 1990--2009 ($-1.29\pm2.12$) is not. At Brindisi the Landsat 5/7 mean of $-0.32$\,\myr, with only 1.3\% robust erosion on a mostly rocky coast, is not significant at sector level either ($\pm0.47$): it is a shared shift, not erosion.
+
+The sign of significant trends is much more stable than their size. In every sector, 85--100\% of the significantly eroding Sentinel-2 transects were robust; the lowest shares were in BAT (85\%) and Ionian Basilicata (88\%). For Landsat 5/7 the robust share was 90--100\%, except for six eroding transects at Taranto, of which two were robust.
+
+\begin{table}[!htbp]
+\centering
+\caption{Sector rates with the shared yearly error. Rate: slope of the yearly sector-mean position anomaly (equal to the mean LRR of transects with a complete record) $\pm$ its 95\% confidence interval with $n-2$ degrees of freedom; $s_y$: residual standard deviation of the yearly sector means, i.e.\ the size of the shift shared by all transects in a year. Robust erosion (Sentinel-2): current rule / significant in $\geq$4 of 7 variants / significant in all 7.}
+\label{tab:shared}
+\footnotesize
+\begin{tabular}{lrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Sentinel-2, 2016--2024} & \multicolumn{2}{c}{Landsat 5/7, 1990--2009}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Sector & Rate (\myr) & $s_y$ (m) & Robust ero.\ (\%) & Rate (\myr) & $s_y$ (m)\\
+\midrule
+Foggia & $-0.05\pm0.38$ & 1.2 & 9.0 / 8.6 / 6.8 & $+0.01\pm0.56$ & 2.7\\
+BAT & $-0.19\pm0.68$ & 2.2 & 11.7 / 8.8 / 6.4 & $+0.02\pm0.53$ & 2.5\\
+Bari & $-0.09\pm0.47$ & 1.5 & 1.8 / 0.7 / 0.4 & $-0.13\pm0.30$ & 1.4\\
+Brindisi & $-0.03\pm0.55$ & 1.8 & 3.2 / 2.6 / 1.9 & $-0.32\pm0.47$ & 2.2\\
+Lecce & $-0.23\pm0.23$ & 0.8 & 9.3 / 6.4 / 4.7 & $-0.04\pm0.45$ & 2.1\\
+Taranto & $+0.40\pm0.48$ & 1.6 & 1.7 / 1.3 / 1.2 & $-0.05\pm0.32$ & 1.5\\
+Ionian Basilicata & $-1.98\pm1.61$ & 5.3 & 38.3 / 34.8 / 25.9 & $-1.29\pm2.12$ & 10.0\\
+\midrule
+Region & $-0.15\pm0.23$ & 0.8 & 8.2 / 6.7 / 5.1 & $-0.13\pm0.38$ & 1.8\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_threshold.png}
+\caption{Sensitivity to the water threshold. (a) Yearly Otsu NDWI thresholds of the Sentinel-2 composites by sector; Ionian Basilicata in bold black. (b) Ionian Basilicata: median shoreline position relative to 2016 under the main method (black), the two seeded-topology variants (grey) and the four fixed thresholds (blue). Grey bands mark 2021 and 2023, the years of the two lowest Ionian Basilicata thresholds in (a): the main-method shoreline dips in exactly those years, while the fixed-threshold shorelines do not. (c) Sector mean LRR under the main method (squares: Landsat 5/7 1990--2009; circles: Sentinel-2 2016--2024) and the range of the sector mean across the seven threshold variants (capped bars). Shaded columns separate the sectors.}
+\label{fig:threshold}
+\end{figure}
+
+\subsection{Hotspots and coast type (RQ2)}
+\label{sec:res_hot}
+
+Figure~\ref{fig:hotspots}a ranks the municipalities with the largest Sentinel-2 rates or robust shares by their main-method mean. Ranked by both rate and robustness, the strongest erosion is at Bernalda ($-3.20$\,\myr, variants $-1.75$ to $-3.20$, 69\% robust erosion), Scanzano Jonico ($-1.97$; $-0.75$ to $-1.97$) and Policoro ($-1.36$; $-0.52$ to $-1.36$) in Ionian Basilicata, followed by Serracapriola at the Fortore mouth ($-1.47$; $-1.52$ to $-1.43$, 45\% robust erosion) and by Vernole and Ugento in Salento ($-0.79$ and $-0.72$). Pisticci has the second most negative main-method mean ($-2.65$\,\myr) but is the least certain case: its mean ranges from $-2.65$ to $+1.46$\,\myr across variants, and only 17\% of its transects erode robustly against 38\% under the main method. Rotondella, the fastest-retreating municipality of 1990--2009, has only 17 usable Sentinel-2 transects (most of its coast is flagged at the Sinni mouth) and is therefore not ranked.
+
+Serracapriola, Bernalda and Policoro were also among the fastest-eroding municipalities in 1990--2009, so they eroded in both observed windows. On the western Gulf of Taranto, Palagiano, Castellaneta, Massafra and Ginosa advanced at $+0.5$ to $+1.3$\,\myr. That accretion is robust (22--46\% of transects) and positive in every variant, although its size is uncertain by a factor of two to three.
+
+Coast type separates the regional signal (Fig.~\ref{fig:hotspots}b). Sandy transects held 79\% of all robustly eroding transects in 2016--2024 and 86\% in 1990--2009. On sandy coast 14.4\% of transects eroded robustly in 2016--2024, seven times the rocky-coast background of 2.2\%. The rocky coast's median rate was zero in both periods, and its 10th--90th percentile range ($\pm0.5$\,\myr on Sentinel-2) is comparable with the rate uncertainty.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_hotspots.png}
+\caption{(a) Municipalities with $\geq$20 usable transects and a Sentinel-2 mean LRR of at least 0.35\,\myr in magnitude, or a robust erosion or accretion share of at least 15\%, ordered by mean rate. Dot: main-method mean, coloured by sector; bar: range of the mean across the seven threshold variants; usable transects in brackets. The two columns on the right give the share of each municipality's transects in robust erosion (red) and robust accretion (blue); the dashed line separates net-accreting from net-eroding municipalities. (b) Distribution of transect LRR by coast type in the two main series (box: interquartile range; whiskers: 10th--90th percentiles). The numbers above and below the boxes give the share of transects in robust accretion (top) and robust erosion (bottom), in the colour of their series (brown: Landsat 5/7; teal: Sentinel-2). Usable transects, Landsat 5/7 / Sentinel-2: sandy 2,790/2,696; rocky 2,968/2,847; artificial 593/357.}
+\label{fig:hotspots}
+\end{figure}
+
+%% ===================================================================================================
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Why thresholding beat the networks here}
+
+The result contrasts with \citet{khurram2025}, who found U-Net more precise than thresholding at the boundary. Three factors probably explain the difference in our setting.
+
+First, the reference matters. Against NDWI-derived labels all methods score $\geq$0.93 mean IoU, and the method that made the labels often scores best (Table~\ref{tab:miou}). Only an independent waterline reveals the systematic seaward bias of every method and how it differs between sandy and rocky coast. This is the more general finding: label agreement is a misleading criterion for choosing a shoreline method.
+
+Second, a network trained on labels made by thresholding can at best learn the threshold plus its corrections. In our case the review kept almost every draft, so the networks learned a smoothed version of NDWI--Otsu, with a loss that rewards area rather than boundary position. On the 2018 test at Bari they missed breakwaters 1--2 pixels wide and classed bright shallow water in sandy bays as land.
+
+Third, the comparison is stratified. On rocky coast U-Net equalled Canny--Otsu. Its disadvantage is on sandy coast, where most change happens and where a few metres matter for rates.
+
+The comparison therefore applies to networks trained on threshold-derived labels, with one seed and a standard loss. About four in five checkpoints lie in coast stretches whose 2024 tiles were used for training, which, if anything, favours the networks. Networks may still help where the spectral contrast at the waterline is weak, as on turbid or foam-covered coasts, or with labels digitised from independent high-resolution imagery. The test design used here offers a way to decide this case by case.
+
+\subsection{Artefacts that look like coastal change}
+
+The two artefacts we quantified would each change engineering conclusions if left in.
+
+\textit{Sensor offsets.} In the composite pipeline OLI shorelines lay a median 11.7\,m seaward of TM/ETM+ ones, on rocky as on sandy coast, which alone produces $+0.43$\,\myr over the eight Landsat dates and multiplied the accreting share about twenty-fold. The same sensors gave offsets of the opposite sign in a per-image MNDWI extraction. Several mechanisms may contribute: the narrower OLI near-infrared band and the radiometric differences between sensors \citep{roy2016}, which act differently on NDWI and MNDWI \citep{fisher2016}, and the larger number and different season of clear OLI views entering each median. We could not separate them. A single correction factor, or one transferred from another pipeline, would therefore not remove the offsets. Sensor-consistent series, or offsets estimated per sector from overlapping years with the production pipeline, are needed.
+
+\textit{Shared threshold errors.} The yearly threshold acts on all transects of a sector at once. The per-transect LCI (Eq.~\ref{eq:lci}) treats the positions of one transect as independent, so it cannot see this common error, and spatially coherent trends appear more certain than they are. Regressing the yearly sector means makes the shared error visible: at Ionian Basilicata it amounts to 5.3\,m per year on Sentinel-2 and widens the sector confidence interval to $\pm1.6$\,\myr.
+
+Our robustness rule addresses the second artefact without discarding the adaptive threshold, which remains the best-performing method at the checkpoints. The rule keeps the sign of change, which was stable for about 93\% of significant transects, and reports the size as a band. For engineering use this distinction matters:
+\begin{itemize}
+\item Where erosion occurs is consistent across extraction settings.
+\item How fast it occurs is known only to within the band, which on Ionian Basilicata spans a factor of four.
+\end{itemize}
+Within that band the evidence favours the lower-middle part at Ionian Basilicata. The main method's rate is steepened by the two low-threshold years 2021 and 2023, the second of which lies near the end of the series; the median across variants ($-0.91$\,\myr) is close to the independent estimate discussed below. A model of the shared yearly error, for example a random effect per date estimated from stable rocky reference transects, would turn the band into a single estimate with a confidence interval \citep{genz2007}.
+
+\subsection{Coastal interpretation}
+
+The robust erosion is concentrated on sandy coast fed by rivers whose sediment supply has been reduced: the Ionian Basilicata deltas, whose rivers are regulated by large reservoirs such as Monte Cotugno on the Sinni and Pertusillo on the Agri, and the Fortore mouth, downstream of the Occhito reservoir (Fig.~\ref{fig:area}). An independent multi-mission analysis found an average retreat of about 47\,m along the Ionian Basilicata coast over 1984--2025 and retreats above 400\,m at the Agri and Sinni mouths \citep{colonna2026}, roughly 1.1\,\myr. Our variant bands, $-0.33$ to $-1.32$\,\myr (1990--2009) and $-0.50$ to $-1.98$\,\myr (2016--2024), contain this value, and our variant medians ($-0.89$ and $-0.91$\,\myr) are close to it. The main-method means are 20--80\% faster than that estimate.
+
+The persistence of erosion at Bernalda, Policoro and Serracapriola in both observed windows identifies them as priority sites. By contrast, the robust accretion of the western Gulf of Taranto lies just north-east of the eroding Basilicata deltas. That juxtaposition is consistent with alongshore redistribution of sediment within the gulf, but it needs confirmation from wave climate and longshore transport analysis, and from an inventory of defence works and nourishments, which are beyond the scope of this study.
+
+The near-absence of robust change on the rocky coasts of Bari, Brindisi and Adriatic Lecce shows that these coasts are stable at the resolution of the method, not that they are unchanged. Cliff retreat of a few decimetres per year lies below the detection limit.
+
+\subsection{Limitations}
+\label{sec:limits}
+
+\begin{enumerate}
+\item[(i)] \textit{Water level.} The tidal term of Eq.~(\ref{eq:U}) uses the full spring range and an assumed foreshore slope of 0.02, and it ignores wave set-up, run-up and surge, which in these microtidal seas can exceed the astronomical tide. Water levels at the acquisition times of the clear scenes, satellite-derived beach slopes \citep{vos2020slopes} and an empirical run-up term \citep{stockdon2006} would make $U$ a calibrated error. The classification itself does not use $U$.
+\item[(ii)] \textit{Validation.} One analyst digitised the waterline; a second analyst on a subset would quantify digitising error. The water level at flight time was not available for the 2019 photos. Ionian Basilicata has no checkpoints, and the Landsat 5/7 shorelines, on which the 1990--2009 results rest, are not validated against independent evidence.
+\item[(iii)] \textit{Networks.} They were trained on threshold-derived labels with one seed and binary cross-entropy, tested on Landsat only, and the checkpoint scores were not split into held-out and training zones.
+\item[(iv)] \textit{Temporal sampling.} The Landsat dates replicate \citet{khurram2025}; annual Landsat composites would increase the power of the 1990--2009 series, which depends strongly on single dates. The 2016 Sentinel-2 composites rest on few clear views, and the Taranto accretion rate depends partly on them.
+\item[(v)] \textit{Contouring.} The shoreline follows pixel edges. Contouring the NDWI field at the threshold, as CoastSat and DEA Coastlines do \citep{vos2019coastsat,bishoptaylor2021}, would give sub-pixel lines and probably smaller pixel errors.
+\item[(vi)] \textit{Coast type.} The ISPRA lithology describes the coast of 2006, so stretches armoured or nourished since then may carry an outdated class.
+\item[(vii)] \textit{Statistics.} The LCI assumes independent residuals; the robustness rule and the sector-level regression expose the most important violation, the shared yearly error, but do not model it per transect.
+\item[(viii)] \textit{Processes.} No wave, sediment-budget or intervention data were analysed, so the hotspots are mapped, not explained.
+\end{enumerate}
+
+%% ===================================================================================================
+\section{Conclusions}
+\label{sec:conclusions}
+
+We assessed shoreline change along 777\,km of the Apulian and Ionian Basilicata coasts with open imagery and open code, and quantified how much of an apparent rate can come from the imagery rather than the coast.
+\begin{enumerate}
+\item Against 350 blind orthophoto waterline points, an edge-guided Otsu threshold on NDWI was more accurate than U-Net and DeepLabV3+ networks trained on NDWI-derived labels on sandy coast (Landsat MAE 16.2 vs 21.9 and 26.3\,m) and equal to U-Net on rocky coast. Agreement with image-derived labels did not reveal this. Sentinel-2 composites reduced the sandy-coast error to 6.3\,m and the overall error from 29.3 to 12.3\,m.
+\item A Landsat record that crosses the TM/ETM+ to OLI change produced significant accretion on 29.8\% of transects, against 1.5\% (Landsat 5/7) and 4.7\% (Sentinel-2) within sensor-consistent series, because composite OLI shorelines lie about 12\,m seaward of TM/ETM+ ones. The sign of such offsets depends on the extraction pipeline, so rates must be computed within one sensor family or after offset correction with the production pipeline.
+\item Year-to-year changes of an adaptive threshold shift whole sectors and are invisible to the per-transect confidence interval. The sign of significant trends was robust for about 93\% of transects; their size varied by up to a factor of four on sandy coast.
+\item Robust erosion affected 8.2\% of usable transects (49\,km) in 2016--2024, against a background of about 2\% on rocky coast, mostly on sandy beaches: Ionian Basilicata ($-0.5$ to $-2.0$\,\myr, median across variants $-0.9$\,\myr), the Fortore mouth and the Salento Adriatic beaches. Bernalda, Policoro and Serracapriola eroded in both observed windows. The western Gulf of Taranto accreted.
+\end{enumerate}
+For engineering use we recommend that satellite shoreline-change studies (a)~report rates within sensor-consistent series, (b)~validate shorelines against independent evidence, stratified by coast type, and (c)~report the sign of change only where it is robust to the extraction settings, and its size as a sensitivity band with a central value.
+
+{\small
+\section*{Data and code availability}
+Code (including the Google Earth Engine scripts and the open Python DSAS implementation), configuration files, the checkpoint clicks, shorelines, transect tables and the KML change maps are available to the editor and reviewers on request and will be deposited in a public repository with a DOI on acceptance. Imagery is not redistributed and can be retrieved from the product identifiers in Table~\ref{tab:data}.
+
+\section*{CRediT authorship contribution statement}
+\textbf{Faiza Hasin:} Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Validation, Visualization, Writing -- original draft. \textbf{Michele Mossa:} Conceptualization, Methodology, Supervision, Project administration, Funding acquisition, Writing -- review \& editing. \textbf{Mario Alessandro Bochicchio:} Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Validation, Visualization, Supervision, Writing -- review \& editing. \textbf{Francesco Nirchio:} Resources, Methodology, Data curation, Validation, Visualization, Writing -- review \& editing.
+
+\section*{Declaration of competing interest}
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Acknowledgements}
+This research is supported by the research project ``CIPEMOSS'' (CUP: D34H12000070002), coordinated by Prof.\ Michele Mossa. F.H.\ acknowledges the financial support of a post-lauream research fellowship (Borsa di ricerca post-lauream n.~131/2026) awarded by the Department of Civil, Environmental, Land, Building Engineering and Chemistry (DICATECh), Politecnico di Bari, Italy. Landsat data are courtesy of the U.S. Geological Survey; Sentinel-2 data are from the Copernicus programme of the European Union; tidal constituents are from ISPRA; orthophotos are from AGEA and Regione Puglia; administrative boundaries are from ISTAT; rivers, reservoirs and dams are \copyright{} OpenStreetMap contributors, available under the Open Database Licence.
+}
+
+\bibliographystyle{elsarticle-harv}
+{\small
+\setlength{\bibsep}{1.5pt plus 0.5pt}
+\bibliography{references}}
+
+\end{document}

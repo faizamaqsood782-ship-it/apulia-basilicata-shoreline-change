@@ -1,0 +1,1401 @@
+checkpoint,municipality,method,photo_along_m,map_along_m,error_m,crossings_on_transect,coast_type,sector,group,key
+cp_001,Molfetta,NDWI-Otsu,3.62,29.5,25.88,1,rocky,bari,rocky,bari:cp_001
+cp_001,Molfetta,Canny-Otsu,3.62,29.5,25.88,1,rocky,bari,rocky,bari:cp_001
+cp_001,Molfetta,U-Net,3.62,29.5,25.88,1,rocky,bari,rocky,bari:cp_001
+cp_001,Molfetta,DeepLabV3+,3.62,45.5,41.88,1,rocky,bari,rocky,bari:cp_001
+cp_002,Molfetta,NDWI-Otsu,67.65,93.5,25.849999999999994,1,sandy,bari,sandy,bari:cp_002
+cp_002,Molfetta,Canny-Otsu,67.65,93.5,25.849999999999994,1,sandy,bari,sandy,bari:cp_002
+cp_002,Molfetta,U-Net,67.65,93.5,25.849999999999994,1,sandy,bari,sandy,bari:cp_002
+cp_002,Molfetta,DeepLabV3+,67.65,93.5,25.849999999999994,1,sandy,bari,sandy,bari:cp_002
+cp_003,Molfetta,NDWI-Otsu,-26.77,2.5,29.27,1,sandy,bari,sandy,bari:cp_003
+cp_003,Molfetta,Canny-Otsu,-26.77,2.5,29.27,1,sandy,bari,sandy,bari:cp_003
+cp_003,Molfetta,U-Net,-26.77,2.5,29.27,1,sandy,bari,sandy,bari:cp_003
+cp_003,Molfetta,DeepLabV3+,-26.77,8.5,35.269999999999996,1,sandy,bari,sandy,bari:cp_003
+cp_004,Molfetta,NDWI-Otsu,-82.14,-52.5,29.64,1,sandy,bari,sandy,bari:cp_004
+cp_004,Molfetta,Canny-Otsu,-82.14,-52.5,29.64,1,sandy,bari,sandy,bari:cp_004
+cp_004,Molfetta,U-Net,-82.14,-107.5,-25.36,1,sandy,bari,sandy,bari:cp_004
+cp_004,Molfetta,DeepLabV3+,-82.14,-107.5,-25.36,1,sandy,bari,sandy,bari:cp_004
+cp_005,Molfetta,NDWI-Otsu,14.76,41.5,26.740000000000002,7,artificial,bari,artificial,bari:cp_005
+cp_005,Molfetta,Canny-Otsu,14.76,6.5,-8.26,5,artificial,bari,artificial,bari:cp_005
+cp_005,Molfetta,U-Net,14.76,41.5,26.740000000000002,5,artificial,bari,artificial,bari:cp_005
+cp_005,Molfetta,DeepLabV3+,14.76,180.5,165.74,4,artificial,bari,artificial,bari:cp_005
+cp_006,Molfetta,NDWI-Otsu,27.89,127.5,99.61,4,artificial,bari,artificial,bari:cp_006
+cp_006,Molfetta,Canny-Otsu,27.89,127.5,99.61,4,artificial,bari,artificial,bari:cp_006
+cp_006,Molfetta,U-Net,27.89,222.5,194.61,2,artificial,bari,artificial,bari:cp_006
+cp_006,Molfetta,DeepLabV3+,27.89,32.5,4.609999999999999,1,artificial,bari,artificial,bari:cp_006
+cp_007,Molfetta,NDWI-Otsu,142.39,173.5,31.110000000000014,3,artificial,bari,artificial,bari:cp_007
+cp_007,Molfetta,Canny-Otsu,142.39,173.5,31.110000000000014,3,artificial,bari,artificial,bari:cp_007
+cp_007,Molfetta,U-Net,142.39,173.5,31.110000000000014,1,artificial,bari,artificial,bari:cp_007
+cp_007,Molfetta,DeepLabV3+,142.39,173.5,31.110000000000014,1,artificial,bari,artificial,bari:cp_007
+cp_008,Molfetta,NDWI-Otsu,-4.82,27.5,32.32,1,sandy,bari,sandy,bari:cp_008
+cp_008,Molfetta,Canny-Otsu,-4.82,27.5,32.32,1,sandy,bari,sandy,bari:cp_008
+cp_008,Molfetta,U-Net,-4.82,16.5,21.32,1,sandy,bari,sandy,bari:cp_008
+cp_008,Molfetta,DeepLabV3+,-4.82,27.5,32.32,1,sandy,bari,sandy,bari:cp_008
+cp_009,Molfetta,NDWI-Otsu,13.08,54.5,41.42,1,rocky,bari,rocky,bari:cp_009
+cp_009,Molfetta,Canny-Otsu,13.08,54.5,41.42,1,rocky,bari,rocky,bari:cp_009
+cp_009,Molfetta,U-Net,13.08,54.5,41.42,1,rocky,bari,rocky,bari:cp_009
+cp_009,Molfetta,DeepLabV3+,13.08,54.5,41.42,1,rocky,bari,rocky,bari:cp_009
+cp_010,Molfetta,NDWI-Otsu,68.52,96.5,27.980000000000004,1,rocky,bari,rocky,bari:cp_010
+cp_010,Molfetta,Canny-Otsu,68.52,96.5,27.980000000000004,1,rocky,bari,rocky,bari:cp_010
+cp_010,Molfetta,U-Net,68.52,96.5,27.980000000000004,1,rocky,bari,rocky,bari:cp_010
+cp_010,Molfetta,DeepLabV3+,68.52,96.5,27.980000000000004,1,rocky,bari,rocky,bari:cp_010
+cp_011,Molfetta,NDWI-Otsu,1.65,21.5,19.85,1,rocky,bari,rocky,bari:cp_011
+cp_011,Molfetta,Canny-Otsu,1.65,21.5,19.85,1,rocky,bari,rocky,bari:cp_011
+cp_011,Molfetta,U-Net,1.65,21.5,19.85,1,rocky,bari,rocky,bari:cp_011
+cp_011,Molfetta,DeepLabV3+,1.65,21.5,19.85,1,rocky,bari,rocky,bari:cp_011
+cp_012,Giovinazzo,NDWI-Otsu,-7.35,34.5,41.85,1,rocky,bari,rocky,bari:cp_012
+cp_012,Giovinazzo,Canny-Otsu,-7.35,34.5,41.85,1,rocky,bari,rocky,bari:cp_012
+cp_012,Giovinazzo,U-Net,-7.35,34.5,41.85,1,rocky,bari,rocky,bari:cp_012
+cp_012,Giovinazzo,DeepLabV3+,-7.35,34.5,41.85,1,rocky,bari,rocky,bari:cp_012
+cp_013,Giovinazzo,NDWI-Otsu,-84.41,-55.5,28.909999999999997,1,rocky,bari,rocky,bari:cp_013
+cp_013,Giovinazzo,Canny-Otsu,-84.41,-59.5,24.909999999999997,1,rocky,bari,rocky,bari:cp_013
+cp_013,Giovinazzo,U-Net,-84.41,-29.5,54.91,1,rocky,bari,rocky,bari:cp_013
+cp_013,Giovinazzo,DeepLabV3+,-84.41,0.5,84.91,1,rocky,bari,rocky,bari:cp_013
+cp_014,Giovinazzo,NDWI-Otsu,-21.85,15.5,37.35,1,rocky,bari,rocky,bari:cp_014
+cp_014,Giovinazzo,Canny-Otsu,-21.85,15.5,37.35,1,rocky,bari,rocky,bari:cp_014
+cp_014,Giovinazzo,U-Net,-21.85,15.5,37.35,1,rocky,bari,rocky,bari:cp_014
+cp_014,Giovinazzo,DeepLabV3+,-21.85,15.5,37.35,1,rocky,bari,rocky,bari:cp_014
+cp_015,Giovinazzo,NDWI-Otsu,-14.72,3.5,18.22,3,sandy,bari,sandy,bari:cp_015
+cp_015,Giovinazzo,Canny-Otsu,-14.72,3.5,18.22,1,sandy,bari,sandy,bari:cp_015
+cp_015,Giovinazzo,U-Net,-14.72,3.5,18.22,1,sandy,bari,sandy,bari:cp_015
+cp_015,Giovinazzo,DeepLabV3+,-14.72,32.5,47.22,1,sandy,bari,sandy,bari:cp_015
+cp_016,Giovinazzo,NDWI-Otsu,46.15,83.5,37.35,1,sandy,bari,sandy,bari:cp_016
+cp_016,Giovinazzo,Canny-Otsu,46.15,83.5,37.35,1,sandy,bari,sandy,bari:cp_016
+cp_016,Giovinazzo,U-Net,46.15,83.5,37.35,1,sandy,bari,sandy,bari:cp_016
+cp_016,Giovinazzo,DeepLabV3+,46.15,83.5,37.35,1,sandy,bari,sandy,bari:cp_016
+cp_017,Giovinazzo,NDWI-Otsu,-68.87,-5.5,63.370000000000005,1,rocky,bari,rocky,bari:cp_017
+cp_017,Giovinazzo,Canny-Otsu,-68.87,-37.5,31.370000000000005,3,rocky,bari,rocky,bari:cp_017
+cp_017,Giovinazzo,U-Net,-68.87,-5.5,63.370000000000005,1,rocky,bari,rocky,bari:cp_017
+cp_017,Giovinazzo,DeepLabV3+,-68.87,-37.5,31.370000000000005,1,rocky,bari,rocky,bari:cp_017
+cp_018,Giovinazzo,NDWI-Otsu,-29.16,2.5,31.66,1,artificial,bari,artificial,bari:cp_018
+cp_018,Giovinazzo,Canny-Otsu,-29.16,2.5,31.66,1,artificial,bari,artificial,bari:cp_018
+cp_018,Giovinazzo,U-Net,-29.16,2.5,31.66,1,artificial,bari,artificial,bari:cp_018
+cp_018,Giovinazzo,DeepLabV3+,-29.16,2.5,31.66,1,artificial,bari,artificial,bari:cp_018
+cp_019,Giovinazzo,NDWI-Otsu,-65.8,-23.5,42.3,1,rocky,bari,rocky,bari:cp_019
+cp_019,Giovinazzo,Canny-Otsu,-65.8,-23.5,42.3,1,rocky,bari,rocky,bari:cp_019
+cp_019,Giovinazzo,U-Net,-65.8,-13.5,52.3,1,rocky,bari,rocky,bari:cp_019
+cp_019,Giovinazzo,DeepLabV3+,-65.8,-13.5,52.3,1,rocky,bari,rocky,bari:cp_019
+cp_020,Giovinazzo,NDWI-Otsu,-0.76,57.5,58.26,1,rocky,bari,rocky,bari:cp_020
+cp_020,Giovinazzo,Canny-Otsu,-0.76,54.5,55.26,1,rocky,bari,rocky,bari:cp_020
+cp_020,Giovinazzo,U-Net,-0.76,26.5,27.26,1,rocky,bari,rocky,bari:cp_020
+cp_020,Giovinazzo,DeepLabV3+,-0.76,26.5,27.26,1,rocky,bari,rocky,bari:cp_020
+cp_021,Bari,NDWI-Otsu,-18.21,39.5,57.71,1,rocky,bari,rocky,bari:cp_021
+cp_021,Bari,Canny-Otsu,-18.21,39.5,57.71,1,rocky,bari,rocky,bari:cp_021
+cp_021,Bari,U-Net,-18.21,39.5,57.71,1,rocky,bari,rocky,bari:cp_021
+cp_021,Bari,DeepLabV3+,-18.21,9.5,27.71,1,rocky,bari,rocky,bari:cp_021
+cp_022,Bari,NDWI-Otsu,-27.99,94.5,122.49,2,artificial,bari,artificial,bari:cp_022
+cp_022,Bari,Canny-Otsu,-27.99,-48.5,-20.51,3,artificial,bari,artificial,bari:cp_022
+cp_022,Bari,U-Net,-27.99,48.5,76.49,1,artificial,bari,artificial,bari:cp_022
+cp_022,Bari,DeepLabV3+,-27.99,15.5,43.489999999999995,1,artificial,bari,artificial,bari:cp_022
+cp_023,Bari,NDWI-Otsu,85.31,130.5,45.19,3,rocky,bari,rocky,bari:cp_023
+cp_023,Bari,Canny-Otsu,85.31,130.5,45.19,1,rocky,bari,rocky,bari:cp_023
+cp_023,Bari,U-Net,85.31,130.5,45.19,1,rocky,bari,rocky,bari:cp_023
+cp_023,Bari,DeepLabV3+,85.31,130.5,45.19,1,rocky,bari,rocky,bari:cp_023
+cp_024,Bari,NDWI-Otsu,-7.37,45.5,52.87,3,artificial,bari,artificial,bari:cp_024
+cp_024,Bari,Canny-Otsu,-7.37,15.5,22.87,3,artificial,bari,artificial,bari:cp_024
+cp_024,Bari,U-Net,-7.37,45.5,52.87,1,artificial,bari,artificial,bari:cp_024
+cp_024,Bari,DeepLabV3+,-7.37,45.5,52.87,1,artificial,bari,artificial,bari:cp_024
+cp_025,Bari,NDWI-Otsu,17.28,39.5,22.22,1,rocky,bari,rocky,bari:cp_025
+cp_025,Bari,Canny-Otsu,17.28,39.5,22.22,1,rocky,bari,rocky,bari:cp_025
+cp_025,Bari,U-Net,17.28,35.5,18.22,1,rocky,bari,rocky,bari:cp_025
+cp_025,Bari,DeepLabV3+,17.28,35.5,18.22,1,rocky,bari,rocky,bari:cp_025
+cp_026,Bari,NDWI-Otsu,21.16,47.5,26.34,3,rocky,bari,rocky,bari:cp_026
+cp_026,Bari,Canny-Otsu,21.16,47.5,26.34,1,rocky,bari,rocky,bari:cp_026
+cp_026,Bari,U-Net,21.16,47.5,26.34,1,rocky,bari,rocky,bari:cp_026
+cp_026,Bari,DeepLabV3+,21.16,47.5,26.34,1,rocky,bari,rocky,bari:cp_026
+cp_027,Bari,NDWI-Otsu,5.63,47.5,41.87,5,rocky,bari,rocky,bari:cp_027
+cp_027,Bari,Canny-Otsu,5.63,47.5,41.87,1,rocky,bari,rocky,bari:cp_027
+cp_027,Bari,U-Net,5.63,47.5,41.87,1,rocky,bari,rocky,bari:cp_027
+cp_027,Bari,DeepLabV3+,5.63,23.5,17.87,1,rocky,bari,rocky,bari:cp_027
+cp_028,Bari,NDWI-Otsu,-0.53,43.5,44.03,1,rocky,bari,rocky,bari:cp_028
+cp_028,Bari,Canny-Otsu,-0.53,43.5,44.03,1,rocky,bari,rocky,bari:cp_028
+cp_028,Bari,U-Net,-0.53,43.5,44.03,1,rocky,bari,rocky,bari:cp_028
+cp_028,Bari,DeepLabV3+,-0.53,9.5,10.03,1,rocky,bari,rocky,bari:cp_028
+cp_029,Bari,NDWI-Otsu,27.4,108.5,81.1,1,artificial,bari,artificial,bari:cp_029
+cp_029,Bari,Canny-Otsu,27.4,108.5,81.1,1,artificial,bari,artificial,bari:cp_029
+cp_029,Bari,U-Net,27.4,52.5,25.1,1,artificial,bari,artificial,bari:cp_029
+cp_029,Bari,DeepLabV3+,27.4,52.5,25.1,1,artificial,bari,artificial,bari:cp_029
+cp_030,Bari,NDWI-Otsu,33.64,124.5,90.86,3,rocky,bari,rocky,bari:cp_030
+cp_030,Bari,Canny-Otsu,33.64,124.5,90.86,3,rocky,bari,rocky,bari:cp_030
+cp_030,Bari,U-Net,33.64,32.5,-1.1400000000000006,1,rocky,bari,rocky,bari:cp_030
+cp_030,Bari,DeepLabV3+,33.64,63.5,29.86,1,rocky,bari,rocky,bari:cp_030
+cp_031,Bari,NDWI-Otsu,-36.71,1.5,38.21,1,artificial,bari,artificial,bari:cp_031
+cp_031,Bari,Canny-Otsu,-36.71,-2.5,34.21,1,artificial,bari,artificial,bari:cp_031
+cp_031,Bari,U-Net,-36.71,1.5,38.21,1,artificial,bari,artificial,bari:cp_031
+cp_031,Bari,DeepLabV3+,-36.71,1.5,38.21,1,artificial,bari,artificial,bari:cp_031
+cp_032,Bari,NDWI-Otsu,-2.86,28.5,31.36,1,artificial,bari,artificial,bari:cp_032
+cp_032,Bari,Canny-Otsu,-2.86,28.5,31.36,1,artificial,bari,artificial,bari:cp_032
+cp_032,Bari,U-Net,-2.86,28.5,31.36,1,artificial,bari,artificial,bari:cp_032
+cp_032,Bari,DeepLabV3+,-2.86,58.5,61.36,1,artificial,bari,artificial,bari:cp_032
+cp_033,Bari,NDWI-Otsu,14.15,229.5,215.35,1,artificial,bari,artificial,bari:cp_033
+cp_033,Bari,Canny-Otsu,14.15,118.5,104.35,3,artificial,bari,artificial,bari:cp_033
+cp_033,Bari,U-Net,14.15,118.5,104.35,1,artificial,bari,artificial,bari:cp_033
+cp_033,Bari,DeepLabV3+,14.15,150.5,136.35,1,artificial,bari,artificial,bari:cp_033
+cp_034,Bari,NDWI-Otsu,-122.39,-101.5,20.89,3,artificial,bari,artificial,bari:cp_034
+cp_034,Bari,Canny-Otsu,-122.39,-101.5,20.89,3,artificial,bari,artificial,bari:cp_034
+cp_034,Bari,U-Net,-122.39,-101.5,20.89,3,artificial,bari,artificial,bari:cp_034
+cp_034,Bari,DeepLabV3+,-122.39,-101.5,20.89,3,artificial,bari,artificial,bari:cp_034
+cp_035,Bari,NDWI-Otsu,-35.84,57.5,93.34,1,artificial,bari,artificial,bari:cp_035
+cp_035,Bari,Canny-Otsu,-35.84,30.5,66.34,1,artificial,bari,artificial,bari:cp_035
+cp_035,Bari,U-Net,-35.84,30.5,66.34,1,artificial,bari,artificial,bari:cp_035
+cp_035,Bari,DeepLabV3+,-35.84,30.5,66.34,1,artificial,bari,artificial,bari:cp_035
+cp_036,Bari,NDWI-Otsu,-6.04,32.5,38.54,2,artificial,bari,artificial,bari:cp_036
+cp_036,Bari,Canny-Otsu,-6.04,32.5,38.54,2,artificial,bari,artificial,bari:cp_036
+cp_036,Bari,U-Net,-6.04,32.5,38.54,2,artificial,bari,artificial,bari:cp_036
+cp_036,Bari,DeepLabV3+,-6.04,2.5,8.54,2,artificial,bari,artificial,bari:cp_036
+cp_037,Bari,NDWI-Otsu,-3.4,-29.5,-26.1,2,artificial,bari,artificial,bari:cp_037
+cp_037,Bari,Canny-Otsu,-3.4,-29.5,-26.1,2,artificial,bari,artificial,bari:cp_037
+cp_037,Bari,U-Net,-3.4,-29.5,-26.1,2,artificial,bari,artificial,bari:cp_037
+cp_037,Bari,DeepLabV3+,-3.4,,,0,artificial,bari,artificial,bari:cp_037
+cp_038,Bari,NDWI-Otsu,-22.03,11.5,33.53,4,artificial,bari,artificial,bari:cp_038
+cp_038,Bari,Canny-Otsu,-22.03,-24.5,-2.469999999999999,2,artificial,bari,artificial,bari:cp_038
+cp_038,Bari,U-Net,-22.03,11.5,33.53,2,artificial,bari,artificial,bari:cp_038
+cp_038,Bari,DeepLabV3+,-22.03,,,0,artificial,bari,artificial,bari:cp_038
+cp_039,Bari,NDWI-Otsu,39.49,0.5,-38.99,2,artificial,bari,artificial,bari:cp_039
+cp_039,Bari,Canny-Otsu,39.49,0.5,-38.99,2,artificial,bari,artificial,bari:cp_039
+cp_039,Bari,U-Net,39.49,,,0,artificial,bari,artificial,bari:cp_039
+cp_039,Bari,DeepLabV3+,39.49,,,0,artificial,bari,artificial,bari:cp_039
+cp_040,Bari,NDWI-Otsu,6.61,59.5,52.89,2,artificial,bari,artificial,bari:cp_040
+cp_040,Bari,Canny-Otsu,6.61,28.5,21.89,2,artificial,bari,artificial,bari:cp_040
+cp_040,Bari,U-Net,6.61,28.5,21.89,2,artificial,bari,artificial,bari:cp_040
+cp_040,Bari,DeepLabV3+,6.61,28.5,21.89,2,artificial,bari,artificial,bari:cp_040
+cp_041,Bari,NDWI-Otsu,-39.7,-24.5,15.200000000000003,3,artificial,bari,artificial,bari:cp_041
+cp_041,Bari,Canny-Otsu,-39.7,-24.5,15.200000000000003,3,artificial,bari,artificial,bari:cp_041
+cp_041,Bari,U-Net,-39.7,-24.5,15.200000000000003,1,artificial,bari,artificial,bari:cp_041
+cp_041,Bari,DeepLabV3+,-39.7,-24.5,15.200000000000003,1,artificial,bari,artificial,bari:cp_041
+cp_042,Bari,NDWI-Otsu,2.66,21.5,18.84,1,artificial,bari,artificial,bari:cp_042
+cp_042,Bari,Canny-Otsu,2.66,15.5,12.84,1,artificial,bari,artificial,bari:cp_042
+cp_042,Bari,U-Net,2.66,21.5,18.84,1,artificial,bari,artificial,bari:cp_042
+cp_042,Bari,DeepLabV3+,2.66,73.5,70.84,1,artificial,bari,artificial,bari:cp_042
+cp_043,Bari,NDWI-Otsu,7.64,20.5,12.86,3,artificial,bari,artificial,bari:cp_043
+cp_043,Bari,Canny-Otsu,7.64,20.5,12.86,3,artificial,bari,artificial,bari:cp_043
+cp_043,Bari,U-Net,7.64,20.5,12.86,1,artificial,bari,artificial,bari:cp_043
+cp_043,Bari,DeepLabV3+,7.64,20.5,12.86,1,artificial,bari,artificial,bari:cp_043
+cp_044,Bari,NDWI-Otsu,13.97,43.5,29.53,1,artificial,bari,artificial,bari:cp_044
+cp_044,Bari,Canny-Otsu,13.97,43.5,29.53,1,artificial,bari,artificial,bari:cp_044
+cp_044,Bari,U-Net,13.97,43.5,29.53,1,artificial,bari,artificial,bari:cp_044
+cp_044,Bari,DeepLabV3+,13.97,43.5,29.53,1,artificial,bari,artificial,bari:cp_044
+cp_045,Bari,NDWI-Otsu,66.33,94.5,28.17,1,sandy,bari,sandy,bari:cp_045
+cp_045,Bari,Canny-Otsu,66.33,94.5,28.17,1,sandy,bari,sandy,bari:cp_045
+cp_045,Bari,U-Net,66.33,62.5,-3.8299999999999983,1,sandy,bari,sandy,bari:cp_045
+cp_045,Bari,DeepLabV3+,66.33,62.5,-3.8299999999999983,1,sandy,bari,sandy,bari:cp_045
+cp_046,Bari,NDWI-Otsu,-9.28,16.5,25.78,1,sandy,bari,sandy,bari:cp_046
+cp_046,Bari,Canny-Otsu,-9.28,16.5,25.78,1,sandy,bari,sandy,bari:cp_046
+cp_046,Bari,U-Net,-9.28,16.5,25.78,1,sandy,bari,sandy,bari:cp_046
+cp_046,Bari,DeepLabV3+,-9.28,16.5,25.78,1,sandy,bari,sandy,bari:cp_046
+cp_047,Bari,NDWI-Otsu,-36.96,8.5,45.46,1,rocky,bari,rocky,bari:cp_047
+cp_047,Bari,Canny-Otsu,-36.96,8.5,45.46,1,rocky,bari,rocky,bari:cp_047
+cp_047,Bari,U-Net,-36.96,8.5,45.46,1,rocky,bari,rocky,bari:cp_047
+cp_047,Bari,DeepLabV3+,-36.96,8.5,45.46,1,rocky,bari,rocky,bari:cp_047
+cp_048,Bari,NDWI-Otsu,-49.25,-18.5,30.75,1,rocky,bari,rocky,bari:cp_048
+cp_048,Bari,Canny-Otsu,-49.25,-18.5,30.75,1,rocky,bari,rocky,bari:cp_048
+cp_048,Bari,U-Net,-49.25,-10.5,38.75,1,rocky,bari,rocky,bari:cp_048
+cp_048,Bari,DeepLabV3+,-49.25,-10.5,38.75,1,rocky,bari,rocky,bari:cp_048
+cp_049,Bari,NDWI-Otsu,18.29,54.5,36.21,1,rocky,bari,rocky,bari:cp_049
+cp_049,Bari,Canny-Otsu,18.29,54.5,36.21,1,rocky,bari,rocky,bari:cp_049
+cp_049,Bari,U-Net,18.29,54.5,36.21,1,rocky,bari,rocky,bari:cp_049
+cp_049,Bari,DeepLabV3+,18.29,29.5,11.21,1,rocky,bari,rocky,bari:cp_049
+cp_050,Bari,NDWI-Otsu,34.28,53.5,19.22,1,rocky,bari,rocky,bari:cp_050
+cp_050,Bari,Canny-Otsu,34.28,53.5,19.22,1,rocky,bari,rocky,bari:cp_050
+cp_050,Bari,U-Net,34.28,87.5,53.22,1,rocky,bari,rocky,bari:cp_050
+cp_050,Bari,DeepLabV3+,34.28,101.5,67.22,1,rocky,bari,rocky,bari:cp_050
+cp_051,Bari,NDWI-Otsu,15.9,46.5,30.6,1,rocky,bari,rocky,bari:cp_051
+cp_051,Bari,Canny-Otsu,15.9,46.5,30.6,1,rocky,bari,rocky,bari:cp_051
+cp_051,Bari,U-Net,15.9,46.5,30.6,1,rocky,bari,rocky,bari:cp_051
+cp_051,Bari,DeepLabV3+,15.9,46.5,30.6,1,rocky,bari,rocky,bari:cp_051
+cp_052,Bari,NDWI-Otsu,-18.72,40.5,59.22,1,rocky,bari,rocky,bari:cp_052
+cp_052,Bari,Canny-Otsu,-18.72,10.5,29.22,1,rocky,bari,rocky,bari:cp_052
+cp_052,Bari,U-Net,-18.72,10.5,29.22,1,rocky,bari,rocky,bari:cp_052
+cp_052,Bari,DeepLabV3+,-18.72,40.5,59.22,1,rocky,bari,rocky,bari:cp_052
+cp_053,Bari,NDWI-Otsu,-18.94,17.5,36.44,1,rocky,bari,rocky,bari:cp_053
+cp_053,Bari,Canny-Otsu,-18.94,17.5,36.44,1,rocky,bari,rocky,bari:cp_053
+cp_053,Bari,U-Net,-18.94,17.5,36.44,1,rocky,bari,rocky,bari:cp_053
+cp_053,Bari,DeepLabV3+,-18.94,17.5,36.44,1,rocky,bari,rocky,bari:cp_053
+cp_054,Bari,NDWI-Otsu,-71.32,-52.5,18.819999999999993,1,rocky,bari,rocky,bari:cp_054
+cp_054,Bari,Canny-Otsu,-71.32,-52.5,18.819999999999993,1,rocky,bari,rocky,bari:cp_054
+cp_054,Bari,U-Net,-71.32,-85.5,-14.180000000000007,1,rocky,bari,rocky,bari:cp_054
+cp_054,Bari,DeepLabV3+,-71.32,-85.5,-14.180000000000007,1,rocky,bari,rocky,bari:cp_054
+cp_055,Bari,NDWI-Otsu,-6.81,32.5,39.31,1,rocky,bari,rocky,bari:cp_055
+cp_055,Bari,Canny-Otsu,-6.81,32.5,39.31,1,rocky,bari,rocky,bari:cp_055
+cp_055,Bari,U-Net,-6.81,32.5,39.31,1,rocky,bari,rocky,bari:cp_055
+cp_055,Bari,DeepLabV3+,-6.81,32.5,39.31,1,rocky,bari,rocky,bari:cp_055
+cp_056,Bari,NDWI-Otsu,2.32,61.5,59.18,1,rocky,bari,rocky,bari:cp_056
+cp_056,Bari,Canny-Otsu,2.32,31.5,29.18,1,rocky,bari,rocky,bari:cp_056
+cp_056,Bari,U-Net,2.32,31.5,29.18,1,rocky,bari,rocky,bari:cp_056
+cp_056,Bari,DeepLabV3+,2.32,61.5,59.18,1,rocky,bari,rocky,bari:cp_056
+cp_057,Bari,NDWI-Otsu,-15.66,8.5,24.16,1,rocky,bari,rocky,bari:cp_057
+cp_057,Bari,Canny-Otsu,-15.66,8.5,24.16,1,rocky,bari,rocky,bari:cp_057
+cp_057,Bari,U-Net,-15.66,8.5,24.16,1,rocky,bari,rocky,bari:cp_057
+cp_057,Bari,DeepLabV3+,-15.66,38.5,54.16,1,rocky,bari,rocky,bari:cp_057
+cp_058,Mola di Bari,NDWI-Otsu,-6.75,35.5,42.25,1,rocky,bari,rocky,bari:cp_058
+cp_058,Mola di Bari,Canny-Otsu,-6.75,35.5,42.25,1,rocky,bari,rocky,bari:cp_058
+cp_058,Mola di Bari,U-Net,-6.75,35.5,42.25,1,rocky,bari,rocky,bari:cp_058
+cp_058,Mola di Bari,DeepLabV3+,-6.75,67.5,74.25,1,rocky,bari,rocky,bari:cp_058
+cp_059,Mola di Bari,NDWI-Otsu,86.63,137.5,50.870000000000005,1,rocky,bari,rocky,bari:cp_059
+cp_059,Mola di Bari,Canny-Otsu,86.63,137.5,50.870000000000005,1,rocky,bari,rocky,bari:cp_059
+cp_059,Mola di Bari,U-Net,86.63,137.5,50.870000000000005,1,rocky,bari,rocky,bari:cp_059
+cp_059,Mola di Bari,DeepLabV3+,86.63,137.5,50.870000000000005,1,rocky,bari,rocky,bari:cp_059
+cp_060,Mola di Bari,NDWI-Otsu,29.75,82.5,52.75,1,rocky,bari,rocky,bari:cp_060
+cp_060,Mola di Bari,Canny-Otsu,29.75,82.5,52.75,1,rocky,bari,rocky,bari:cp_060
+cp_060,Mola di Bari,U-Net,29.75,49.5,19.75,1,rocky,bari,rocky,bari:cp_060
+cp_060,Mola di Bari,DeepLabV3+,29.75,49.5,19.75,1,rocky,bari,rocky,bari:cp_060
+cp_061,Mola di Bari,NDWI-Otsu,29.61,64.5,34.89,1,rocky,bari,rocky,bari:cp_061
+cp_061,Mola di Bari,Canny-Otsu,29.61,64.5,34.89,1,rocky,bari,rocky,bari:cp_061
+cp_061,Mola di Bari,U-Net,29.61,64.5,34.89,1,rocky,bari,rocky,bari:cp_061
+cp_061,Mola di Bari,DeepLabV3+,29.61,64.5,34.89,1,rocky,bari,rocky,bari:cp_061
+cp_062,Mola di Bari,NDWI-Otsu,-14.81,10.5,25.310000000000002,1,rocky,bari,rocky,bari:cp_062
+cp_062,Mola di Bari,Canny-Otsu,-14.81,10.5,25.310000000000002,1,rocky,bari,rocky,bari:cp_062
+cp_062,Mola di Bari,U-Net,-14.81,43.5,58.31,1,rocky,bari,rocky,bari:cp_062
+cp_062,Mola di Bari,DeepLabV3+,-14.81,10.5,25.310000000000002,1,rocky,bari,rocky,bari:cp_062
+cp_063,Mola di Bari,NDWI-Otsu,-17.0,22.5,39.5,1,rocky,bari,rocky,bari:cp_063
+cp_063,Mola di Bari,Canny-Otsu,-17.0,22.5,39.5,1,rocky,bari,rocky,bari:cp_063
+cp_063,Mola di Bari,U-Net,-17.0,22.5,39.5,1,rocky,bari,rocky,bari:cp_063
+cp_063,Mola di Bari,DeepLabV3+,-17.0,54.5,71.5,1,rocky,bari,rocky,bari:cp_063
+cp_064,Mola di Bari,NDWI-Otsu,5.55,122.5,116.95,3,artificial,bari,artificial,bari:cp_064
+cp_064,Mola di Bari,Canny-Otsu,5.55,122.5,116.95,3,artificial,bari,artificial,bari:cp_064
+cp_064,Mola di Bari,U-Net,5.55,122.5,116.95,1,artificial,bari,artificial,bari:cp_064
+cp_064,Mola di Bari,DeepLabV3+,5.55,122.5,116.95,2,artificial,bari,artificial,bari:cp_064
+cp_065,Mola di Bari,NDWI-Otsu,-6.45,33.5,39.95,1,rocky,bari,rocky,bari:cp_065
+cp_065,Mola di Bari,Canny-Otsu,-6.45,33.5,39.95,1,rocky,bari,rocky,bari:cp_065
+cp_065,Mola di Bari,U-Net,-6.45,-1.5,4.95,1,rocky,bari,rocky,bari:cp_065
+cp_065,Mola di Bari,DeepLabV3+,-6.45,33.5,39.95,1,rocky,bari,rocky,bari:cp_065
+cp_066,Mola di Bari,NDWI-Otsu,-44.88,13.5,58.38,1,rocky,bari,rocky,bari:cp_066
+cp_066,Mola di Bari,Canny-Otsu,-44.88,13.5,58.38,1,rocky,bari,rocky,bari:cp_066
+cp_066,Mola di Bari,U-Net,-44.88,13.5,58.38,1,rocky,bari,rocky,bari:cp_066
+cp_066,Mola di Bari,DeepLabV3+,-44.88,12.5,57.38,1,rocky,bari,rocky,bari:cp_066
+cp_067,Mola di Bari,NDWI-Otsu,25.94,74.5,48.56,1,rocky,bari,rocky,bari:cp_067
+cp_067,Mola di Bari,Canny-Otsu,25.94,46.5,20.56,1,rocky,bari,rocky,bari:cp_067
+cp_067,Mola di Bari,U-Net,25.94,46.5,20.56,1,rocky,bari,rocky,bari:cp_067
+cp_067,Mola di Bari,DeepLabV3+,25.94,40.5,14.559999999999999,1,rocky,bari,rocky,bari:cp_067
+cp_068,Mola di Bari,NDWI-Otsu,-76.13,19.5,95.63,1,rocky,bari,rocky,bari:cp_068
+cp_068,Mola di Bari,Canny-Otsu,-76.13,19.5,95.63,1,rocky,bari,rocky,bari:cp_068
+cp_068,Mola di Bari,U-Net,-76.13,19.5,95.63,1,rocky,bari,rocky,bari:cp_068
+cp_068,Mola di Bari,DeepLabV3+,-76.13,19.5,95.63,1,rocky,bari,rocky,bari:cp_068
+cp_069,Mola di Bari,NDWI-Otsu,-4.1,32.5,36.6,1,rocky,bari,rocky,bari:cp_069
+cp_069,Mola di Bari,Canny-Otsu,-4.1,32.5,36.6,1,rocky,bari,rocky,bari:cp_069
+cp_069,Mola di Bari,U-Net,-4.1,32.5,36.6,1,rocky,bari,rocky,bari:cp_069
+cp_069,Mola di Bari,DeepLabV3+,-4.1,66.5,70.6,1,rocky,bari,rocky,bari:cp_069
+cp_070,Polignano a Mare,NDWI-Otsu,19.33,70.5,51.17,1,rocky,bari,rocky,bari:cp_070
+cp_070,Polignano a Mare,Canny-Otsu,19.33,70.5,51.17,1,rocky,bari,rocky,bari:cp_070
+cp_070,Polignano a Mare,U-Net,19.33,70.5,51.17,1,rocky,bari,rocky,bari:cp_070
+cp_070,Polignano a Mare,DeepLabV3+,19.33,70.5,51.17,1,rocky,bari,rocky,bari:cp_070
+cp_071,Polignano a Mare,NDWI-Otsu,-3.12,62.5,65.62,1,rocky,bari,rocky,bari:cp_071
+cp_071,Polignano a Mare,Canny-Otsu,-3.12,30.5,33.62,1,rocky,bari,rocky,bari:cp_071
+cp_071,Polignano a Mare,U-Net,-3.12,62.5,65.62,1,rocky,bari,rocky,bari:cp_071
+cp_071,Polignano a Mare,DeepLabV3+,-3.12,62.5,65.62,1,rocky,bari,rocky,bari:cp_071
+cp_072,Polignano a Mare,NDWI-Otsu,-98.87,-43.5,55.370000000000005,1,rocky,bari,rocky,bari:cp_072
+cp_072,Polignano a Mare,Canny-Otsu,-98.87,-43.5,55.370000000000005,1,rocky,bari,rocky,bari:cp_072
+cp_072,Polignano a Mare,U-Net,-98.87,-43.5,55.370000000000005,1,rocky,bari,rocky,bari:cp_072
+cp_072,Polignano a Mare,DeepLabV3+,-98.87,-12.5,86.37,1,rocky,bari,rocky,bari:cp_072
+cp_073,Polignano a Mare,NDWI-Otsu,-64.78,-44.5,20.28,3,rocky,bari,rocky,bari:cp_073
+cp_073,Polignano a Mare,Canny-Otsu,-64.78,-44.5,20.28,1,rocky,bari,rocky,bari:cp_073
+cp_073,Polignano a Mare,U-Net,-64.78,-44.5,20.28,1,rocky,bari,rocky,bari:cp_073
+cp_073,Polignano a Mare,DeepLabV3+,-64.78,-0.5,64.28,1,rocky,bari,rocky,bari:cp_073
+cp_074,Polignano a Mare,NDWI-Otsu,-115.26,-53.5,61.760000000000005,1,rocky,bari,rocky,bari:cp_074
+cp_074,Polignano a Mare,Canny-Otsu,-115.26,-80.5,34.760000000000005,1,rocky,bari,rocky,bari:cp_074
+cp_074,Polignano a Mare,U-Net,-115.26,-53.5,61.760000000000005,1,rocky,bari,rocky,bari:cp_074
+cp_074,Polignano a Mare,DeepLabV3+,-115.26,-53.5,61.760000000000005,1,rocky,bari,rocky,bari:cp_074
+cp_075,Polignano a Mare,NDWI-Otsu,-18.4,27.5,45.9,1,rocky,bari,rocky,bari:cp_075
+cp_075,Polignano a Mare,Canny-Otsu,-18.4,27.5,45.9,1,rocky,bari,rocky,bari:cp_075
+cp_075,Polignano a Mare,U-Net,-18.4,17.5,35.9,1,rocky,bari,rocky,bari:cp_075
+cp_075,Polignano a Mare,DeepLabV3+,-18.4,17.5,35.9,1,rocky,bari,rocky,bari:cp_075
+cp_076,Polignano a Mare,NDWI-Otsu,-65.04,17.5,82.54,3,rocky,bari,rocky,bari:cp_076
+cp_076,Polignano a Mare,Canny-Otsu,-65.04,17.5,82.54,3,rocky,bari,rocky,bari:cp_076
+cp_076,Polignano a Mare,U-Net,-65.04,7.5,72.54,1,rocky,bari,rocky,bari:cp_076
+cp_076,Polignano a Mare,DeepLabV3+,-65.04,7.5,72.54,1,rocky,bari,rocky,bari:cp_076
+cp_077,Polignano a Mare,NDWI-Otsu,-35.73,-9.5,26.229999999999997,2,rocky,bari,rocky,bari:cp_077
+cp_077,Polignano a Mare,Canny-Otsu,-35.73,-9.5,26.229999999999997,2,rocky,bari,rocky,bari:cp_077
+cp_077,Polignano a Mare,U-Net,-35.73,-35.5,0.22999999999999687,2,rocky,bari,rocky,bari:cp_077
+cp_077,Polignano a Mare,DeepLabV3+,-35.73,5.5,41.23,1,rocky,bari,rocky,bari:cp_077
+cp_078,Polignano a Mare,NDWI-Otsu,47.71,200.5,152.79,1,rocky,bari,rocky,bari:cp_078
+cp_078,Polignano a Mare,Canny-Otsu,47.71,105.5,57.79,3,rocky,bari,rocky,bari:cp_078
+cp_078,Polignano a Mare,U-Net,47.71,73.5,25.79,1,rocky,bari,rocky,bari:cp_078
+cp_078,Polignano a Mare,DeepLabV3+,47.71,105.5,57.79,1,rocky,bari,rocky,bari:cp_078
+cp_079,Polignano a Mare,NDWI-Otsu,-43.68,113.5,157.18,1,rocky,bari,rocky,bari:cp_079
+cp_079,Polignano a Mare,Canny-Otsu,-43.68,-13.5,30.18,5,rocky,bari,rocky,bari:cp_079
+cp_079,Polignano a Mare,U-Net,-43.68,-13.5,30.18,1,rocky,bari,rocky,bari:cp_079
+cp_079,Polignano a Mare,DeepLabV3+,-43.68,17.5,61.18,1,rocky,bari,rocky,bari:cp_079
+cp_080,Polignano a Mare,NDWI-Otsu,-80.01,-41.5,38.510000000000005,1,rocky,bari,rocky,bari:cp_080
+cp_080,Polignano a Mare,Canny-Otsu,-80.01,-41.5,38.510000000000005,1,rocky,bari,rocky,bari:cp_080
+cp_080,Polignano a Mare,U-Net,-80.01,-72.5,7.510000000000005,1,rocky,bari,rocky,bari:cp_080
+cp_080,Polignano a Mare,DeepLabV3+,-80.01,-41.5,38.510000000000005,1,rocky,bari,rocky,bari:cp_080
+cp_081,Polignano a Mare,NDWI-Otsu,34.17,44.5,10.329999999999998,3,rocky,bari,rocky,bari:cp_081
+cp_081,Polignano a Mare,Canny-Otsu,34.17,44.5,10.329999999999998,1,rocky,bari,rocky,bari:cp_081
+cp_081,Polignano a Mare,U-Net,34.17,44.5,10.329999999999998,1,rocky,bari,rocky,bari:cp_081
+cp_081,Polignano a Mare,DeepLabV3+,34.17,44.5,10.329999999999998,1,rocky,bari,rocky,bari:cp_081
+cp_082,Polignano a Mare,NDWI-Otsu,133.43,187.5,54.06999999999999,1,rocky,bari,rocky,bari:cp_082
+cp_082,Polignano a Mare,Canny-Otsu,133.43,187.5,54.06999999999999,1,rocky,bari,rocky,bari:cp_082
+cp_082,Polignano a Mare,U-Net,133.43,153.5,20.069999999999993,1,rocky,bari,rocky,bari:cp_082
+cp_082,Polignano a Mare,DeepLabV3+,133.43,118.5,-14.930000000000007,1,rocky,bari,rocky,bari:cp_082
+cp_083,Polignano a Mare,NDWI-Otsu,72.03,123.5,51.47,1,rocky,bari,rocky,bari:cp_083
+cp_083,Polignano a Mare,Canny-Otsu,72.03,61.5,-10.530000000000001,3,rocky,bari,rocky,bari:cp_083
+cp_083,Polignano a Mare,U-Net,72.03,92.5,20.47,1,rocky,bari,rocky,bari:cp_083
+cp_083,Polignano a Mare,DeepLabV3+,72.03,113.5,41.47,1,rocky,bari,rocky,bari:cp_083
+cp_084,Monopoli,NDWI-Otsu,-10.55,67.5,78.05,1,rocky,bari,rocky,bari:cp_084
+cp_084,Monopoli,Canny-Otsu,-10.55,41.5,52.05,1,rocky,bari,rocky,bari:cp_084
+cp_084,Monopoli,U-Net,-10.55,67.5,78.05,1,rocky,bari,rocky,bari:cp_084
+cp_084,Monopoli,DeepLabV3+,-10.55,41.5,52.05,1,rocky,bari,rocky,bari:cp_084
+cp_085,Monopoli,NDWI-Otsu,-0.38,37.5,37.88,1,rocky,bari,rocky,bari:cp_085
+cp_085,Monopoli,Canny-Otsu,-0.38,37.5,37.88,1,rocky,bari,rocky,bari:cp_085
+cp_085,Monopoli,U-Net,-0.38,37.5,37.88,1,rocky,bari,rocky,bari:cp_085
+cp_085,Monopoli,DeepLabV3+,-0.38,37.5,37.88,1,rocky,bari,rocky,bari:cp_085
+cp_086,Monopoli,NDWI-Otsu,6.3,22.5,16.2,1,rocky,bari,rocky,bari:cp_086
+cp_086,Monopoli,Canny-Otsu,6.3,22.5,16.2,1,rocky,bari,rocky,bari:cp_086
+cp_086,Monopoli,U-Net,6.3,22.5,16.2,1,rocky,bari,rocky,bari:cp_086
+cp_086,Monopoli,DeepLabV3+,6.3,22.5,16.2,1,rocky,bari,rocky,bari:cp_086
+cp_087,Monopoli,NDWI-Otsu,7.24,18.5,11.26,1,rocky,bari,rocky,bari:cp_087
+cp_087,Monopoli,Canny-Otsu,7.24,18.5,11.26,1,rocky,bari,rocky,bari:cp_087
+cp_087,Monopoli,U-Net,7.24,18.5,11.26,1,rocky,bari,rocky,bari:cp_087
+cp_087,Monopoli,DeepLabV3+,7.24,55.5,48.26,1,rocky,bari,rocky,bari:cp_087
+cp_088,Monopoli,NDWI-Otsu,-122.34,-53.5,68.84,1,rocky,bari,rocky,bari:cp_088
+cp_088,Monopoli,Canny-Otsu,-122.34,-53.5,68.84,1,rocky,bari,rocky,bari:cp_088
+cp_088,Monopoli,U-Net,-122.34,-53.5,68.84,1,rocky,bari,rocky,bari:cp_088
+cp_088,Monopoli,DeepLabV3+,-122.34,-53.5,68.84,1,rocky,bari,rocky,bari:cp_088
+cp_089,Monopoli,NDWI-Otsu,-20.23,20.5,40.730000000000004,3,artificial,bari,artificial,bari:cp_089
+cp_089,Monopoli,Canny-Otsu,-20.23,20.5,40.730000000000004,3,artificial,bari,artificial,bari:cp_089
+cp_089,Monopoli,U-Net,-20.23,20.5,40.730000000000004,3,artificial,bari,artificial,bari:cp_089
+cp_089,Monopoli,DeepLabV3+,-20.23,-102.5,-82.27,1,artificial,bari,artificial,bari:cp_089
+cp_090,Monopoli,NDWI-Otsu,-136.27,-51.5,84.77000000000001,1,rocky,bari,rocky,bari:cp_090
+cp_090,Monopoli,Canny-Otsu,-136.27,-95.5,40.77000000000001,3,rocky,bari,rocky,bari:cp_090
+cp_090,Monopoli,U-Net,-136.27,-51.5,84.77000000000001,1,rocky,bari,rocky,bari:cp_090
+cp_090,Monopoli,DeepLabV3+,-136.27,-51.5,84.77000000000001,1,rocky,bari,rocky,bari:cp_090
+cp_091,Monopoli,NDWI-Otsu,111.9,157.5,45.599999999999994,1,sandy,bari,sandy,bari:cp_091
+cp_091,Monopoli,Canny-Otsu,111.9,157.5,45.599999999999994,1,sandy,bari,sandy,bari:cp_091
+cp_091,Monopoli,U-Net,111.9,157.5,45.599999999999994,1,sandy,bari,sandy,bari:cp_091
+cp_091,Monopoli,DeepLabV3+,111.9,157.5,45.599999999999994,1,sandy,bari,sandy,bari:cp_091
+cp_092,Monopoli,NDWI-Otsu,-6.86,17.5,24.36,1,rocky,bari,rocky,bari:cp_092
+cp_092,Monopoli,Canny-Otsu,-6.86,17.5,24.36,1,rocky,bari,rocky,bari:cp_092
+cp_092,Monopoli,U-Net,-6.86,17.5,24.36,1,rocky,bari,rocky,bari:cp_092
+cp_092,Monopoli,DeepLabV3+,-6.86,19.5,26.36,1,rocky,bari,rocky,bari:cp_092
+cp_093,Monopoli,NDWI-Otsu,-4.01,13.5,17.509999999999998,1,rocky,bari,rocky,bari:cp_093
+cp_093,Monopoli,Canny-Otsu,-4.01,13.5,17.509999999999998,1,rocky,bari,rocky,bari:cp_093
+cp_093,Monopoli,U-Net,-4.01,-23.5,-19.490000000000002,1,rocky,bari,rocky,bari:cp_093
+cp_093,Monopoli,DeepLabV3+,-4.01,13.5,17.509999999999998,1,rocky,bari,rocky,bari:cp_093
+cp_094,Monopoli,NDWI-Otsu,-57.25,-37.5,19.75,3,rocky,bari,rocky,bari:cp_094
+cp_094,Monopoli,Canny-Otsu,-57.25,-37.5,19.75,1,rocky,bari,rocky,bari:cp_094
+cp_094,Monopoli,U-Net,-57.25,-37.5,19.75,1,rocky,bari,rocky,bari:cp_094
+cp_094,Monopoli,DeepLabV3+,-57.25,-2.5,54.75,1,rocky,bari,rocky,bari:cp_094
+cp_095,Monopoli,NDWI-Otsu,46.48,47.5,1.0200000000000031,1,rocky,bari,rocky,bari:cp_095
+cp_095,Monopoli,Canny-Otsu,46.48,47.5,1.0200000000000031,1,rocky,bari,rocky,bari:cp_095
+cp_095,Monopoli,U-Net,46.48,47.5,1.0200000000000031,1,rocky,bari,rocky,bari:cp_095
+cp_095,Monopoli,DeepLabV3+,46.48,29.5,-16.979999999999997,1,rocky,bari,rocky,bari:cp_095
+cp_096,Monopoli,NDWI-Otsu,-21.31,20.5,41.81,1,rocky,bari,rocky,bari:cp_096
+cp_096,Monopoli,Canny-Otsu,-21.31,20.5,41.81,1,rocky,bari,rocky,bari:cp_096
+cp_096,Monopoli,U-Net,-21.31,20.5,41.81,1,rocky,bari,rocky,bari:cp_096
+cp_096,Monopoli,DeepLabV3+,-21.31,44.5,65.81,1,rocky,bari,rocky,bari:cp_096
+cp_097,Monopoli,NDWI-Otsu,-21.29,-6.5,14.79,1,sandy,bari,sandy,bari:cp_097
+cp_097,Monopoli,Canny-Otsu,-21.29,-6.5,14.79,1,sandy,bari,sandy,bari:cp_097
+cp_097,Monopoli,U-Net,-21.29,-6.5,14.79,1,sandy,bari,sandy,bari:cp_097
+cp_097,Monopoli,DeepLabV3+,-21.29,-6.5,14.79,1,sandy,bari,sandy,bari:cp_097
+cp_098,Monopoli,NDWI-Otsu,-23.69,-20.5,3.1900000000000013,1,sandy,bari,sandy,bari:cp_098
+cp_098,Monopoli,Canny-Otsu,-23.69,-20.5,3.1900000000000013,1,sandy,bari,sandy,bari:cp_098
+cp_098,Monopoli,U-Net,-23.69,-20.5,3.1900000000000013,1,sandy,bari,sandy,bari:cp_098
+cp_098,Monopoli,DeepLabV3+,-23.69,-20.5,3.1900000000000013,1,sandy,bari,sandy,bari:cp_098
+cp_099,Monopoli,NDWI-Otsu,16.17,23.5,7.329999999999998,1,sandy,bari,sandy,bari:cp_099
+cp_099,Monopoli,Canny-Otsu,16.17,23.5,7.329999999999998,1,sandy,bari,sandy,bari:cp_099
+cp_099,Monopoli,U-Net,16.17,23.5,7.329999999999998,1,sandy,bari,sandy,bari:cp_099
+cp_099,Monopoli,DeepLabV3+,16.17,23.5,7.329999999999998,1,sandy,bari,sandy,bari:cp_099
+cp_100,Monopoli,NDWI-Otsu,21.79,57.5,35.71,1,rocky,bari,rocky,bari:cp_100
+cp_100,Monopoli,Canny-Otsu,21.79,57.5,35.71,1,rocky,bari,rocky,bari:cp_100
+cp_100,Monopoli,U-Net,21.79,57.5,35.71,1,rocky,bari,rocky,bari:cp_100
+cp_100,Monopoli,DeepLabV3+,21.79,27.5,5.710000000000001,1,rocky,bari,rocky,bari:cp_100
+cp_001,Chieuti,Canny-Otsu,27.57,31.5,3.9299999999999997,1,sandy,foggia,sandy,foggia:cp_001
+cp_001,Chieuti,NDWI-Otsu,27.57,62.5,34.93,1,sandy,foggia,sandy,foggia:cp_001
+cp_001,Chieuti,U-Net,27.57,62.5,34.93,1,sandy,foggia,sandy,foggia:cp_001
+cp_001,Chieuti,DeepLabV3+,27.57,62.5,34.93,1,sandy,foggia,sandy,foggia:cp_001
+cp_002,Chieuti,Canny-Otsu,21.44,25.5,4.059999999999999,1,sandy,foggia,sandy,foggia:cp_002
+cp_002,Chieuti,NDWI-Otsu,21.44,25.5,4.059999999999999,1,sandy,foggia,sandy,foggia:cp_002
+cp_002,Chieuti,U-Net,21.44,55.5,34.06,1,sandy,foggia,sandy,foggia:cp_002
+cp_002,Chieuti,DeepLabV3+,21.44,25.5,4.059999999999999,1,sandy,foggia,sandy,foggia:cp_002
+cp_003,Serracapriola,Canny-Otsu,13.85,17.5,3.6500000000000004,1,sandy,foggia,sandy,foggia:cp_003
+cp_003,Serracapriola,NDWI-Otsu,13.85,47.5,33.65,1,sandy,foggia,sandy,foggia:cp_003
+cp_003,Serracapriola,U-Net,13.85,47.5,33.65,1,sandy,foggia,sandy,foggia:cp_003
+cp_003,Serracapriola,DeepLabV3+,13.85,47.5,33.65,1,sandy,foggia,sandy,foggia:cp_003
+cp_004,Serracapriola,Canny-Otsu,-69.22,-55.5,13.719999999999999,1,sandy,foggia,sandy,foggia:cp_004
+cp_004,Serracapriola,NDWI-Otsu,-69.22,-55.5,13.719999999999999,1,sandy,foggia,sandy,foggia:cp_004
+cp_004,Serracapriola,U-Net,-69.22,-25.5,43.72,1,sandy,foggia,sandy,foggia:cp_004
+cp_004,Serracapriola,DeepLabV3+,-69.22,-25.5,43.72,1,sandy,foggia,sandy,foggia:cp_004
+cp_005,Serracapriola,Canny-Otsu,-7.91,18.5,26.41,1,sandy,foggia,sandy,foggia:cp_005
+cp_005,Serracapriola,NDWI-Otsu,-7.91,18.5,26.41,1,sandy,foggia,sandy,foggia:cp_005
+cp_005,Serracapriola,U-Net,-7.91,18.5,26.41,1,sandy,foggia,sandy,foggia:cp_005
+cp_005,Serracapriola,DeepLabV3+,-7.91,18.5,26.41,1,sandy,foggia,sandy,foggia:cp_005
+cp_006,Lesina,Canny-Otsu,-11.34,-23.5,-12.16,1,sandy,foggia,sandy,foggia:cp_006
+cp_006,Lesina,NDWI-Otsu,-11.34,-4.5,6.84,1,sandy,foggia,sandy,foggia:cp_006
+cp_006,Lesina,U-Net,-11.34,-4.5,6.84,1,sandy,foggia,sandy,foggia:cp_006
+cp_006,Lesina,DeepLabV3+,-11.34,-4.5,6.84,1,sandy,foggia,sandy,foggia:cp_006
+cp_007,Lesina,Canny-Otsu,8.02,23.5,15.48,1,sandy,foggia,sandy,foggia:cp_007
+cp_007,Lesina,NDWI-Otsu,8.02,23.5,15.48,1,sandy,foggia,sandy,foggia:cp_007
+cp_007,Lesina,U-Net,8.02,53.5,45.480000000000004,1,sandy,foggia,sandy,foggia:cp_007
+cp_007,Lesina,DeepLabV3+,8.02,23.5,15.48,1,sandy,foggia,sandy,foggia:cp_007
+cp_008,Lesina,Canny-Otsu,4.75,38.5,33.75,1,sandy,foggia,sandy,foggia:cp_008
+cp_008,Lesina,NDWI-Otsu,4.75,38.5,33.75,1,sandy,foggia,sandy,foggia:cp_008
+cp_008,Lesina,U-Net,4.75,38.5,33.75,1,sandy,foggia,sandy,foggia:cp_008
+cp_008,Lesina,DeepLabV3+,4.75,38.5,33.75,1,sandy,foggia,sandy,foggia:cp_008
+cp_009,Lesina,Canny-Otsu,23.2,25.5,2.3000000000000007,3,sandy,foggia,sandy,foggia:cp_009
+cp_009,Lesina,NDWI-Otsu,23.2,55.5,32.3,1,sandy,foggia,sandy,foggia:cp_009
+cp_009,Lesina,U-Net,23.2,55.5,32.3,1,sandy,foggia,sandy,foggia:cp_009
+cp_009,Lesina,DeepLabV3+,23.2,55.5,32.3,1,sandy,foggia,sandy,foggia:cp_009
+cp_010,Lesina,Canny-Otsu,25.77,12.5,-13.27,1,sandy,foggia,sandy,foggia:cp_010
+cp_010,Lesina,NDWI-Otsu,25.77,43.5,17.73,1,sandy,foggia,sandy,foggia:cp_010
+cp_010,Lesina,U-Net,25.77,43.5,17.73,1,sandy,foggia,sandy,foggia:cp_010
+cp_010,Lesina,DeepLabV3+,25.77,43.5,17.73,1,sandy,foggia,sandy,foggia:cp_010
+cp_011,Lesina,Canny-Otsu,9.0,26.5,17.5,1,sandy,foggia,sandy,foggia:cp_011
+cp_011,Lesina,NDWI-Otsu,9.0,56.5,47.5,1,sandy,foggia,sandy,foggia:cp_011
+cp_011,Lesina,U-Net,9.0,56.5,47.5,1,sandy,foggia,sandy,foggia:cp_011
+cp_011,Lesina,DeepLabV3+,9.0,26.5,17.5,1,sandy,foggia,sandy,foggia:cp_011
+cp_012,Lesina,Canny-Otsu,7.84,23.5,15.66,1,sandy,foggia,sandy,foggia:cp_012
+cp_012,Lesina,NDWI-Otsu,7.84,23.5,15.66,1,sandy,foggia,sandy,foggia:cp_012
+cp_012,Lesina,U-Net,7.84,23.5,15.66,1,sandy,foggia,sandy,foggia:cp_012
+cp_012,Lesina,DeepLabV3+,7.84,54.5,46.66,1,sandy,foggia,sandy,foggia:cp_012
+cp_013,San Nicandro Garganico,Canny-Otsu,-22.28,11.5,33.78,1,rocky,foggia,rocky,foggia:cp_013
+cp_013,San Nicandro Garganico,NDWI-Otsu,-22.28,11.5,33.78,1,rocky,foggia,rocky,foggia:cp_013
+cp_013,San Nicandro Garganico,U-Net,-22.28,11.5,33.78,1,rocky,foggia,rocky,foggia:cp_013
+cp_013,San Nicandro Garganico,DeepLabV3+,-22.28,11.5,33.78,1,rocky,foggia,rocky,foggia:cp_013
+cp_014,Cagnano Varano,Canny-Otsu,-16.64,35.5,52.14,1,artificial,foggia,artificial,foggia:cp_014
+cp_014,Cagnano Varano,NDWI-Otsu,-16.64,35.5,52.14,1,artificial,foggia,artificial,foggia:cp_014
+cp_014,Cagnano Varano,U-Net,-16.64,35.5,52.14,1,artificial,foggia,artificial,foggia:cp_014
+cp_014,Cagnano Varano,DeepLabV3+,-16.64,35.5,52.14,1,artificial,foggia,artificial,foggia:cp_014
+cp_015,Cagnano Varano,Canny-Otsu,1.37,12.5,11.129999999999999,1,sandy,foggia,sandy,foggia:cp_015
+cp_015,Cagnano Varano,NDWI-Otsu,1.37,42.5,41.13,1,sandy,foggia,sandy,foggia:cp_015
+cp_015,Cagnano Varano,U-Net,1.37,42.5,41.13,1,sandy,foggia,sandy,foggia:cp_015
+cp_015,Cagnano Varano,DeepLabV3+,1.37,12.5,11.129999999999999,1,sandy,foggia,sandy,foggia:cp_015
+cp_016,Ischitella,Canny-Otsu,1.54,33.5,31.96,1,sandy,foggia,sandy,foggia:cp_016
+cp_016,Ischitella,NDWI-Otsu,1.54,33.5,31.96,1,sandy,foggia,sandy,foggia:cp_016
+cp_016,Ischitella,U-Net,1.54,63.5,61.96,1,sandy,foggia,sandy,foggia:cp_016
+cp_016,Ischitella,DeepLabV3+,1.54,33.5,31.96,1,sandy,foggia,sandy,foggia:cp_016
+cp_017,Ischitella,Canny-Otsu,70.89,77.5,6.609999999999999,1,sandy,foggia,sandy,foggia:cp_017
+cp_017,Ischitella,NDWI-Otsu,70.89,107.5,36.61,1,sandy,foggia,sandy,foggia:cp_017
+cp_017,Ischitella,U-Net,70.89,77.5,6.609999999999999,1,sandy,foggia,sandy,foggia:cp_017
+cp_017,Ischitella,DeepLabV3+,70.89,77.5,6.609999999999999,1,sandy,foggia,sandy,foggia:cp_017
+cp_018,Rodi Garganico,Canny-Otsu,1.35,13.5,12.15,1,sandy,foggia,sandy,foggia:cp_018
+cp_018,Rodi Garganico,NDWI-Otsu,1.35,13.5,12.15,1,sandy,foggia,sandy,foggia:cp_018
+cp_018,Rodi Garganico,U-Net,1.35,13.5,12.15,1,sandy,foggia,sandy,foggia:cp_018
+cp_018,Rodi Garganico,DeepLabV3+,1.35,13.5,12.15,1,sandy,foggia,sandy,foggia:cp_018
+cp_019,Rodi Garganico,Canny-Otsu,28.72,25.5,-3.219999999999999,1,sandy,foggia,sandy,foggia:cp_019
+cp_019,Rodi Garganico,NDWI-Otsu,28.72,56.5,27.78,1,sandy,foggia,sandy,foggia:cp_019
+cp_019,Rodi Garganico,U-Net,28.72,56.5,27.78,1,sandy,foggia,sandy,foggia:cp_019
+cp_019,Rodi Garganico,DeepLabV3+,28.72,56.5,27.78,1,sandy,foggia,sandy,foggia:cp_019
+cp_020,Rodi Garganico,Canny-Otsu,2.02,20.5,18.48,1,sandy,foggia,sandy,foggia:cp_020
+cp_020,Rodi Garganico,NDWI-Otsu,2.02,20.5,18.48,1,sandy,foggia,sandy,foggia:cp_020
+cp_020,Rodi Garganico,U-Net,2.02,20.5,18.48,1,sandy,foggia,sandy,foggia:cp_020
+cp_020,Rodi Garganico,DeepLabV3+,2.02,20.5,18.48,1,sandy,foggia,sandy,foggia:cp_020
+cp_021,Vico del Gargano,Canny-Otsu,-5.51,0.5,6.01,1,sandy,foggia,sandy,foggia:cp_021
+cp_021,Vico del Gargano,NDWI-Otsu,-5.51,1.5,7.01,1,sandy,foggia,sandy,foggia:cp_021
+cp_021,Vico del Gargano,U-Net,-5.51,0.5,6.01,1,sandy,foggia,sandy,foggia:cp_021
+cp_021,Vico del Gargano,DeepLabV3+,-5.51,31.5,37.01,1,sandy,foggia,sandy,foggia:cp_021
+cp_022,Vico del Gargano,Canny-Otsu,2.66,43.5,40.84,1,rocky,foggia,rocky,foggia:cp_022
+cp_022,Vico del Gargano,NDWI-Otsu,2.66,43.5,40.84,1,rocky,foggia,rocky,foggia:cp_022
+cp_022,Vico del Gargano,U-Net,2.66,-32.5,-35.16,1,rocky,foggia,rocky,foggia:cp_022
+cp_022,Vico del Gargano,DeepLabV3+,2.66,-32.5,-35.16,1,rocky,foggia,rocky,foggia:cp_022
+cp_023,Peschici,Canny-Otsu,47.91,59.5,11.590000000000003,1,rocky,foggia,rocky,foggia:cp_023
+cp_023,Peschici,NDWI-Otsu,47.91,73.5,25.590000000000003,1,rocky,foggia,rocky,foggia:cp_023
+cp_023,Peschici,U-Net,47.91,73.5,25.590000000000003,1,rocky,foggia,rocky,foggia:cp_023
+cp_023,Peschici,DeepLabV3+,47.91,73.5,25.590000000000003,1,rocky,foggia,rocky,foggia:cp_023
+cp_024,Peschici,Canny-Otsu,-149.21,-121.5,27.710000000000008,1,rocky,foggia,rocky,foggia:cp_024
+cp_024,Peschici,NDWI-Otsu,-149.21,-121.5,27.710000000000008,1,rocky,foggia,rocky,foggia:cp_024
+cp_024,Peschici,U-Net,-149.21,-88.5,60.71000000000001,1,rocky,foggia,rocky,foggia:cp_024
+cp_024,Peschici,DeepLabV3+,-149.21,-88.5,60.71000000000001,1,rocky,foggia,rocky,foggia:cp_024
+cp_025,Vieste,Canny-Otsu,-14.37,2.5,16.869999999999997,1,sandy,foggia,sandy,foggia:cp_025
+cp_025,Vieste,NDWI-Otsu,-14.37,13.5,27.869999999999997,1,sandy,foggia,sandy,foggia:cp_025
+cp_025,Vieste,U-Net,-14.37,2.5,16.869999999999997,1,sandy,foggia,sandy,foggia:cp_025
+cp_025,Vieste,DeepLabV3+,-14.37,71.5,85.87,1,sandy,foggia,sandy,foggia:cp_025
+cp_026,Vieste,Canny-Otsu,21.79,32.5,10.71,1,sandy,foggia,sandy,foggia:cp_026
+cp_026,Vieste,NDWI-Otsu,21.79,32.5,10.71,1,sandy,foggia,sandy,foggia:cp_026
+cp_026,Vieste,U-Net,21.79,32.5,10.71,1,sandy,foggia,sandy,foggia:cp_026
+cp_026,Vieste,DeepLabV3+,21.79,32.5,10.71,1,sandy,foggia,sandy,foggia:cp_026
+cp_027,Vieste,Canny-Otsu,13.17,-12.5,-25.67,1,rocky,foggia,rocky,foggia:cp_027
+cp_027,Vieste,NDWI-Otsu,13.17,20.5,7.33,1,rocky,foggia,rocky,foggia:cp_027
+cp_027,Vieste,U-Net,13.17,-12.5,-25.67,1,rocky,foggia,rocky,foggia:cp_027
+cp_027,Vieste,DeepLabV3+,13.17,-12.5,-25.67,1,rocky,foggia,rocky,foggia:cp_027
+cp_028,Vieste,Canny-Otsu,-171.17,-177.5,-6.3300000000000125,5,rocky,foggia,rocky,foggia:cp_028
+cp_028,Vieste,NDWI-Otsu,-171.17,-146.5,24.669999999999987,3,rocky,foggia,rocky,foggia:cp_028
+cp_028,Vieste,U-Net,-171.17,-133.5,37.66999999999999,2,rocky,foggia,rocky,foggia:cp_028
+cp_028,Vieste,DeepLabV3+,-171.17,96.5,267.66999999999996,1,rocky,foggia,rocky,foggia:cp_028
+cp_029,Vieste,Canny-Otsu,2.55,-23.5,-26.05,1,sandy,foggia,sandy,foggia:cp_029
+cp_029,Vieste,NDWI-Otsu,2.55,-23.5,-26.05,1,sandy,foggia,sandy,foggia:cp_029
+cp_029,Vieste,U-Net,2.55,-23.5,-26.05,1,sandy,foggia,sandy,foggia:cp_029
+cp_029,Vieste,DeepLabV3+,2.55,7.5,4.95,1,sandy,foggia,sandy,foggia:cp_029
+cp_030,Vieste,Canny-Otsu,-125.75,-113.5,12.25,1,rocky,foggia,rocky,foggia:cp_030
+cp_030,Vieste,NDWI-Otsu,-125.75,-113.5,12.25,1,rocky,foggia,rocky,foggia:cp_030
+cp_030,Vieste,U-Net,-125.75,-143.5,-17.75,1,rocky,foggia,rocky,foggia:cp_030
+cp_030,Vieste,DeepLabV3+,-125.75,-143.5,-17.75,1,rocky,foggia,rocky,foggia:cp_030
+cp_031,Vieste,Canny-Otsu,-155.41,-108.5,46.91,3,rocky,foggia,rocky,foggia:cp_031
+cp_031,Vieste,NDWI-Otsu,-155.41,-18.5,136.91,1,rocky,foggia,rocky,foggia:cp_031
+cp_031,Vieste,U-Net,-155.41,-78.5,76.91,1,rocky,foggia,rocky,foggia:cp_031
+cp_031,Vieste,DeepLabV3+,-155.41,-78.5,76.91,1,rocky,foggia,rocky,foggia:cp_031
+cp_032,Vieste,Canny-Otsu,-45.18,-33.5,11.68,1,rocky,foggia,rocky,foggia:cp_032
+cp_032,Vieste,NDWI-Otsu,-45.18,-33.5,11.68,1,rocky,foggia,rocky,foggia:cp_032
+cp_032,Vieste,U-Net,-45.18,-23.5,21.68,1,rocky,foggia,rocky,foggia:cp_032
+cp_032,Vieste,DeepLabV3+,-45.18,13.5,58.68,1,rocky,foggia,rocky,foggia:cp_032
+cp_033,Mattinata,Canny-Otsu,-20.14,-32.5,-12.36,1,rocky,foggia,rocky,foggia:cp_033
+cp_033,Mattinata,NDWI-Otsu,-20.14,1.5,21.64,1,rocky,foggia,rocky,foggia:cp_033
+cp_033,Mattinata,U-Net,-20.14,1.5,21.64,1,rocky,foggia,rocky,foggia:cp_033
+cp_033,Mattinata,DeepLabV3+,-20.14,1.5,21.64,1,rocky,foggia,rocky,foggia:cp_033
+cp_034,Mattinata,Canny-Otsu,12.16,11.5,-0.6600000000000001,1,rocky,foggia,rocky,foggia:cp_034
+cp_034,Mattinata,NDWI-Otsu,12.16,11.5,-0.6600000000000001,1,rocky,foggia,rocky,foggia:cp_034
+cp_034,Mattinata,U-Net,12.16,11.5,-0.6600000000000001,1,rocky,foggia,rocky,foggia:cp_034
+cp_034,Mattinata,DeepLabV3+,12.16,41.5,29.34,1,rocky,foggia,rocky,foggia:cp_034
+cp_035,Mattinata,Canny-Otsu,-46.3,-30.5,15.799999999999997,1,rocky,foggia,rocky,foggia:cp_035
+cp_035,Mattinata,NDWI-Otsu,-46.3,-30.5,15.799999999999997,1,rocky,foggia,rocky,foggia:cp_035
+cp_035,Mattinata,U-Net,-46.3,-61.5,-15.200000000000003,1,rocky,foggia,rocky,foggia:cp_035
+cp_035,Mattinata,DeepLabV3+,-46.3,-30.5,15.799999999999997,1,rocky,foggia,rocky,foggia:cp_035
+cp_036,Mattinata,Canny-Otsu,-0.71,-2.5,-1.79,1,sandy,foggia,sandy,foggia:cp_036
+cp_036,Mattinata,NDWI-Otsu,-0.71,-2.5,-1.79,1,sandy,foggia,sandy,foggia:cp_036
+cp_036,Mattinata,U-Net,-0.71,-2.5,-1.79,1,sandy,foggia,sandy,foggia:cp_036
+cp_036,Mattinata,DeepLabV3+,-0.71,-2.5,-1.79,1,sandy,foggia,sandy,foggia:cp_036
+cp_037,Mattinata,Canny-Otsu,17.21,7.5,-9.71,1,sandy,foggia,sandy,foggia:cp_037
+cp_037,Mattinata,NDWI-Otsu,17.21,7.5,-9.71,1,sandy,foggia,sandy,foggia:cp_037
+cp_037,Mattinata,U-Net,17.21,7.5,-9.71,1,sandy,foggia,sandy,foggia:cp_037
+cp_037,Mattinata,DeepLabV3+,17.21,7.5,-9.71,1,sandy,foggia,sandy,foggia:cp_037
+cp_038,Monte Sant'Angelo,Canny-Otsu,20.31,12.5,-7.809999999999999,1,rocky,foggia,rocky,foggia:cp_038
+cp_038,Monte Sant'Angelo,NDWI-Otsu,20.31,12.5,-7.809999999999999,1,rocky,foggia,rocky,foggia:cp_038
+cp_038,Monte Sant'Angelo,U-Net,20.31,12.5,-7.809999999999999,1,rocky,foggia,rocky,foggia:cp_038
+cp_038,Monte Sant'Angelo,DeepLabV3+,20.31,12.5,-7.809999999999999,1,rocky,foggia,rocky,foggia:cp_038
+cp_039,Monte Sant'Angelo,Canny-Otsu,-69.21,-67.5,1.7099999999999937,1,sandy,foggia,sandy,foggia:cp_039
+cp_039,Monte Sant'Angelo,NDWI-Otsu,-69.21,-67.5,1.7099999999999937,1,sandy,foggia,sandy,foggia:cp_039
+cp_039,Monte Sant'Angelo,U-Net,-69.21,-67.5,1.7099999999999937,1,sandy,foggia,sandy,foggia:cp_039
+cp_039,Monte Sant'Angelo,DeepLabV3+,-69.21,-50.5,18.709999999999994,1,sandy,foggia,sandy,foggia:cp_039
+cp_040,Manfredonia,Canny-Otsu,-13.39,-19.5,-6.109999999999999,3,artificial,foggia,artificial,foggia:cp_040
+cp_040,Manfredonia,NDWI-Otsu,-13.39,-19.5,-6.109999999999999,1,artificial,foggia,artificial,foggia:cp_040
+cp_040,Manfredonia,U-Net,-13.39,-19.5,-6.109999999999999,1,artificial,foggia,artificial,foggia:cp_040
+cp_040,Manfredonia,DeepLabV3+,-13.39,-19.5,-6.109999999999999,1,artificial,foggia,artificial,foggia:cp_040
+cp_041,Manfredonia,Canny-Otsu,-117.89,,,0,artificial,foggia,artificial,foggia:cp_041
+cp_041,Manfredonia,NDWI-Otsu,-117.89,-18.5,99.39,2,artificial,foggia,artificial,foggia:cp_041
+cp_041,Manfredonia,U-Net,-117.89,,,0,artificial,foggia,artificial,foggia:cp_041
+cp_041,Manfredonia,DeepLabV3+,-117.89,,,0,artificial,foggia,artificial,foggia:cp_041
+cp_042,Manfredonia,Canny-Otsu,92.84,92.5,-0.3400000000000034,1,artificial,foggia,artificial,foggia:cp_042
+cp_042,Manfredonia,NDWI-Otsu,92.84,92.5,-0.3400000000000034,1,artificial,foggia,artificial,foggia:cp_042
+cp_042,Manfredonia,U-Net,92.84,92.5,-0.3400000000000034,1,artificial,foggia,artificial,foggia:cp_042
+cp_042,Manfredonia,DeepLabV3+,92.84,92.5,-0.3400000000000034,1,artificial,foggia,artificial,foggia:cp_042
+cp_043,Manfredonia,Canny-Otsu,2.32,-6.5,-8.82,1,sandy,foggia,sandy,foggia:cp_043
+cp_043,Manfredonia,NDWI-Otsu,2.32,-6.5,-8.82,1,sandy,foggia,sandy,foggia:cp_043
+cp_043,Manfredonia,U-Net,2.32,-6.5,-8.82,1,sandy,foggia,sandy,foggia:cp_043
+cp_043,Manfredonia,DeepLabV3+,2.32,-6.5,-8.82,1,sandy,foggia,sandy,foggia:cp_043
+cp_044,Manfredonia,Canny-Otsu,9.98,4.5,-5.48,1,sandy,foggia,sandy,foggia:cp_044
+cp_044,Manfredonia,NDWI-Otsu,9.98,4.5,-5.48,1,sandy,foggia,sandy,foggia:cp_044
+cp_044,Manfredonia,U-Net,9.98,4.5,-5.48,1,sandy,foggia,sandy,foggia:cp_044
+cp_044,Manfredonia,DeepLabV3+,9.98,4.5,-5.48,1,sandy,foggia,sandy,foggia:cp_044
+cp_045,Manfredonia,Canny-Otsu,4.76,10.5,5.74,1,sandy,foggia,sandy,foggia:cp_045
+cp_045,Manfredonia,NDWI-Otsu,4.76,10.5,5.74,1,sandy,foggia,sandy,foggia:cp_045
+cp_045,Manfredonia,U-Net,4.76,10.5,5.74,1,sandy,foggia,sandy,foggia:cp_045
+cp_045,Manfredonia,DeepLabV3+,4.76,41.5,36.74,1,sandy,foggia,sandy,foggia:cp_045
+cp_046,Manfredonia,Canny-Otsu,10.21,17.5,7.289999999999999,1,sandy,foggia,sandy,foggia:cp_046
+cp_046,Manfredonia,NDWI-Otsu,10.21,17.5,7.289999999999999,1,sandy,foggia,sandy,foggia:cp_046
+cp_046,Manfredonia,U-Net,10.21,17.5,7.289999999999999,1,sandy,foggia,sandy,foggia:cp_046
+cp_046,Manfredonia,DeepLabV3+,10.21,49.5,39.29,1,sandy,foggia,sandy,foggia:cp_046
+cp_047,Zapponeta,Canny-Otsu,-12.97,-22.5,-9.53,1,sandy,foggia,sandy,foggia:cp_047
+cp_047,Zapponeta,NDWI-Otsu,-12.97,12.5,25.47,1,sandy,foggia,sandy,foggia:cp_047
+cp_047,Zapponeta,U-Net,-12.97,-22.5,-9.53,1,sandy,foggia,sandy,foggia:cp_047
+cp_047,Zapponeta,DeepLabV3+,-12.97,-22.5,-9.53,1,sandy,foggia,sandy,foggia:cp_047
+cp_048,Zapponeta,Canny-Otsu,2.71,-17.5,-20.21,1,artificial,foggia,artificial,foggia:cp_048
+cp_048,Zapponeta,NDWI-Otsu,2.71,19.5,16.79,1,artificial,foggia,artificial,foggia:cp_048
+cp_048,Zapponeta,U-Net,2.71,19.5,16.79,1,artificial,foggia,artificial,foggia:cp_048
+cp_048,Zapponeta,DeepLabV3+,2.71,-17.5,-20.21,1,artificial,foggia,artificial,foggia:cp_048
+cp_049,Zapponeta,Canny-Otsu,15.89,25.5,9.61,1,sandy,foggia,sandy,foggia:cp_049
+cp_049,Zapponeta,NDWI-Otsu,15.89,56.5,40.61,1,sandy,foggia,sandy,foggia:cp_049
+cp_049,Zapponeta,U-Net,15.89,56.5,40.61,1,sandy,foggia,sandy,foggia:cp_049
+cp_049,Zapponeta,DeepLabV3+,15.89,56.5,40.61,1,sandy,foggia,sandy,foggia:cp_049
+cp_050,Zapponeta,Canny-Otsu,-3.98,21.5,25.48,1,sandy,foggia,sandy,foggia:cp_050
+cp_050,Zapponeta,NDWI-Otsu,-3.98,21.5,25.48,1,sandy,foggia,sandy,foggia:cp_050
+cp_050,Zapponeta,U-Net,-3.98,21.5,25.48,1,sandy,foggia,sandy,foggia:cp_050
+cp_050,Zapponeta,DeepLabV3+,-3.98,21.5,25.48,1,sandy,foggia,sandy,foggia:cp_050
+cp_001,Margherita di Savoia,Canny-Otsu,7.91,28.5,20.59,2,sandy,bat,sandy,bat:cp_001
+cp_001,Margherita di Savoia,NDWI-Otsu,7.91,28.5,20.59,1,sandy,bat,sandy,bat:cp_001
+cp_001,Margherita di Savoia,U-Net,7.91,28.5,20.59,1,sandy,bat,sandy,bat:cp_001
+cp_001,Margherita di Savoia,DeepLabV3+,7.91,61.5,53.59,1,sandy,bat,sandy,bat:cp_001
+cp_002,Margherita di Savoia,Canny-Otsu,84.03,79.5,-4.530000000000001,1,artificial,bat,artificial,bat:cp_002
+cp_002,Margherita di Savoia,NDWI-Otsu,84.03,103.5,19.47,1,artificial,bat,artificial,bat:cp_002
+cp_002,Margherita di Savoia,U-Net,84.03,103.5,19.47,1,artificial,bat,artificial,bat:cp_002
+cp_002,Margherita di Savoia,DeepLabV3+,84.03,135.5,51.47,1,artificial,bat,artificial,bat:cp_002
+cp_003,Margherita di Savoia,Canny-Otsu,-14.76,-3.5,11.26,1,artificial,bat,artificial,bat:cp_003
+cp_003,Margherita di Savoia,NDWI-Otsu,-14.76,13.5,28.259999999999998,1,artificial,bat,artificial,bat:cp_003
+cp_003,Margherita di Savoia,U-Net,-14.76,13.5,28.259999999999998,1,artificial,bat,artificial,bat:cp_003
+cp_003,Margherita di Savoia,DeepLabV3+,-14.76,47.5,62.26,1,artificial,bat,artificial,bat:cp_003
+cp_004,Margherita di Savoia,Canny-Otsu,0.12,23.5,23.38,1,artificial,bat,artificial,bat:cp_004
+cp_004,Margherita di Savoia,NDWI-Otsu,0.12,23.5,23.38,1,artificial,bat,artificial,bat:cp_004
+cp_004,Margherita di Savoia,U-Net,0.12,-10.5,-10.62,1,artificial,bat,artificial,bat:cp_004
+cp_004,Margherita di Savoia,DeepLabV3+,0.12,23.5,23.38,1,artificial,bat,artificial,bat:cp_004
+cp_005,Margherita di Savoia,Canny-Otsu,-1.38,31.5,32.88,1,sandy,bat,sandy,bat:cp_005
+cp_005,Margherita di Savoia,NDWI-Otsu,-1.38,49.5,50.88,1,sandy,bat,sandy,bat:cp_005
+cp_005,Margherita di Savoia,U-Net,-1.38,31.5,32.88,1,sandy,bat,sandy,bat:cp_005
+cp_005,Margherita di Savoia,DeepLabV3+,-1.38,31.5,32.88,1,sandy,bat,sandy,bat:cp_005
+cp_006,Margherita di Savoia,Canny-Otsu,-0.26,7.5,7.76,1,sandy,bat,sandy,bat:cp_006
+cp_006,Margherita di Savoia,NDWI-Otsu,-0.26,37.5,37.76,1,sandy,bat,sandy,bat:cp_006
+cp_006,Margherita di Savoia,U-Net,-0.26,37.5,37.76,1,sandy,bat,sandy,bat:cp_006
+cp_006,Margherita di Savoia,DeepLabV3+,-0.26,37.5,37.76,1,sandy,bat,sandy,bat:cp_006
+cp_007,Margherita di Savoia,Canny-Otsu,2.34,33.5,31.16,1,sandy,bat,sandy,bat:cp_007
+cp_007,Margherita di Savoia,NDWI-Otsu,2.34,66.5,64.16,1,sandy,bat,sandy,bat:cp_007
+cp_007,Margherita di Savoia,U-Net,2.34,33.5,31.16,1,sandy,bat,sandy,bat:cp_007
+cp_007,Margherita di Savoia,DeepLabV3+,2.34,33.5,31.16,1,sandy,bat,sandy,bat:cp_007
+cp_008,Margherita di Savoia,Canny-Otsu,45.81,79.5,33.69,1,sandy,bat,sandy,bat:cp_008
+cp_008,Margherita di Savoia,NDWI-Otsu,45.81,79.5,33.69,1,sandy,bat,sandy,bat:cp_008
+cp_008,Margherita di Savoia,U-Net,45.81,79.5,33.69,1,sandy,bat,sandy,bat:cp_008
+cp_008,Margherita di Savoia,DeepLabV3+,45.81,81.5,35.69,1,sandy,bat,sandy,bat:cp_008
+cp_009,Margherita di Savoia,Canny-Otsu,0.48,29.5,29.02,1,sandy,bat,sandy,bat:cp_009
+cp_009,Margherita di Savoia,NDWI-Otsu,0.48,52.5,52.02,1,sandy,bat,sandy,bat:cp_009
+cp_009,Margherita di Savoia,U-Net,0.48,29.5,29.02,1,sandy,bat,sandy,bat:cp_009
+cp_009,Margherita di Savoia,DeepLabV3+,0.48,29.5,29.02,1,sandy,bat,sandy,bat:cp_009
+cp_010,Margherita di Savoia,Canny-Otsu,32.8,5.5,-27.299999999999997,2,sandy,bat,sandy,bat:cp_010
+cp_010,Margherita di Savoia,NDWI-Otsu,32.8,51.5,18.700000000000003,2,sandy,bat,sandy,bat:cp_010
+cp_010,Margherita di Savoia,U-Net,32.8,38.5,5.700000000000003,2,sandy,bat,sandy,bat:cp_010
+cp_010,Margherita di Savoia,DeepLabV3+,32.8,71.5,38.7,1,sandy,bat,sandy,bat:cp_010
+cp_011,Margherita di Savoia,Canny-Otsu,52.29,56.5,4.210000000000001,1,sandy,bat,sandy,bat:cp_011
+cp_011,Margherita di Savoia,NDWI-Otsu,52.29,72.5,20.21,1,sandy,bat,sandy,bat:cp_011
+cp_011,Margherita di Savoia,U-Net,52.29,56.5,4.210000000000001,1,sandy,bat,sandy,bat:cp_011
+cp_011,Margherita di Savoia,DeepLabV3+,52.29,108.5,56.21,1,sandy,bat,sandy,bat:cp_011
+cp_012,Margherita di Savoia,Canny-Otsu,2.24,17.5,15.26,1,sandy,bat,sandy,bat:cp_012
+cp_012,Margherita di Savoia,NDWI-Otsu,2.24,17.5,15.26,1,sandy,bat,sandy,bat:cp_012
+cp_012,Margherita di Savoia,U-Net,2.24,17.5,15.26,1,sandy,bat,sandy,bat:cp_012
+cp_012,Margherita di Savoia,DeepLabV3+,2.24,40.5,38.26,1,sandy,bat,sandy,bat:cp_012
+cp_013,Margherita di Savoia,Canny-Otsu,1.83,-8.5,-10.33,1,sandy,bat,sandy,bat:cp_013
+cp_013,Margherita di Savoia,NDWI-Otsu,1.83,27.5,25.67,1,sandy,bat,sandy,bat:cp_013
+cp_013,Margherita di Savoia,U-Net,1.83,27.5,25.67,1,sandy,bat,sandy,bat:cp_013
+cp_013,Margherita di Savoia,DeepLabV3+,1.83,27.5,25.67,1,sandy,bat,sandy,bat:cp_013
+cp_014,Margherita di Savoia,Canny-Otsu,6.77,10.5,3.7300000000000004,1,sandy,bat,sandy,bat:cp_014
+cp_014,Margherita di Savoia,NDWI-Otsu,6.77,25.5,18.73,1,sandy,bat,sandy,bat:cp_014
+cp_014,Margherita di Savoia,U-Net,6.77,10.5,3.7300000000000004,1,sandy,bat,sandy,bat:cp_014
+cp_014,Margherita di Savoia,DeepLabV3+,6.77,25.5,18.73,1,sandy,bat,sandy,bat:cp_014
+cp_015,Margherita di Savoia,Canny-Otsu,-12.3,-10.5,1.8000000000000007,1,sandy,bat,sandy,bat:cp_015
+cp_015,Margherita di Savoia,NDWI-Otsu,-12.3,22.5,34.8,1,sandy,bat,sandy,bat:cp_015
+cp_015,Margherita di Savoia,U-Net,-12.3,-10.5,1.8000000000000007,1,sandy,bat,sandy,bat:cp_015
+cp_015,Margherita di Savoia,DeepLabV3+,-12.3,22.5,34.8,1,sandy,bat,sandy,bat:cp_015
+cp_016,Margherita di Savoia,Canny-Otsu,-99.74,-103.5,-3.760000000000005,1,sandy,bat,sandy,bat:cp_016
+cp_016,Margherita di Savoia,NDWI-Otsu,-99.74,-71.5,28.239999999999995,1,sandy,bat,sandy,bat:cp_016
+cp_016,Margherita di Savoia,U-Net,-99.74,-71.5,28.239999999999995,1,sandy,bat,sandy,bat:cp_016
+cp_016,Margherita di Savoia,DeepLabV3+,-99.74,-71.5,28.239999999999995,1,sandy,bat,sandy,bat:cp_016
+cp_017,Margherita di Savoia,Canny-Otsu,-48.58,-208.5,-159.92000000000002,1,river,bat,artificial,bat:cp_017
+cp_017,Margherita di Savoia,NDWI-Otsu,-48.58,-176.5,-127.92,3,river,bat,artificial,bat:cp_017
+cp_017,Margherita di Savoia,U-Net,-48.58,-145.5,-96.92,1,river,bat,artificial,bat:cp_017
+cp_017,Margherita di Savoia,DeepLabV3+,-48.58,-176.5,-127.92,1,river,bat,artificial,bat:cp_017
+cp_018,Barletta,Canny-Otsu,-99.42,-72.5,26.92,1,sandy,bat,sandy,bat:cp_018
+cp_018,Barletta,NDWI-Otsu,-99.42,-72.5,26.92,1,sandy,bat,sandy,bat:cp_018
+cp_018,Barletta,U-Net,-99.42,-72.5,26.92,1,sandy,bat,sandy,bat:cp_018
+cp_018,Barletta,DeepLabV3+,-99.42,-105.5,-6.079999999999998,1,sandy,bat,sandy,bat:cp_018
+cp_019,Barletta,Canny-Otsu,-33.19,-22.5,10.689999999999998,1,sandy,bat,sandy,bat:cp_019
+cp_019,Barletta,NDWI-Otsu,-33.19,-22.5,10.689999999999998,1,sandy,bat,sandy,bat:cp_019
+cp_019,Barletta,U-Net,-33.19,-22.5,10.689999999999998,1,sandy,bat,sandy,bat:cp_019
+cp_019,Barletta,DeepLabV3+,-33.19,-22.5,10.689999999999998,1,sandy,bat,sandy,bat:cp_019
+cp_020,Barletta,Canny-Otsu,0.51,5.5,4.99,1,sandy,bat,sandy,bat:cp_020
+cp_020,Barletta,NDWI-Otsu,0.51,5.5,4.99,1,sandy,bat,sandy,bat:cp_020
+cp_020,Barletta,U-Net,0.51,5.5,4.99,1,sandy,bat,sandy,bat:cp_020
+cp_020,Barletta,DeepLabV3+,0.51,5.5,4.99,1,sandy,bat,sandy,bat:cp_020
+cp_021,Barletta,Canny-Otsu,14.2,26.5,12.3,1,sandy,bat,sandy,bat:cp_021
+cp_021,Barletta,NDWI-Otsu,14.2,26.5,12.3,1,sandy,bat,sandy,bat:cp_021
+cp_021,Barletta,U-Net,14.2,26.5,12.3,1,sandy,bat,sandy,bat:cp_021
+cp_021,Barletta,DeepLabV3+,14.2,26.5,12.3,1,sandy,bat,sandy,bat:cp_021
+cp_022,Barletta,Canny-Otsu,-7.38,-20.5,-13.120000000000001,1,sandy,bat,sandy,bat:cp_022
+cp_022,Barletta,NDWI-Otsu,-7.38,15.5,22.88,1,sandy,bat,sandy,bat:cp_022
+cp_022,Barletta,U-Net,-7.38,15.5,22.88,1,sandy,bat,sandy,bat:cp_022
+cp_022,Barletta,DeepLabV3+,-7.38,15.5,22.88,1,sandy,bat,sandy,bat:cp_022
+cp_023,Barletta,Canny-Otsu,13.14,19.5,6.359999999999999,1,sandy,bat,sandy,bat:cp_023
+cp_023,Barletta,NDWI-Otsu,13.14,19.5,6.359999999999999,1,sandy,bat,sandy,bat:cp_023
+cp_023,Barletta,U-Net,13.14,19.5,6.359999999999999,1,sandy,bat,sandy,bat:cp_023
+cp_023,Barletta,DeepLabV3+,13.14,19.5,6.359999999999999,1,sandy,bat,sandy,bat:cp_023
+cp_024,Barletta,Canny-Otsu,22.26,31.5,9.239999999999998,1,sandy,bat,sandy,bat:cp_024
+cp_024,Barletta,NDWI-Otsu,22.26,31.5,9.239999999999998,1,sandy,bat,sandy,bat:cp_024
+cp_024,Barletta,U-Net,22.26,31.5,9.239999999999998,1,sandy,bat,sandy,bat:cp_024
+cp_024,Barletta,DeepLabV3+,22.26,31.5,9.239999999999998,1,sandy,bat,sandy,bat:cp_024
+cp_025,Barletta,Canny-Otsu,19.66,32.5,12.84,1,sandy,bat,sandy,bat:cp_025
+cp_025,Barletta,NDWI-Otsu,19.66,32.5,12.84,1,sandy,bat,sandy,bat:cp_025
+cp_025,Barletta,U-Net,19.66,32.5,12.84,1,sandy,bat,sandy,bat:cp_025
+cp_025,Barletta,DeepLabV3+,19.66,32.5,12.84,1,sandy,bat,sandy,bat:cp_025
+cp_026,Barletta,Canny-Otsu,43.63,60.5,16.869999999999997,1,artificial,bat,artificial,bat:cp_026
+cp_026,Barletta,NDWI-Otsu,43.63,60.5,16.869999999999997,1,artificial,bat,artificial,bat:cp_026
+cp_026,Barletta,U-Net,43.63,60.5,16.869999999999997,1,artificial,bat,artificial,bat:cp_026
+cp_026,Barletta,DeepLabV3+,43.63,60.5,16.869999999999997,1,artificial,bat,artificial,bat:cp_026
+cp_027,Barletta,Canny-Otsu,-0.31,2.5,2.81,1,sandy,bat,sandy,bat:cp_027
+cp_027,Barletta,NDWI-Otsu,-0.31,2.5,2.81,1,sandy,bat,sandy,bat:cp_027
+cp_027,Barletta,U-Net,-0.31,2.5,2.81,1,sandy,bat,sandy,bat:cp_027
+cp_027,Barletta,DeepLabV3+,-0.31,2.5,2.81,1,sandy,bat,sandy,bat:cp_027
+cp_028,Barletta,Canny-Otsu,9.43,34.5,25.07,1,rocky,bat,rocky,bat:cp_028
+cp_028,Barletta,NDWI-Otsu,9.43,34.5,25.07,1,rocky,bat,rocky,bat:cp_028
+cp_028,Barletta,U-Net,9.43,34.5,25.07,1,rocky,bat,rocky,bat:cp_028
+cp_028,Barletta,DeepLabV3+,9.43,34.5,25.07,1,rocky,bat,rocky,bat:cp_028
+cp_029,Barletta,Canny-Otsu,-9.25,0.5,9.75,1,sandy,bat,sandy,bat:cp_029
+cp_029,Barletta,NDWI-Otsu,-9.25,0.5,9.75,1,sandy,bat,sandy,bat:cp_029
+cp_029,Barletta,U-Net,-9.25,0.5,9.75,1,sandy,bat,sandy,bat:cp_029
+cp_029,Barletta,DeepLabV3+,-9.25,0.5,9.75,1,sandy,bat,sandy,bat:cp_029
+cp_030,Barletta,Canny-Otsu,-15.44,2.5,17.939999999999998,1,sandy,bat,sandy,bat:cp_030
+cp_030,Barletta,NDWI-Otsu,-15.44,2.5,17.939999999999998,1,sandy,bat,sandy,bat:cp_030
+cp_030,Barletta,U-Net,-15.44,2.5,17.939999999999998,1,sandy,bat,sandy,bat:cp_030
+cp_030,Barletta,DeepLabV3+,-15.44,2.5,17.939999999999998,1,sandy,bat,sandy,bat:cp_030
+cp_031,Barletta,Canny-Otsu,7.9,15.5,7.6,1,sandy,bat,sandy,bat:cp_031
+cp_031,Barletta,NDWI-Otsu,7.9,34.5,26.6,1,sandy,bat,sandy,bat:cp_031
+cp_031,Barletta,U-Net,7.9,34.5,26.6,1,sandy,bat,sandy,bat:cp_031
+cp_031,Barletta,DeepLabV3+,7.9,34.5,26.6,1,sandy,bat,sandy,bat:cp_031
+cp_032,Trani,Canny-Otsu,-1.06,24.5,25.56,1,sandy,bat,sandy,bat:cp_032
+cp_032,Trani,NDWI-Otsu,-1.06,24.5,25.56,1,sandy,bat,sandy,bat:cp_032
+cp_032,Trani,U-Net,-1.06,24.5,25.56,1,sandy,bat,sandy,bat:cp_032
+cp_032,Trani,DeepLabV3+,-1.06,24.5,25.56,1,sandy,bat,sandy,bat:cp_032
+cp_033,Trani,Canny-Otsu,7.84,28.5,20.66,1,sandy,bat,sandy,bat:cp_033
+cp_033,Trani,NDWI-Otsu,7.84,38.5,30.66,1,sandy,bat,sandy,bat:cp_033
+cp_033,Trani,U-Net,7.84,38.5,30.66,1,sandy,bat,sandy,bat:cp_033
+cp_033,Trani,DeepLabV3+,7.84,28.5,20.66,1,sandy,bat,sandy,bat:cp_033
+cp_034,Trani,Canny-Otsu,9.9,32.5,22.6,1,artificial,bat,artificial,bat:cp_034
+cp_034,Trani,NDWI-Otsu,9.9,32.5,22.6,1,artificial,bat,artificial,bat:cp_034
+cp_034,Trani,U-Net,9.9,32.5,22.6,1,artificial,bat,artificial,bat:cp_034
+cp_034,Trani,DeepLabV3+,9.9,32.5,22.6,1,artificial,bat,artificial,bat:cp_034
+cp_035,Trani,Canny-Otsu,37.97,39.5,1.5300000000000011,1,artificial,bat,artificial,bat:cp_035
+cp_035,Trani,NDWI-Otsu,37.97,71.5,33.53,1,artificial,bat,artificial,bat:cp_035
+cp_035,Trani,U-Net,37.97,39.5,1.5300000000000011,1,artificial,bat,artificial,bat:cp_035
+cp_035,Trani,DeepLabV3+,37.97,39.5,1.5300000000000011,1,artificial,bat,artificial,bat:cp_035
+cp_036,Trani,Canny-Otsu,46.19,53.5,7.310000000000002,1,rocky,bat,rocky,bat:cp_036
+cp_036,Trani,NDWI-Otsu,46.19,82.5,36.31,1,rocky,bat,rocky,bat:cp_036
+cp_036,Trani,U-Net,46.19,20.5,-25.689999999999998,1,rocky,bat,rocky,bat:cp_036
+cp_036,Trani,DeepLabV3+,46.19,20.5,-25.689999999999998,1,rocky,bat,rocky,bat:cp_036
+cp_037,Trani,Canny-Otsu,-2.58,20.5,23.08,1,sandy,bat,sandy,bat:cp_037
+cp_037,Trani,NDWI-Otsu,-2.58,20.5,23.08,3,sandy,bat,sandy,bat:cp_037
+cp_037,Trani,U-Net,-2.58,51.5,54.08,1,sandy,bat,sandy,bat:cp_037
+cp_037,Trani,DeepLabV3+,-2.58,51.5,54.08,1,sandy,bat,sandy,bat:cp_037
+cp_038,Trani,Canny-Otsu,-4.79,-24.5,-19.71,1,artificial,bat,artificial,bat:cp_038
+cp_038,Trani,NDWI-Otsu,-4.79,14.5,19.29,1,artificial,bat,artificial,bat:cp_038
+cp_038,Trani,U-Net,-4.79,14.5,19.29,1,artificial,bat,artificial,bat:cp_038
+cp_038,Trani,DeepLabV3+,-4.79,20.5,25.29,1,artificial,bat,artificial,bat:cp_038
+cp_039,Trani,Canny-Otsu,-147.21,-147.5,-0.28999999999999204,1,sandy,bat,sandy,bat:cp_039
+cp_039,Trani,NDWI-Otsu,-147.21,-117.5,29.710000000000008,1,sandy,bat,sandy,bat:cp_039
+cp_039,Trani,U-Net,-147.21,-117.5,29.710000000000008,1,sandy,bat,sandy,bat:cp_039
+cp_039,Trani,DeepLabV3+,-147.21,-147.5,-0.28999999999999204,1,sandy,bat,sandy,bat:cp_039
+cp_040,Trani,Canny-Otsu,168.71,199.5,30.789999999999992,1,artificial,bat,artificial,bat:cp_040
+cp_040,Trani,NDWI-Otsu,168.71,199.5,30.789999999999992,1,artificial,bat,artificial,bat:cp_040
+cp_040,Trani,U-Net,168.71,199.5,30.789999999999992,1,artificial,bat,artificial,bat:cp_040
+cp_040,Trani,DeepLabV3+,168.71,162.5,-6.210000000000008,1,artificial,bat,artificial,bat:cp_040
+cp_041,Trani,Canny-Otsu,103.93,112.5,8.569999999999993,1,rocky,bat,rocky,bat:cp_041
+cp_041,Trani,NDWI-Otsu,103.93,112.5,8.569999999999993,3,rocky,bat,rocky,bat:cp_041
+cp_041,Trani,U-Net,103.93,112.5,8.569999999999993,1,rocky,bat,rocky,bat:cp_041
+cp_041,Trani,DeepLabV3+,103.93,112.5,8.569999999999993,1,rocky,bat,rocky,bat:cp_041
+cp_042,Trani,Canny-Otsu,40.0,80.5,40.5,1,rocky,bat,rocky,bat:cp_042
+cp_042,Trani,NDWI-Otsu,40.0,80.5,40.5,1,rocky,bat,rocky,bat:cp_042
+cp_042,Trani,U-Net,40.0,80.5,40.5,1,rocky,bat,rocky,bat:cp_042
+cp_042,Trani,DeepLabV3+,40.0,80.5,40.5,1,rocky,bat,rocky,bat:cp_042
+cp_043,Trani,Canny-Otsu,3.87,20.5,16.63,1,sandy,bat,sandy,bat:cp_043
+cp_043,Trani,NDWI-Otsu,3.87,20.5,16.63,1,sandy,bat,sandy,bat:cp_043
+cp_043,Trani,U-Net,3.87,20.5,16.63,1,sandy,bat,sandy,bat:cp_043
+cp_043,Trani,DeepLabV3+,3.87,20.5,16.63,1,sandy,bat,sandy,bat:cp_043
+cp_044,Bisceglie,Canny-Otsu,105.03,238.5,133.47,1,artificial,bat,artificial,bat:cp_044
+cp_044,Bisceglie,NDWI-Otsu,105.03,238.5,133.47,1,artificial,bat,artificial,bat:cp_044
+cp_044,Bisceglie,U-Net,105.03,203.5,98.47,3,artificial,bat,artificial,bat:cp_044
+cp_044,Bisceglie,DeepLabV3+,105.03,169.5,64.47,1,artificial,bat,artificial,bat:cp_044
+cp_045,Bisceglie,Canny-Otsu,-77.85,-40.5,37.349999999999994,1,sandy,bat,sandy,bat:cp_045
+cp_045,Bisceglie,NDWI-Otsu,-77.85,-40.5,37.349999999999994,1,sandy,bat,sandy,bat:cp_045
+cp_045,Bisceglie,U-Net,-77.85,-40.5,37.349999999999994,1,sandy,bat,sandy,bat:cp_045
+cp_045,Bisceglie,DeepLabV3+,-77.85,-70.5,7.349999999999994,1,sandy,bat,sandy,bat:cp_045
+cp_046,Bisceglie,Canny-Otsu,-53.34,-26.5,26.840000000000003,3,sandy,bat,sandy,bat:cp_046
+cp_046,Bisceglie,NDWI-Otsu,-53.34,-26.5,26.840000000000003,3,sandy,bat,sandy,bat:cp_046
+cp_046,Bisceglie,U-Net,-53.34,-26.5,26.840000000000003,1,sandy,bat,sandy,bat:cp_046
+cp_046,Bisceglie,DeepLabV3+,-53.34,-26.5,26.840000000000003,1,sandy,bat,sandy,bat:cp_046
+cp_047,Bisceglie,Canny-Otsu,169.15,139.5,-29.650000000000006,1,artificial,bat,artificial,bat:cp_047
+cp_047,Bisceglie,NDWI-Otsu,169.15,169.5,0.3499999999999943,2,artificial,bat,artificial,bat:cp_047
+cp_047,Bisceglie,U-Net,169.15,139.5,-29.650000000000006,1,artificial,bat,artificial,bat:cp_047
+cp_047,Bisceglie,DeepLabV3+,169.15,79.5,-89.65,1,artificial,bat,artificial,bat:cp_047
+cp_048,Bisceglie,Canny-Otsu,-14.2,3.5,17.7,1,rocky,bat,rocky,bat:cp_048
+cp_048,Bisceglie,NDWI-Otsu,-14.2,34.5,48.7,1,rocky,bat,rocky,bat:cp_048
+cp_048,Bisceglie,U-Net,-14.2,3.5,17.7,1,rocky,bat,rocky,bat:cp_048
+cp_048,Bisceglie,DeepLabV3+,-14.2,3.5,17.7,1,rocky,bat,rocky,bat:cp_048
+cp_049,Bisceglie,Canny-Otsu,-98.43,-42.5,55.93000000000001,1,rocky,bat,rocky,bat:cp_049
+cp_049,Bisceglie,NDWI-Otsu,-98.43,-8.5,89.93,1,rocky,bat,rocky,bat:cp_049
+cp_049,Bisceglie,U-Net,-98.43,-42.5,55.93000000000001,1,rocky,bat,rocky,bat:cp_049
+cp_049,Bisceglie,DeepLabV3+,-98.43,-77.5,20.930000000000007,1,rocky,bat,rocky,bat:cp_049
+cp_050,Bisceglie,Canny-Otsu,-80.47,-53.5,26.97,1,rocky,bat,rocky,bat:cp_050
+cp_050,Bisceglie,NDWI-Otsu,-80.47,-38.5,41.97,1,rocky,bat,rocky,bat:cp_050
+cp_050,Bisceglie,U-Net,-80.47,-53.5,26.97,1,rocky,bat,rocky,bat:cp_050
+cp_050,Bisceglie,DeepLabV3+,-80.47,-53.5,26.97,1,rocky,bat,rocky,bat:cp_050
+cp_001,Fasano,Canny-Otsu,64.4,81.5,17.099999999999994,1,rocky,brindisi,rocky,brindisi:cp_001
+cp_001,Fasano,NDWI-Otsu,64.4,81.5,17.099999999999994,1,rocky,brindisi,rocky,brindisi:cp_001
+cp_001,Fasano,U-Net,64.4,81.5,17.099999999999994,1,rocky,brindisi,rocky,brindisi:cp_001
+cp_001,Fasano,DeepLabV3+,64.4,68.5,4.099999999999994,1,rocky,brindisi,rocky,brindisi:cp_001
+cp_002,Fasano,Canny-Otsu,30.35,37.5,7.149999999999999,3,rocky,brindisi,rocky,brindisi:cp_002
+cp_002,Fasano,NDWI-Otsu,30.35,37.5,7.149999999999999,3,rocky,brindisi,rocky,brindisi:cp_002
+cp_002,Fasano,U-Net,30.35,61.5,31.15,3,rocky,brindisi,rocky,brindisi:cp_002
+cp_002,Fasano,DeepLabV3+,30.35,61.5,31.15,1,rocky,brindisi,rocky,brindisi:cp_002
+cp_003,Fasano,Canny-Otsu,25.55,42.5,16.95,1,rocky,brindisi,rocky,brindisi:cp_003
+cp_003,Fasano,NDWI-Otsu,25.55,42.5,16.95,1,rocky,brindisi,rocky,brindisi:cp_003
+cp_003,Fasano,U-Net,25.55,42.5,16.95,1,rocky,brindisi,rocky,brindisi:cp_003
+cp_003,Fasano,DeepLabV3+,25.55,42.5,16.95,1,rocky,brindisi,rocky,brindisi:cp_003
+cp_004,Fasano,Canny-Otsu,-35.94,22.5,58.44,1,rocky,brindisi,rocky,brindisi:cp_004
+cp_004,Fasano,NDWI-Otsu,-35.94,55.5,91.44,1,rocky,brindisi,rocky,brindisi:cp_004
+cp_004,Fasano,U-Net,-35.94,22.5,58.44,1,rocky,brindisi,rocky,brindisi:cp_004
+cp_004,Fasano,DeepLabV3+,-35.94,22.5,58.44,1,rocky,brindisi,rocky,brindisi:cp_004
+cp_005,Fasano,Canny-Otsu,-40.44,-12.5,27.939999999999998,1,rocky,brindisi,rocky,brindisi:cp_005
+cp_005,Fasano,NDWI-Otsu,-40.44,-12.5,27.939999999999998,1,rocky,brindisi,rocky,brindisi:cp_005
+cp_005,Fasano,U-Net,-40.44,-12.5,27.939999999999998,1,rocky,brindisi,rocky,brindisi:cp_005
+cp_005,Fasano,DeepLabV3+,-40.44,-12.5,27.939999999999998,1,rocky,brindisi,rocky,brindisi:cp_005
+cp_006,Fasano,Canny-Otsu,2.75,19.5,16.75,1,sandy,brindisi,sandy,brindisi:cp_006
+cp_006,Fasano,NDWI-Otsu,2.75,19.5,16.75,1,sandy,brindisi,sandy,brindisi:cp_006
+cp_006,Fasano,U-Net,2.75,19.5,16.75,1,sandy,brindisi,sandy,brindisi:cp_006
+cp_006,Fasano,DeepLabV3+,2.75,55.5,52.75,1,sandy,brindisi,sandy,brindisi:cp_006
+cp_007,Fasano,Canny-Otsu,8.64,35.5,26.86,1,sandy,brindisi,sandy,brindisi:cp_007
+cp_007,Fasano,NDWI-Otsu,8.64,35.5,26.86,1,sandy,brindisi,sandy,brindisi:cp_007
+cp_007,Fasano,U-Net,8.64,35.5,26.86,1,sandy,brindisi,sandy,brindisi:cp_007
+cp_007,Fasano,DeepLabV3+,8.64,35.5,26.86,1,sandy,brindisi,sandy,brindisi:cp_007
+cp_008,Fasano,Canny-Otsu,-10.66,-5.5,5.16,1,sandy,brindisi,sandy,brindisi:cp_008
+cp_008,Fasano,NDWI-Otsu,-10.66,-5.5,5.16,1,sandy,brindisi,sandy,brindisi:cp_008
+cp_008,Fasano,U-Net,-10.66,22.5,33.16,1,sandy,brindisi,sandy,brindisi:cp_008
+cp_008,Fasano,DeepLabV3+,-10.66,22.5,33.16,1,sandy,brindisi,sandy,brindisi:cp_008
+cp_009,Ostuni,Canny-Otsu,1.27,14.5,13.23,1,sandy,brindisi,sandy,brindisi:cp_009
+cp_009,Ostuni,NDWI-Otsu,1.27,14.5,13.23,1,sandy,brindisi,sandy,brindisi:cp_009
+cp_009,Ostuni,U-Net,1.27,46.5,45.23,1,sandy,brindisi,sandy,brindisi:cp_009
+cp_009,Ostuni,DeepLabV3+,1.27,14.5,13.23,1,sandy,brindisi,sandy,brindisi:cp_009
+cp_010,Ostuni,Canny-Otsu,-18.47,-26.5,-8.030000000000001,1,sandy,brindisi,sandy,brindisi:cp_010
+cp_010,Ostuni,NDWI-Otsu,-18.47,8.5,26.97,1,sandy,brindisi,sandy,brindisi:cp_010
+cp_010,Ostuni,U-Net,-18.47,8.5,26.97,1,sandy,brindisi,sandy,brindisi:cp_010
+cp_010,Ostuni,DeepLabV3+,-18.47,18.5,36.97,1,sandy,brindisi,sandy,brindisi:cp_010
+cp_011,Ostuni,Canny-Otsu,9.96,24.5,14.54,1,rocky,brindisi,rocky,brindisi:cp_011
+cp_011,Ostuni,NDWI-Otsu,9.96,24.5,14.54,1,rocky,brindisi,rocky,brindisi:cp_011
+cp_011,Ostuni,U-Net,9.96,24.5,14.54,1,rocky,brindisi,rocky,brindisi:cp_011
+cp_011,Ostuni,DeepLabV3+,9.96,42.5,32.54,1,rocky,brindisi,rocky,brindisi:cp_011
+cp_012,Ostuni,Canny-Otsu,-0.1,14.5,14.6,1,rocky,brindisi,rocky,brindisi:cp_012
+cp_012,Ostuni,NDWI-Otsu,-0.1,14.5,14.6,1,rocky,brindisi,rocky,brindisi:cp_012
+cp_012,Ostuni,U-Net,-0.1,-6.5,-6.4,1,rocky,brindisi,rocky,brindisi:cp_012
+cp_012,Ostuni,DeepLabV3+,-0.1,47.5,47.6,1,rocky,brindisi,rocky,brindisi:cp_012
+cp_013,Ostuni,Canny-Otsu,-16.6,48.5,65.1,1,sandy,brindisi,sandy,brindisi:cp_013
+cp_013,Ostuni,NDWI-Otsu,-16.6,48.5,65.1,1,sandy,brindisi,sandy,brindisi:cp_013
+cp_013,Ostuni,U-Net,-16.6,17.5,34.1,1,sandy,brindisi,sandy,brindisi:cp_013
+cp_013,Ostuni,DeepLabV3+,-16.6,17.5,34.1,1,sandy,brindisi,sandy,brindisi:cp_013
+cp_014,Ostuni,Canny-Otsu,-27.59,29.5,57.09,1,rocky,brindisi,rocky,brindisi:cp_014
+cp_014,Ostuni,NDWI-Otsu,-27.59,29.5,57.09,1,rocky,brindisi,rocky,brindisi:cp_014
+cp_014,Ostuni,U-Net,-27.59,29.5,57.09,1,rocky,brindisi,rocky,brindisi:cp_014
+cp_014,Ostuni,DeepLabV3+,-27.59,61.5,89.09,1,rocky,brindisi,rocky,brindisi:cp_014
+cp_015,Ostuni,Canny-Otsu,53.04,73.5,20.46,1,rocky,brindisi,rocky,brindisi:cp_015
+cp_015,Ostuni,NDWI-Otsu,53.04,73.5,20.46,1,rocky,brindisi,rocky,brindisi:cp_015
+cp_015,Ostuni,U-Net,53.04,73.5,20.46,1,rocky,brindisi,rocky,brindisi:cp_015
+cp_015,Ostuni,DeepLabV3+,53.04,105.5,52.46,1,rocky,brindisi,rocky,brindisi:cp_015
+cp_016,Ostuni,Canny-Otsu,-9.29,7.5,16.79,3,rocky,brindisi,rocky,brindisi:cp_016
+cp_016,Ostuni,NDWI-Otsu,-9.29,37.5,46.79,1,rocky,brindisi,rocky,brindisi:cp_016
+cp_016,Ostuni,U-Net,-9.29,7.5,16.79,3,rocky,brindisi,rocky,brindisi:cp_016
+cp_016,Ostuni,DeepLabV3+,-9.29,37.5,46.79,1,rocky,brindisi,rocky,brindisi:cp_016
+cp_017,Carovigno,Canny-Otsu,-80.64,-11.5,69.14,1,rocky,brindisi,rocky,brindisi:cp_017
+cp_017,Carovigno,NDWI-Otsu,-80.64,-11.5,69.14,1,rocky,brindisi,rocky,brindisi:cp_017
+cp_017,Carovigno,U-Net,-80.64,-11.5,69.14,1,rocky,brindisi,rocky,brindisi:cp_017
+cp_017,Carovigno,DeepLabV3+,-80.64,56.5,137.14,1,rocky,brindisi,rocky,brindisi:cp_017
+cp_018,Carovigno,Canny-Otsu,-10.96,19.5,30.46,1,rocky,brindisi,rocky,brindisi:cp_018
+cp_018,Carovigno,NDWI-Otsu,-10.96,19.5,30.46,1,rocky,brindisi,rocky,brindisi:cp_018
+cp_018,Carovigno,U-Net,-10.96,19.5,30.46,1,rocky,brindisi,rocky,brindisi:cp_018
+cp_018,Carovigno,DeepLabV3+,-10.96,19.5,30.46,1,rocky,brindisi,rocky,brindisi:cp_018
+cp_019,Carovigno,Canny-Otsu,45.79,112.5,66.71000000000001,1,rocky,brindisi,rocky,brindisi:cp_019
+cp_019,Carovigno,NDWI-Otsu,45.79,112.5,66.71000000000001,1,rocky,brindisi,rocky,brindisi:cp_019
+cp_019,Carovigno,U-Net,45.79,93.5,47.71,1,rocky,brindisi,rocky,brindisi:cp_019
+cp_019,Carovigno,DeepLabV3+,45.79,112.5,66.71000000000001,1,rocky,brindisi,rocky,brindisi:cp_019
+cp_020,Carovigno,Canny-Otsu,-0.02,52.5,52.52,1,rocky,brindisi,rocky,brindisi:cp_020
+cp_020,Carovigno,NDWI-Otsu,-0.02,52.5,52.52,1,rocky,brindisi,rocky,brindisi:cp_020
+cp_020,Carovigno,U-Net,-0.02,52.5,52.52,1,rocky,brindisi,rocky,brindisi:cp_020
+cp_020,Carovigno,DeepLabV3+,-0.02,32.5,32.52,1,rocky,brindisi,rocky,brindisi:cp_020
+cp_021,Carovigno,Canny-Otsu,-16.93,-1.5,15.43,1,sandy,brindisi,sandy,brindisi:cp_021
+cp_021,Carovigno,NDWI-Otsu,-16.93,-1.5,15.43,1,sandy,brindisi,sandy,brindisi:cp_021
+cp_021,Carovigno,U-Net,-16.93,-9.5,7.43,1,sandy,brindisi,sandy,brindisi:cp_021
+cp_021,Carovigno,DeepLabV3+,-16.93,-9.5,7.43,1,sandy,brindisi,sandy,brindisi:cp_021
+cp_022,Carovigno,Canny-Otsu,1.07,34.5,33.43,1,sandy,brindisi,sandy,brindisi:cp_022
+cp_022,Carovigno,NDWI-Otsu,1.07,34.5,33.43,1,sandy,brindisi,sandy,brindisi:cp_022
+cp_022,Carovigno,U-Net,1.07,65.5,64.43,1,sandy,brindisi,sandy,brindisi:cp_022
+cp_022,Carovigno,DeepLabV3+,1.07,65.5,64.43,1,sandy,brindisi,sandy,brindisi:cp_022
+cp_023,Carovigno,Canny-Otsu,-2.09,-3.5,-1.4100000000000001,1,sandy,brindisi,sandy,brindisi:cp_023
+cp_023,Carovigno,NDWI-Otsu,-2.09,-3.5,-1.4100000000000001,1,sandy,brindisi,sandy,brindisi:cp_023
+cp_023,Carovigno,U-Net,-2.09,32.5,34.59,1,sandy,brindisi,sandy,brindisi:cp_023
+cp_023,Carovigno,DeepLabV3+,-2.09,32.5,34.59,1,sandy,brindisi,sandy,brindisi:cp_023
+cp_024,Brindisi,Canny-Otsu,30.19,42.5,12.309999999999999,1,sandy,brindisi,sandy,brindisi:cp_024
+cp_024,Brindisi,NDWI-Otsu,30.19,42.5,12.309999999999999,1,sandy,brindisi,sandy,brindisi:cp_024
+cp_024,Brindisi,U-Net,30.19,42.5,12.309999999999999,1,sandy,brindisi,sandy,brindisi:cp_024
+cp_024,Brindisi,DeepLabV3+,30.19,76.5,46.31,1,sandy,brindisi,sandy,brindisi:cp_024
+cp_025,Brindisi,Canny-Otsu,-6.59,30.5,37.09,1,sandy,brindisi,sandy,brindisi:cp_025
+cp_025,Brindisi,NDWI-Otsu,-6.59,30.5,37.09,1,sandy,brindisi,sandy,brindisi:cp_025
+cp_025,Brindisi,U-Net,-6.59,30.5,37.09,1,sandy,brindisi,sandy,brindisi:cp_025
+cp_025,Brindisi,DeepLabV3+,-6.59,30.5,37.09,1,sandy,brindisi,sandy,brindisi:cp_025
+cp_026,Brindisi,Canny-Otsu,35.47,78.5,43.03,1,sandy,brindisi,sandy,brindisi:cp_026
+cp_026,Brindisi,NDWI-Otsu,35.47,78.5,43.03,1,sandy,brindisi,sandy,brindisi:cp_026
+cp_026,Brindisi,U-Net,35.47,78.5,43.03,1,sandy,brindisi,sandy,brindisi:cp_026
+cp_026,Brindisi,DeepLabV3+,35.47,78.5,43.03,1,sandy,brindisi,sandy,brindisi:cp_026
+cp_027,Brindisi,Canny-Otsu,12.04,43.5,31.46,1,sandy,brindisi,sandy,brindisi:cp_027
+cp_027,Brindisi,NDWI-Otsu,12.04,43.5,31.46,1,sandy,brindisi,sandy,brindisi:cp_027
+cp_027,Brindisi,U-Net,12.04,43.5,31.46,1,sandy,brindisi,sandy,brindisi:cp_027
+cp_027,Brindisi,DeepLabV3+,12.04,43.5,31.46,1,sandy,brindisi,sandy,brindisi:cp_027
+cp_028,Brindisi,Canny-Otsu,-7.75,11.5,19.25,1,sandy,brindisi,sandy,brindisi:cp_028
+cp_028,Brindisi,NDWI-Otsu,-7.75,11.5,19.25,1,sandy,brindisi,sandy,brindisi:cp_028
+cp_028,Brindisi,U-Net,-7.75,11.5,19.25,1,sandy,brindisi,sandy,brindisi:cp_028
+cp_028,Brindisi,DeepLabV3+,-7.75,41.5,49.25,1,sandy,brindisi,sandy,brindisi:cp_028
+cp_029,Brindisi,Canny-Otsu,-0.29,21.5,21.79,1,sandy,brindisi,sandy,brindisi:cp_029
+cp_029,Brindisi,NDWI-Otsu,-0.29,21.5,21.79,1,sandy,brindisi,sandy,brindisi:cp_029
+cp_029,Brindisi,U-Net,-0.29,21.5,21.79,1,sandy,brindisi,sandy,brindisi:cp_029
+cp_029,Brindisi,DeepLabV3+,-0.29,81.5,81.79,1,sandy,brindisi,sandy,brindisi:cp_029
+cp_030,Brindisi,Canny-Otsu,-10.86,-32.5,-21.64,1,rocky,brindisi,rocky,brindisi:cp_030
+cp_030,Brindisi,NDWI-Otsu,-10.86,-32.5,-21.64,1,rocky,brindisi,rocky,brindisi:cp_030
+cp_030,Brindisi,U-Net,-10.86,-32.5,-21.64,1,rocky,brindisi,rocky,brindisi:cp_030
+cp_030,Brindisi,DeepLabV3+,-10.86,-32.5,-21.64,1,rocky,brindisi,rocky,brindisi:cp_030
+cp_031,Brindisi,Canny-Otsu,-13.87,-10.5,3.369999999999999,1,rocky,brindisi,rocky,brindisi:cp_031
+cp_031,Brindisi,NDWI-Otsu,-13.87,-10.5,3.369999999999999,1,rocky,brindisi,rocky,brindisi:cp_031
+cp_031,Brindisi,U-Net,-13.87,22.5,36.37,1,rocky,brindisi,rocky,brindisi:cp_031
+cp_031,Brindisi,DeepLabV3+,-13.87,54.5,68.37,1,rocky,brindisi,rocky,brindisi:cp_031
+cp_032,Brindisi,Canny-Otsu,-2.15,21.5,23.65,2,artificial,brindisi,artificial,brindisi:cp_032
+cp_032,Brindisi,NDWI-Otsu,-2.15,21.5,23.65,2,artificial,brindisi,artificial,brindisi:cp_032
+cp_032,Brindisi,U-Net,-2.15,,,0,artificial,brindisi,artificial,brindisi:cp_032
+cp_032,Brindisi,DeepLabV3+,-2.15,,,0,artificial,brindisi,artificial,brindisi:cp_032
+cp_033,Brindisi,Canny-Otsu,43.4,151.5,108.1,2,artificial,brindisi,artificial,brindisi:cp_033
+cp_033,Brindisi,NDWI-Otsu,43.4,-107.5,-150.9,2,artificial,brindisi,artificial,brindisi:cp_033
+cp_033,Brindisi,U-Net,43.4,-107.5,-150.9,2,artificial,brindisi,artificial,brindisi:cp_033
+cp_033,Brindisi,DeepLabV3+,43.4,210.5,167.1,3,artificial,brindisi,artificial,brindisi:cp_033
+cp_034,Brindisi,Canny-Otsu,27.82,67.5,39.68,1,artificial,brindisi,artificial,brindisi:cp_034
+cp_034,Brindisi,NDWI-Otsu,27.82,67.5,39.68,1,artificial,brindisi,artificial,brindisi:cp_034
+cp_034,Brindisi,U-Net,27.82,36.5,8.68,1,artificial,brindisi,artificial,brindisi:cp_034
+cp_034,Brindisi,DeepLabV3+,27.82,36.5,8.68,1,artificial,brindisi,artificial,brindisi:cp_034
+cp_035,Brindisi,Canny-Otsu,-52.54,-21.5,31.04,1,artificial,brindisi,artificial,brindisi:cp_035
+cp_035,Brindisi,NDWI-Otsu,-52.54,-21.5,31.04,2,artificial,brindisi,artificial,brindisi:cp_035
+cp_035,Brindisi,U-Net,-52.54,-21.5,31.04,1,artificial,brindisi,artificial,brindisi:cp_035
+cp_035,Brindisi,DeepLabV3+,-52.54,10.5,63.04,4,artificial,brindisi,artificial,brindisi:cp_035
+cp_036,Brindisi,Canny-Otsu,0.68,38.5,37.82,3,artificial,brindisi,artificial,brindisi:cp_036
+cp_036,Brindisi,NDWI-Otsu,0.68,38.5,37.82,3,artificial,brindisi,artificial,brindisi:cp_036
+cp_036,Brindisi,U-Net,0.68,38.5,37.82,1,artificial,brindisi,artificial,brindisi:cp_036
+cp_036,Brindisi,DeepLabV3+,0.68,170.5,169.82,2,artificial,brindisi,artificial,brindisi:cp_036
+cp_037,Brindisi,Canny-Otsu,4.95,23.5,18.55,1,artificial,brindisi,artificial,brindisi:cp_037
+cp_037,Brindisi,NDWI-Otsu,4.95,23.5,18.55,2,artificial,brindisi,artificial,brindisi:cp_037
+cp_037,Brindisi,U-Net,4.95,23.5,18.55,1,artificial,brindisi,artificial,brindisi:cp_037
+cp_037,Brindisi,DeepLabV3+,4.95,58.5,53.55,1,artificial,brindisi,artificial,brindisi:cp_037
+cp_038,Brindisi,Canny-Otsu,36.88,136.5,99.62,1,artificial,brindisi,artificial,brindisi:cp_038
+cp_038,Brindisi,NDWI-Otsu,36.88,136.5,99.62,1,artificial,brindisi,artificial,brindisi:cp_038
+cp_038,Brindisi,U-Net,36.88,103.5,66.62,1,artificial,brindisi,artificial,brindisi:cp_038
+cp_038,Brindisi,DeepLabV3+,36.88,103.5,66.62,1,artificial,brindisi,artificial,brindisi:cp_038
+cp_039,Brindisi,Canny-Otsu,60.58,134.5,73.92,1,artificial,brindisi,artificial,brindisi:cp_039
+cp_039,Brindisi,NDWI-Otsu,60.58,170.5,109.92,1,artificial,brindisi,artificial,brindisi:cp_039
+cp_039,Brindisi,U-Net,60.58,134.5,73.92,1,artificial,brindisi,artificial,brindisi:cp_039
+cp_039,Brindisi,DeepLabV3+,60.58,123.5,62.92,1,artificial,brindisi,artificial,brindisi:cp_039
+cp_040,Brindisi,Canny-Otsu,-197.48,-172.5,24.97999999999999,1,sandy,brindisi,sandy,brindisi:cp_040
+cp_040,Brindisi,NDWI-Otsu,-197.48,-172.5,24.97999999999999,1,sandy,brindisi,sandy,brindisi:cp_040
+cp_040,Brindisi,U-Net,-197.48,-142.5,54.97999999999999,1,sandy,brindisi,sandy,brindisi:cp_040
+cp_040,Brindisi,DeepLabV3+,-197.48,-142.5,54.97999999999999,1,sandy,brindisi,sandy,brindisi:cp_040
+cp_041,Brindisi,Canny-Otsu,-24.72,23.5,48.22,1,sandy,brindisi,sandy,brindisi:cp_041
+cp_041,Brindisi,NDWI-Otsu,-24.72,23.5,48.22,1,sandy,brindisi,sandy,brindisi:cp_041
+cp_041,Brindisi,U-Net,-24.72,23.5,48.22,1,sandy,brindisi,sandy,brindisi:cp_041
+cp_041,Brindisi,DeepLabV3+,-24.72,-7.5,17.22,1,sandy,brindisi,sandy,brindisi:cp_041
+cp_042,Brindisi,Canny-Otsu,0.37,14.5,14.13,1,rocky,brindisi,rocky,brindisi:cp_042
+cp_042,Brindisi,NDWI-Otsu,0.37,14.5,14.13,1,rocky,brindisi,rocky,brindisi:cp_042
+cp_042,Brindisi,U-Net,0.37,-16.5,-16.87,1,rocky,brindisi,rocky,brindisi:cp_042
+cp_042,Brindisi,DeepLabV3+,0.37,14.5,14.13,1,rocky,brindisi,rocky,brindisi:cp_042
+cp_043,Brindisi,Canny-Otsu,-20.92,-2.5,18.42,1,sandy,brindisi,sandy,brindisi:cp_043
+cp_043,Brindisi,NDWI-Otsu,-20.92,-2.5,18.42,1,sandy,brindisi,sandy,brindisi:cp_043
+cp_043,Brindisi,U-Net,-20.92,2.5,23.42,1,sandy,brindisi,sandy,brindisi:cp_043
+cp_043,Brindisi,DeepLabV3+,-20.92,41.5,62.42,1,sandy,brindisi,sandy,brindisi:cp_043
+cp_044,Brindisi,Canny-Otsu,-16.62,-2.5,14.120000000000001,1,sandy,brindisi,sandy,brindisi:cp_044
+cp_044,Brindisi,NDWI-Otsu,-16.62,-2.5,14.120000000000001,1,sandy,brindisi,sandy,brindisi:cp_044
+cp_044,Brindisi,U-Net,-16.62,22.5,39.120000000000005,1,sandy,brindisi,sandy,brindisi:cp_044
+cp_044,Brindisi,DeepLabV3+,-16.62,37.5,54.120000000000005,1,sandy,brindisi,sandy,brindisi:cp_044
+cp_045,Brindisi,Canny-Otsu,-72.88,-67.5,5.3799999999999955,1,rocky,brindisi,rocky,brindisi:cp_045
+cp_045,Brindisi,NDWI-Otsu,-72.88,-67.5,5.3799999999999955,1,rocky,brindisi,rocky,brindisi:cp_045
+cp_045,Brindisi,U-Net,-72.88,-67.5,5.3799999999999955,1,rocky,brindisi,rocky,brindisi:cp_045
+cp_045,Brindisi,DeepLabV3+,-72.88,-67.5,5.3799999999999955,1,rocky,brindisi,rocky,brindisi:cp_045
+cp_046,Brindisi,Canny-Otsu,-0.58,0.5,1.08,1,rocky,brindisi,rocky,brindisi:cp_046
+cp_046,Brindisi,NDWI-Otsu,-0.58,0.5,1.08,1,rocky,brindisi,rocky,brindisi:cp_046
+cp_046,Brindisi,U-Net,-0.58,-30.5,-29.92,1,rocky,brindisi,rocky,brindisi:cp_046
+cp_046,Brindisi,DeepLabV3+,-0.58,0.5,1.08,1,rocky,brindisi,rocky,brindisi:cp_046
+cp_047,San Pietro Vernotico,Canny-Otsu,-14.89,-21.5,-6.609999999999999,1,sandy,brindisi,sandy,brindisi:cp_047
+cp_047,San Pietro Vernotico,NDWI-Otsu,-14.89,-21.5,-6.609999999999999,1,sandy,brindisi,sandy,brindisi:cp_047
+cp_047,San Pietro Vernotico,U-Net,-14.89,19.5,34.39,1,sandy,brindisi,sandy,brindisi:cp_047
+cp_047,San Pietro Vernotico,DeepLabV3+,-14.89,20.5,35.39,1,sandy,brindisi,sandy,brindisi:cp_047
+cp_048,San Pietro Vernotico,Canny-Otsu,3.43,15.5,12.07,1,sandy,brindisi,sandy,brindisi:cp_048
+cp_048,San Pietro Vernotico,NDWI-Otsu,3.43,24.5,21.07,1,sandy,brindisi,sandy,brindisi:cp_048
+cp_048,San Pietro Vernotico,U-Net,3.43,24.5,21.07,1,sandy,brindisi,sandy,brindisi:cp_048
+cp_048,San Pietro Vernotico,DeepLabV3+,3.43,24.5,21.07,1,sandy,brindisi,sandy,brindisi:cp_048
+cp_049,Torchiarolo,Canny-Otsu,-75.62,-58.5,17.120000000000005,1,sandy,brindisi,sandy,brindisi:cp_049
+cp_049,Torchiarolo,NDWI-Otsu,-75.62,-58.5,17.120000000000005,1,sandy,brindisi,sandy,brindisi:cp_049
+cp_049,Torchiarolo,U-Net,-75.62,-58.5,17.120000000000005,1,sandy,brindisi,sandy,brindisi:cp_049
+cp_049,Torchiarolo,DeepLabV3+,-75.62,-38.5,37.120000000000005,1,sandy,brindisi,sandy,brindisi:cp_049
+cp_050,Torchiarolo,Canny-Otsu,49.78,93.5,43.72,1,artificial,brindisi,artificial,brindisi:cp_050
+cp_050,Torchiarolo,NDWI-Otsu,49.78,93.5,43.72,1,artificial,brindisi,artificial,brindisi:cp_050
+cp_050,Torchiarolo,U-Net,49.78,60.5,10.719999999999999,1,artificial,brindisi,artificial,brindisi:cp_050
+cp_050,Torchiarolo,DeepLabV3+,49.78,56.5,6.719999999999999,1,artificial,brindisi,artificial,brindisi:cp_050
+cp_001,Squinzano,Canny-Otsu,-0.68,44.5,45.18,1,rocky,lecce,rocky,lecce:cp_001
+cp_001,Squinzano,NDWI-Otsu,-0.68,44.5,45.18,1,rocky,lecce,rocky,lecce:cp_001
+cp_001,Squinzano,U-Net,-0.68,9.5,10.18,1,rocky,lecce,rocky,lecce:cp_001
+cp_001,Squinzano,DeepLabV3+,-0.68,6.5,7.18,1,rocky,lecce,rocky,lecce:cp_001
+cp_002,Lecce,Canny-Otsu,-62.77,-49.5,13.270000000000003,1,sandy,lecce,sandy,lecce:cp_002
+cp_002,Lecce,NDWI-Otsu,-62.77,-49.5,13.270000000000003,1,sandy,lecce,sandy,lecce:cp_002
+cp_002,Lecce,U-Net,-62.77,-49.5,13.270000000000003,1,sandy,lecce,sandy,lecce:cp_002
+cp_002,Lecce,DeepLabV3+,-62.77,-17.5,45.27,1,sandy,lecce,sandy,lecce:cp_002
+cp_003,Lecce,Canny-Otsu,67.2,100.5,33.3,1,sandy,lecce,sandy,lecce:cp_003
+cp_003,Lecce,NDWI-Otsu,67.2,100.5,33.3,1,sandy,lecce,sandy,lecce:cp_003
+cp_003,Lecce,U-Net,67.2,100.5,33.3,1,sandy,lecce,sandy,lecce:cp_003
+cp_003,Lecce,DeepLabV3+,67.2,100.5,33.3,1,sandy,lecce,sandy,lecce:cp_003
+cp_004,Lecce,Canny-Otsu,-23.1,-8.5,14.600000000000001,2,sandy,lecce,sandy,lecce:cp_004
+cp_004,Lecce,NDWI-Otsu,-23.1,-8.5,14.600000000000001,2,sandy,lecce,sandy,lecce:cp_004
+cp_004,Lecce,U-Net,-23.1,31.5,54.6,2,sandy,lecce,sandy,lecce:cp_004
+cp_004,Lecce,DeepLabV3+,-23.1,31.5,54.6,2,sandy,lecce,sandy,lecce:cp_004
+cp_005,Lecce,Canny-Otsu,1.17,38.5,37.33,1,rocky,lecce,rocky,lecce:cp_005
+cp_005,Lecce,NDWI-Otsu,1.17,38.5,37.33,1,rocky,lecce,rocky,lecce:cp_005
+cp_005,Lecce,U-Net,1.17,38.5,37.33,1,rocky,lecce,rocky,lecce:cp_005
+cp_005,Lecce,DeepLabV3+,1.17,4.5,3.33,1,rocky,lecce,rocky,lecce:cp_005
+cp_006,Lecce,Canny-Otsu,-21.65,39.5,61.15,1,sandy,lecce,sandy,lecce:cp_006
+cp_006,Lecce,NDWI-Otsu,-21.65,39.5,61.15,1,sandy,lecce,sandy,lecce:cp_006
+cp_006,Lecce,U-Net,-21.65,9.5,31.15,1,sandy,lecce,sandy,lecce:cp_006
+cp_006,Lecce,DeepLabV3+,-21.65,39.5,61.15,1,sandy,lecce,sandy,lecce:cp_006
+cp_007,Vernole,Canny-Otsu,1.88,12.5,10.620000000000001,2,sandy,lecce,sandy,lecce:cp_007
+cp_007,Vernole,NDWI-Otsu,1.88,20.5,18.62,2,sandy,lecce,sandy,lecce:cp_007
+cp_007,Vernole,U-Net,1.88,20.5,18.62,2,sandy,lecce,sandy,lecce:cp_007
+cp_007,Vernole,DeepLabV3+,1.88,48.5,46.62,2,sandy,lecce,sandy,lecce:cp_007
+cp_008,Vernole,Canny-Otsu,0.6,22.5,21.9,1,rocky,lecce,rocky,lecce:cp_008
+cp_008,Vernole,NDWI-Otsu,0.6,22.5,21.9,1,rocky,lecce,rocky,lecce:cp_008
+cp_008,Vernole,U-Net,0.6,22.5,21.9,1,rocky,lecce,rocky,lecce:cp_008
+cp_008,Vernole,DeepLabV3+,0.6,53.5,52.9,1,rocky,lecce,rocky,lecce:cp_008
+cp_009,Melendugno,Canny-Otsu,-47.45,-9.5,37.95,1,sandy,lecce,sandy,lecce:cp_009
+cp_009,Melendugno,NDWI-Otsu,-47.45,-9.5,37.95,1,sandy,lecce,sandy,lecce:cp_009
+cp_009,Melendugno,U-Net,-47.45,-9.5,37.95,1,sandy,lecce,sandy,lecce:cp_009
+cp_009,Melendugno,DeepLabV3+,-47.45,15.5,62.95,1,sandy,lecce,sandy,lecce:cp_009
+cp_010,Melendugno,Canny-Otsu,80.61,91.5,10.89,1,rocky,lecce,rocky,lecce:cp_010
+cp_010,Melendugno,NDWI-Otsu,80.61,91.5,10.89,1,rocky,lecce,rocky,lecce:cp_010
+cp_010,Melendugno,U-Net,80.61,91.5,10.89,1,rocky,lecce,rocky,lecce:cp_010
+cp_010,Melendugno,DeepLabV3+,80.61,91.5,10.89,1,rocky,lecce,rocky,lecce:cp_010
+cp_011,Otranto,Canny-Otsu,-59.69,-48.5,11.189999999999998,1,rocky,lecce,rocky,lecce:cp_011
+cp_011,Otranto,NDWI-Otsu,-59.69,-48.5,11.189999999999998,3,rocky,lecce,rocky,lecce:cp_011
+cp_011,Otranto,U-Net,-59.69,-14.5,45.19,1,rocky,lecce,rocky,lecce:cp_011
+cp_011,Otranto,DeepLabV3+,-59.69,-14.5,45.19,1,rocky,lecce,rocky,lecce:cp_011
+cp_012,Otranto,Canny-Otsu,18.99,16.5,-2.4899999999999984,1,sandy,lecce,sandy,lecce:cp_012
+cp_012,Otranto,NDWI-Otsu,18.99,16.5,-2.4899999999999984,1,sandy,lecce,sandy,lecce:cp_012
+cp_012,Otranto,U-Net,18.99,16.5,-2.4899999999999984,1,sandy,lecce,sandy,lecce:cp_012
+cp_012,Otranto,DeepLabV3+,18.99,46.5,27.51,1,sandy,lecce,sandy,lecce:cp_012
+cp_013,Otranto,Canny-Otsu,-160.42,34.5,194.92,1,rocky,lecce,rocky,lecce:cp_013
+cp_013,Otranto,NDWI-Otsu,-160.42,34.5,194.92,1,rocky,lecce,rocky,lecce:cp_013
+cp_013,Otranto,U-Net,-160.42,-58.5,101.91999999999999,1,rocky,lecce,rocky,lecce:cp_013
+cp_013,Otranto,DeepLabV3+,-160.42,-27.5,132.92,3,rocky,lecce,rocky,lecce:cp_013
+cp_014,Otranto,Canny-Otsu,2.33,228.5,226.17,2,artificial,lecce,artificial,lecce:cp_014
+cp_014,Otranto,NDWI-Otsu,2.33,228.5,226.17,2,artificial,lecce,artificial,lecce:cp_014
+cp_014,Otranto,U-Net,2.33,228.5,226.17,2,artificial,lecce,artificial,lecce:cp_014
+cp_014,Otranto,DeepLabV3+,2.33,114.5,112.17,2,artificial,lecce,artificial,lecce:cp_014
+cp_015,Otranto,Canny-Otsu,-11.67,18.5,30.17,1,rocky,lecce,rocky,lecce:cp_015
+cp_015,Otranto,NDWI-Otsu,-11.67,18.5,30.17,1,rocky,lecce,rocky,lecce:cp_015
+cp_015,Otranto,U-Net,-11.67,5.5,17.17,1,rocky,lecce,rocky,lecce:cp_015
+cp_015,Otranto,DeepLabV3+,-11.67,18.5,30.17,1,rocky,lecce,rocky,lecce:cp_015
+cp_016,Otranto,Canny-Otsu,69.6,105.5,35.900000000000006,1,rocky,lecce,rocky,lecce:cp_016
+cp_016,Otranto,NDWI-Otsu,69.6,105.5,35.900000000000006,1,rocky,lecce,rocky,lecce:cp_016
+cp_016,Otranto,U-Net,69.6,62.5,-7.099999999999994,1,rocky,lecce,rocky,lecce:cp_016
+cp_016,Otranto,DeepLabV3+,69.6,103.5,33.900000000000006,1,rocky,lecce,rocky,lecce:cp_016
+cp_017,Santa Cesarea Terme,Canny-Otsu,11.59,70.5,58.91,1,rocky,lecce,rocky,lecce:cp_017
+cp_017,Santa Cesarea Terme,NDWI-Otsu,11.59,70.5,58.91,1,rocky,lecce,rocky,lecce:cp_017
+cp_017,Santa Cesarea Terme,U-Net,11.59,40.5,28.91,1,rocky,lecce,rocky,lecce:cp_017
+cp_017,Santa Cesarea Terme,DeepLabV3+,11.59,70.5,58.91,1,rocky,lecce,rocky,lecce:cp_017
+cp_018,Santa Cesarea Terme,Canny-Otsu,167.08,199.5,32.41999999999999,1,artificial,lecce,artificial,lecce:cp_018
+cp_018,Santa Cesarea Terme,NDWI-Otsu,167.08,199.5,32.41999999999999,1,artificial,lecce,artificial,lecce:cp_018
+cp_018,Santa Cesarea Terme,U-Net,167.08,164.5,-2.5800000000000125,1,artificial,lecce,artificial,lecce:cp_018
+cp_018,Santa Cesarea Terme,DeepLabV3+,167.08,174.5,7.4199999999999875,1,artificial,lecce,artificial,lecce:cp_018
+cp_019,Castro,Canny-Otsu,75.27,106.5,31.230000000000004,1,rocky,lecce,rocky,lecce:cp_019
+cp_019,Castro,NDWI-Otsu,75.27,106.5,31.230000000000004,1,rocky,lecce,rocky,lecce:cp_019
+cp_019,Castro,U-Net,75.27,106.5,31.230000000000004,1,rocky,lecce,rocky,lecce:cp_019
+cp_019,Castro,DeepLabV3+,75.27,136.5,61.230000000000004,1,rocky,lecce,rocky,lecce:cp_019
+cp_020,Andrano,Canny-Otsu,-68.24,-27.5,40.739999999999995,1,rocky,lecce,rocky,lecce:cp_020
+cp_020,Andrano,NDWI-Otsu,-68.24,-27.5,40.739999999999995,1,rocky,lecce,rocky,lecce:cp_020
+cp_020,Andrano,U-Net,-68.24,-58.5,9.739999999999995,1,rocky,lecce,rocky,lecce:cp_020
+cp_020,Andrano,DeepLabV3+,-68.24,-58.5,9.739999999999995,1,rocky,lecce,rocky,lecce:cp_020
+cp_021,Tricase,Canny-Otsu,-111.55,-83.5,28.049999999999997,3,artificial,lecce,artificial,lecce:cp_021
+cp_021,Tricase,NDWI-Otsu,-111.55,-83.5,28.049999999999997,3,artificial,lecce,artificial,lecce:cp_021
+cp_021,Tricase,U-Net,-111.55,45.5,157.05,1,artificial,lecce,artificial,lecce:cp_021
+cp_021,Tricase,DeepLabV3+,-111.55,13.5,125.05,1,artificial,lecce,artificial,lecce:cp_021
+cp_022,Tiggiano,Canny-Otsu,27.31,69.5,42.19,1,rocky,lecce,rocky,lecce:cp_022
+cp_022,Tiggiano,NDWI-Otsu,27.31,69.5,42.19,1,rocky,lecce,rocky,lecce:cp_022
+cp_022,Tiggiano,U-Net,27.31,36.5,9.190000000000001,1,rocky,lecce,rocky,lecce:cp_022
+cp_022,Tiggiano,DeepLabV3+,27.31,69.5,42.19,1,rocky,lecce,rocky,lecce:cp_022
+cp_023,Alessano,Canny-Otsu,-0.96,46.5,47.46,1,rocky,lecce,rocky,lecce:cp_023
+cp_023,Alessano,NDWI-Otsu,-0.96,46.5,47.46,1,rocky,lecce,rocky,lecce:cp_023
+cp_023,Alessano,U-Net,-0.96,14.5,15.46,1,rocky,lecce,rocky,lecce:cp_023
+cp_023,Alessano,DeepLabV3+,-0.96,-17.5,-16.54,1,rocky,lecce,rocky,lecce:cp_023
+cp_024,Gagliano del Capo,Canny-Otsu,0.62,79.5,78.88,1,rocky,lecce,rocky,lecce:cp_024
+cp_024,Gagliano del Capo,NDWI-Otsu,0.62,79.5,78.88,1,rocky,lecce,rocky,lecce:cp_024
+cp_024,Gagliano del Capo,U-Net,0.62,45.5,44.88,1,rocky,lecce,rocky,lecce:cp_024
+cp_024,Gagliano del Capo,DeepLabV3+,0.62,45.5,44.88,1,rocky,lecce,rocky,lecce:cp_024
+cp_025,Gagliano del Capo,Canny-Otsu,-14.26,36.5,50.76,1,rocky,lecce,rocky,lecce:cp_025
+cp_025,Gagliano del Capo,NDWI-Otsu,-14.26,36.5,50.76,1,rocky,lecce,rocky,lecce:cp_025
+cp_025,Gagliano del Capo,U-Net,-14.26,15.5,29.759999999999998,1,rocky,lecce,rocky,lecce:cp_025
+cp_025,Gagliano del Capo,DeepLabV3+,-14.26,36.5,50.76,1,rocky,lecce,rocky,lecce:cp_025
+cp_026,Castrignano del Capo,Canny-Otsu,47.46,67.5,20.04,1,rocky,lecce,rocky,lecce:cp_026
+cp_026,Castrignano del Capo,NDWI-Otsu,47.46,67.5,20.04,1,rocky,lecce,rocky,lecce:cp_026
+cp_026,Castrignano del Capo,U-Net,47.46,67.5,20.04,1,rocky,lecce,rocky,lecce:cp_026
+cp_026,Castrignano del Capo,DeepLabV3+,47.46,67.5,20.04,1,rocky,lecce,rocky,lecce:cp_026
+cp_027,PatÃ¹,Canny-Otsu,-7.91,6.5,14.41,1,rocky,lecce,rocky,lecce:cp_027
+cp_027,PatÃ¹,NDWI-Otsu,-7.91,6.5,14.41,1,rocky,lecce,rocky,lecce:cp_027
+cp_027,PatÃ¹,U-Net,-7.91,6.5,14.41,1,rocky,lecce,rocky,lecce:cp_027
+cp_027,PatÃ¹,DeepLabV3+,-7.91,6.5,14.41,1,rocky,lecce,rocky,lecce:cp_027
+cp_028,Salve,Canny-Otsu,1.33,27.5,26.17,1,sandy,lecce,sandy,lecce:cp_028
+cp_028,Salve,NDWI-Otsu,1.33,27.5,26.17,1,sandy,lecce,sandy,lecce:cp_028
+cp_028,Salve,U-Net,1.33,27.5,26.17,1,sandy,lecce,sandy,lecce:cp_028
+cp_028,Salve,DeepLabV3+,1.33,27.5,26.17,1,sandy,lecce,sandy,lecce:cp_028
+cp_029,Salve,Canny-Otsu,-10.39,23.5,33.89,1,rocky,lecce,rocky,lecce:cp_029
+cp_029,Salve,NDWI-Otsu,-10.39,23.5,33.89,1,rocky,lecce,rocky,lecce:cp_029
+cp_029,Salve,U-Net,-10.39,23.5,33.89,1,rocky,lecce,rocky,lecce:cp_029
+cp_029,Salve,DeepLabV3+,-10.39,28.5,38.89,1,rocky,lecce,rocky,lecce:cp_029
+cp_030,Ugento,Canny-Otsu,0.13,15.5,15.37,1,sandy,lecce,sandy,lecce:cp_030
+cp_030,Ugento,NDWI-Otsu,0.13,15.5,15.37,1,sandy,lecce,sandy,lecce:cp_030
+cp_030,Ugento,U-Net,0.13,15.5,15.37,1,sandy,lecce,sandy,lecce:cp_030
+cp_030,Ugento,DeepLabV3+,0.13,15.5,15.37,1,sandy,lecce,sandy,lecce:cp_030
+cp_031,Ugento,Canny-Otsu,5.2,31.5,26.3,3,sandy,lecce,sandy,lecce:cp_031
+cp_031,Ugento,NDWI-Otsu,5.2,46.5,41.3,3,sandy,lecce,sandy,lecce:cp_031
+cp_031,Ugento,U-Net,5.2,31.5,26.3,1,sandy,lecce,sandy,lecce:cp_031
+cp_031,Ugento,DeepLabV3+,5.2,46.5,41.3,1,sandy,lecce,sandy,lecce:cp_031
+cp_032,Alliste,Canny-Otsu,89.2,111.5,22.299999999999997,1,rocky,lecce,rocky,lecce:cp_032
+cp_032,Alliste,NDWI-Otsu,89.2,111.5,22.299999999999997,1,rocky,lecce,rocky,lecce:cp_032
+cp_032,Alliste,U-Net,89.2,71.5,-17.700000000000003,1,rocky,lecce,rocky,lecce:cp_032
+cp_032,Alliste,DeepLabV3+,89.2,111.5,22.299999999999997,1,rocky,lecce,rocky,lecce:cp_032
+cp_033,Alliste,Canny-Otsu,-57.09,-12.5,44.59,1,rocky,lecce,rocky,lecce:cp_033
+cp_033,Alliste,NDWI-Otsu,-57.09,-12.5,44.59,1,rocky,lecce,rocky,lecce:cp_033
+cp_033,Alliste,U-Net,-57.09,-44.5,12.590000000000003,1,rocky,lecce,rocky,lecce:cp_033
+cp_033,Alliste,DeepLabV3+,-57.09,-12.5,44.59,1,rocky,lecce,rocky,lecce:cp_033
+cp_034,Racale,Canny-Otsu,12.55,18.5,5.949999999999999,1,rocky,lecce,rocky,lecce:cp_034
+cp_034,Racale,NDWI-Otsu,12.55,18.5,5.949999999999999,1,rocky,lecce,rocky,lecce:cp_034
+cp_034,Racale,U-Net,12.55,18.5,5.949999999999999,1,rocky,lecce,rocky,lecce:cp_034
+cp_034,Racale,DeepLabV3+,12.55,18.5,5.949999999999999,1,rocky,lecce,rocky,lecce:cp_034
+cp_035,Gallipoli,Canny-Otsu,-2.95,14.5,17.45,1,rocky,lecce,rocky,lecce:cp_035
+cp_035,Gallipoli,NDWI-Otsu,-2.95,14.5,17.45,1,rocky,lecce,rocky,lecce:cp_035
+cp_035,Gallipoli,U-Net,-2.95,14.5,17.45,1,rocky,lecce,rocky,lecce:cp_035
+cp_035,Gallipoli,DeepLabV3+,-2.95,37.5,40.45,1,rocky,lecce,rocky,lecce:cp_035
+cp_036,Gallipoli,Canny-Otsu,-0.95,24.5,25.45,1,rocky,lecce,rocky,lecce:cp_036
+cp_036,Gallipoli,NDWI-Otsu,-0.95,24.5,25.45,1,rocky,lecce,rocky,lecce:cp_036
+cp_036,Gallipoli,U-Net,-0.95,24.5,25.45,1,rocky,lecce,rocky,lecce:cp_036
+cp_036,Gallipoli,DeepLabV3+,-0.95,24.5,25.45,1,rocky,lecce,rocky,lecce:cp_036
+cp_037,Gallipoli,Canny-Otsu,13.18,18.5,5.32,1,sandy,lecce,sandy,lecce:cp_037
+cp_037,Gallipoli,NDWI-Otsu,13.18,18.5,5.32,1,sandy,lecce,sandy,lecce:cp_037
+cp_037,Gallipoli,U-Net,13.18,52.5,39.32,1,sandy,lecce,sandy,lecce:cp_037
+cp_037,Gallipoli,DeepLabV3+,13.18,18.5,5.32,1,sandy,lecce,sandy,lecce:cp_037
+cp_038,Gallipoli,Canny-Otsu,-4.05,-49.5,-45.45,2,artificial,lecce,artificial,lecce:cp_038
+cp_038,Gallipoli,NDWI-Otsu,-4.05,-49.5,-45.45,2,artificial,lecce,artificial,lecce:cp_038
+cp_038,Gallipoli,U-Net,-4.05,-17.5,-13.45,2,artificial,lecce,artificial,lecce:cp_038
+cp_038,Gallipoli,DeepLabV3+,-4.05,-17.5,-13.45,2,artificial,lecce,artificial,lecce:cp_038
+cp_039,Gallipoli,Canny-Otsu,-64.05,-19.5,44.55,1,rocky,lecce,rocky,lecce:cp_039
+cp_039,Gallipoli,NDWI-Otsu,-64.05,-19.5,44.55,1,rocky,lecce,rocky,lecce:cp_039
+cp_039,Gallipoli,U-Net,-64.05,-19.5,44.55,1,rocky,lecce,rocky,lecce:cp_039
+cp_039,Gallipoli,DeepLabV3+,-64.05,-19.5,44.55,1,rocky,lecce,rocky,lecce:cp_039
+cp_040,Gallipoli,Canny-Otsu,3.54,-3.5,-7.04,1,sandy,lecce,sandy,lecce:cp_040
+cp_040,Gallipoli,NDWI-Otsu,3.54,-3.5,-7.04,1,sandy,lecce,sandy,lecce:cp_040
+cp_040,Gallipoli,U-Net,3.54,-3.5,-7.04,1,sandy,lecce,sandy,lecce:cp_040
+cp_040,Gallipoli,DeepLabV3+,3.54,-41.5,-45.04,1,sandy,lecce,sandy,lecce:cp_040
+cp_041,NardÃ²,Canny-Otsu,28.16,62.5,34.34,1,rocky,lecce,rocky,lecce:cp_041
+cp_041,NardÃ²,NDWI-Otsu,28.16,62.5,34.34,1,rocky,lecce,rocky,lecce:cp_041
+cp_041,NardÃ²,U-Net,28.16,32.5,4.34,1,rocky,lecce,rocky,lecce:cp_041
+cp_041,NardÃ²,DeepLabV3+,28.16,92.5,64.34,1,rocky,lecce,rocky,lecce:cp_041
+cp_042,NardÃ²,Canny-Otsu,-67.38,74.5,141.88,1,rocky,lecce,rocky,lecce:cp_042
+cp_042,NardÃ²,NDWI-Otsu,-67.38,74.5,141.88,1,rocky,lecce,rocky,lecce:cp_042
+cp_042,NardÃ²,U-Net,-67.38,28.5,95.88,1,rocky,lecce,rocky,lecce:cp_042
+cp_042,NardÃ²,DeepLabV3+,-67.38,28.5,95.88,1,rocky,lecce,rocky,lecce:cp_042
+cp_043,NardÃ²,Canny-Otsu,-2.9,16.5,19.4,1,rocky,lecce,rocky,lecce:cp_043
+cp_043,NardÃ²,NDWI-Otsu,-2.9,16.5,19.4,1,rocky,lecce,rocky,lecce:cp_043
+cp_043,NardÃ²,U-Net,-2.9,16.5,19.4,1,rocky,lecce,rocky,lecce:cp_043
+cp_043,NardÃ²,DeepLabV3+,-2.9,16.5,19.4,1,rocky,lecce,rocky,lecce:cp_043
+cp_044,NardÃ²,Canny-Otsu,0.05,23.5,23.45,1,rocky,lecce,rocky,lecce:cp_044
+cp_044,NardÃ²,NDWI-Otsu,0.05,23.5,23.45,1,rocky,lecce,rocky,lecce:cp_044
+cp_044,NardÃ²,U-Net,0.05,-13.5,-13.55,1,rocky,lecce,rocky,lecce:cp_044
+cp_044,NardÃ²,DeepLabV3+,0.05,23.5,23.45,1,rocky,lecce,rocky,lecce:cp_044
+cp_045,Porto Cesareo,Canny-Otsu,-73.94,-48.5,25.439999999999998,1,rocky,lecce,rocky,lecce:cp_045
+cp_045,Porto Cesareo,NDWI-Otsu,-73.94,-48.5,25.439999999999998,1,rocky,lecce,rocky,lecce:cp_045
+cp_045,Porto Cesareo,U-Net,-73.94,-48.5,25.439999999999998,1,rocky,lecce,rocky,lecce:cp_045
+cp_045,Porto Cesareo,DeepLabV3+,-73.94,-8.5,65.44,1,rocky,lecce,rocky,lecce:cp_045
+cp_046,Porto Cesareo,Canny-Otsu,-14.91,3.5,18.41,2,artificial,lecce,artificial,lecce:cp_046
+cp_046,Porto Cesareo,NDWI-Otsu,-14.91,3.5,18.41,2,artificial,lecce,artificial,lecce:cp_046
+cp_046,Porto Cesareo,U-Net,-14.91,3.5,18.41,1,artificial,lecce,artificial,lecce:cp_046
+cp_046,Porto Cesareo,DeepLabV3+,-14.91,-62.5,-47.59,1,artificial,lecce,artificial,lecce:cp_046
+cp_047,Porto Cesareo,Canny-Otsu,-2.98,-14.5,-11.52,1,sandy,lecce,sandy,lecce:cp_047
+cp_047,Porto Cesareo,NDWI-Otsu,-2.98,-14.5,-11.52,1,sandy,lecce,sandy,lecce:cp_047
+cp_047,Porto Cesareo,U-Net,-2.98,16.5,19.48,1,sandy,lecce,sandy,lecce:cp_047
+cp_047,Porto Cesareo,DeepLabV3+,-2.98,16.5,19.48,1,sandy,lecce,sandy,lecce:cp_047
+cp_048,Porto Cesareo,Canny-Otsu,2.4,0.5,-1.9,1,sandy,lecce,sandy,lecce:cp_048
+cp_048,Porto Cesareo,NDWI-Otsu,2.4,0.5,-1.9,1,sandy,lecce,sandy,lecce:cp_048
+cp_048,Porto Cesareo,U-Net,2.4,0.5,-1.9,1,sandy,lecce,sandy,lecce:cp_048
+cp_048,Porto Cesareo,DeepLabV3+,2.4,30.5,28.1,1,sandy,lecce,sandy,lecce:cp_048
+cp_049,Porto Cesareo,Canny-Otsu,17.69,-36.5,-54.19,3,rocky,lecce,rocky,lecce:cp_049
+cp_049,Porto Cesareo,NDWI-Otsu,17.69,-36.5,-54.19,3,rocky,lecce,rocky,lecce:cp_049
+cp_049,Porto Cesareo,U-Net,17.69,174.5,156.81,1,rocky,lecce,rocky,lecce:cp_049
+cp_049,Porto Cesareo,DeepLabV3+,17.69,192.5,174.81,1,rocky,lecce,rocky,lecce:cp_049
+cp_050,Porto Cesareo,Canny-Otsu,-0.97,8.5,9.47,2,rocky,lecce,rocky,lecce:cp_050
+cp_050,Porto Cesareo,NDWI-Otsu,-0.97,8.5,9.47,2,rocky,lecce,rocky,lecce:cp_050
+cp_050,Porto Cesareo,U-Net,-0.97,-21.5,-20.53,2,rocky,lecce,rocky,lecce:cp_050
+cp_050,Porto Cesareo,DeepLabV3+,-0.97,-83.5,-82.53,2,rocky,lecce,rocky,lecce:cp_050
+cp_001,Manduria,Canny-Otsu,62.13,54.5,-7.630000000000003,1,sandy,taranto,sandy,taranto:cp_001
+cp_001,Manduria,NDWI-Otsu,62.13,54.5,-7.630000000000003,1,sandy,taranto,sandy,taranto:cp_001
+cp_001,Manduria,U-Net,62.13,85.5,23.369999999999997,1,sandy,taranto,sandy,taranto:cp_001
+cp_001,Manduria,DeepLabV3+,62.13,85.5,23.369999999999997,1,sandy,taranto,sandy,taranto:cp_001
+cp_002,Manduria,Canny-Otsu,-33.85,-55.5,-21.65,2,sandy,taranto,sandy,taranto:cp_002
+cp_002,Manduria,NDWI-Otsu,-33.85,-55.5,-21.65,2,sandy,taranto,sandy,taranto:cp_002
+cp_002,Manduria,U-Net,-33.85,-24.5,9.350000000000001,2,sandy,taranto,sandy,taranto:cp_002
+cp_002,Manduria,DeepLabV3+,-33.85,-24.5,9.350000000000001,1,sandy,taranto,sandy,taranto:cp_002
+cp_003,Manduria,Canny-Otsu,-32.61,-32.5,0.10999999999999943,1,sandy,taranto,sandy,taranto:cp_003
+cp_003,Manduria,NDWI-Otsu,-32.61,-32.5,0.10999999999999943,1,sandy,taranto,sandy,taranto:cp_003
+cp_003,Manduria,U-Net,-32.61,-32.5,0.10999999999999943,1,sandy,taranto,sandy,taranto:cp_003
+cp_003,Manduria,DeepLabV3+,-32.61,-2.5,30.11,1,sandy,taranto,sandy,taranto:cp_003
+cp_004,Manduria,Canny-Otsu,4.02,-22.5,-26.52,1,sandy,taranto,sandy,taranto:cp_004
+cp_004,Manduria,NDWI-Otsu,4.02,7.5,3.4800000000000004,1,sandy,taranto,sandy,taranto:cp_004
+cp_004,Manduria,U-Net,4.02,-22.5,-26.52,1,sandy,taranto,sandy,taranto:cp_004
+cp_004,Manduria,DeepLabV3+,4.02,7.5,3.4800000000000004,1,sandy,taranto,sandy,taranto:cp_004
+cp_005,Manduria,Canny-Otsu,53.35,62.5,9.149999999999999,1,sandy,taranto,sandy,taranto:cp_005
+cp_005,Manduria,NDWI-Otsu,53.35,62.5,9.149999999999999,1,sandy,taranto,sandy,taranto:cp_005
+cp_005,Manduria,U-Net,53.35,62.5,9.149999999999999,1,sandy,taranto,sandy,taranto:cp_005
+cp_005,Manduria,DeepLabV3+,53.35,62.5,9.149999999999999,1,sandy,taranto,sandy,taranto:cp_005
+cp_006,Manduria,Canny-Otsu,-16.36,-11.5,4.859999999999999,1,sandy,taranto,sandy,taranto:cp_006
+cp_006,Manduria,NDWI-Otsu,-16.36,-11.5,4.859999999999999,1,sandy,taranto,sandy,taranto:cp_006
+cp_006,Manduria,U-Net,-16.36,-11.5,4.859999999999999,1,sandy,taranto,sandy,taranto:cp_006
+cp_006,Manduria,DeepLabV3+,-16.36,19.5,35.86,1,sandy,taranto,sandy,taranto:cp_006
+cp_007,Maruggio,Canny-Otsu,47.28,63.5,16.22,1,sandy,taranto,sandy,taranto:cp_007
+cp_007,Maruggio,NDWI-Otsu,47.28,63.5,16.22,1,sandy,taranto,sandy,taranto:cp_007
+cp_007,Maruggio,U-Net,47.28,63.5,16.22,1,sandy,taranto,sandy,taranto:cp_007
+cp_007,Maruggio,DeepLabV3+,47.28,63.5,16.22,1,sandy,taranto,sandy,taranto:cp_007
+cp_008,Maruggio,Canny-Otsu,-41.83,-49.5,-7.670000000000002,1,sandy,taranto,sandy,taranto:cp_008
+cp_008,Maruggio,NDWI-Otsu,-41.83,-49.5,-7.670000000000002,1,sandy,taranto,sandy,taranto:cp_008
+cp_008,Maruggio,U-Net,-41.83,-49.5,-7.670000000000002,1,sandy,taranto,sandy,taranto:cp_008
+cp_008,Maruggio,DeepLabV3+,-41.83,-49.5,-7.670000000000002,1,sandy,taranto,sandy,taranto:cp_008
+cp_009,Maruggio,Canny-Otsu,-51.6,-71.5,-19.9,1,sandy,taranto,sandy,taranto:cp_009
+cp_009,Maruggio,NDWI-Otsu,-51.6,-71.5,-19.9,1,sandy,taranto,sandy,taranto:cp_009
+cp_009,Maruggio,U-Net,-51.6,-71.5,-19.9,1,sandy,taranto,sandy,taranto:cp_009
+cp_009,Maruggio,DeepLabV3+,-51.6,-41.5,10.100000000000001,1,sandy,taranto,sandy,taranto:cp_009
+cp_010,Maruggio,Canny-Otsu,-14.2,-21.5,-7.300000000000001,1,sandy,taranto,sandy,taranto:cp_010
+cp_010,Maruggio,NDWI-Otsu,-14.2,-21.5,-7.300000000000001,1,sandy,taranto,sandy,taranto:cp_010
+cp_010,Maruggio,U-Net,-14.2,-21.5,-7.300000000000001,1,sandy,taranto,sandy,taranto:cp_010
+cp_010,Maruggio,DeepLabV3+,-14.2,-21.5,-7.300000000000001,1,sandy,taranto,sandy,taranto:cp_010
+cp_011,Torricella,Canny-Otsu,9.91,21.5,11.59,1,sandy,taranto,sandy,taranto:cp_011
+cp_011,Torricella,NDWI-Otsu,9.91,21.5,11.59,1,sandy,taranto,sandy,taranto:cp_011
+cp_011,Torricella,U-Net,9.91,21.5,11.59,1,sandy,taranto,sandy,taranto:cp_011
+cp_011,Torricella,DeepLabV3+,9.91,42.5,32.59,1,sandy,taranto,sandy,taranto:cp_011
+cp_012,Torricella,Canny-Otsu,1.14,0.5,-0.6399999999999999,1,sandy,taranto,sandy,taranto:cp_012
+cp_012,Torricella,NDWI-Otsu,1.14,0.5,-0.6399999999999999,1,sandy,taranto,sandy,taranto:cp_012
+cp_012,Torricella,U-Net,1.14,0.5,-0.6399999999999999,1,sandy,taranto,sandy,taranto:cp_012
+cp_012,Torricella,DeepLabV3+,1.14,0.5,-0.6399999999999999,1,sandy,taranto,sandy,taranto:cp_012
+cp_013,Lizzano,Canny-Otsu,-1.21,63.5,64.71,1,rocky,taranto,rocky,taranto:cp_013
+cp_013,Lizzano,NDWI-Otsu,-1.21,63.5,64.71,1,rocky,taranto,rocky,taranto:cp_013
+cp_013,Lizzano,U-Net,-1.21,63.5,64.71,1,rocky,taranto,rocky,taranto:cp_013
+cp_013,Lizzano,DeepLabV3+,-1.21,28.5,29.71,1,rocky,taranto,rocky,taranto:cp_013
+cp_014,Taranto,Canny-Otsu,-2.33,-6.5,-4.17,1,sandy,taranto,sandy,taranto:cp_014
+cp_014,Taranto,NDWI-Otsu,-2.33,-6.5,-4.17,1,sandy,taranto,sandy,taranto:cp_014
+cp_014,Taranto,U-Net,-2.33,-6.5,-4.17,1,sandy,taranto,sandy,taranto:cp_014
+cp_014,Taranto,DeepLabV3+,-2.33,24.5,26.83,1,sandy,taranto,sandy,taranto:cp_014
+cp_015,Taranto,Canny-Otsu,129.07,138.5,9.430000000000007,1,rocky,taranto,rocky,taranto:cp_015
+cp_015,Taranto,NDWI-Otsu,129.07,138.5,9.430000000000007,1,rocky,taranto,rocky,taranto:cp_015
+cp_015,Taranto,U-Net,129.07,138.5,9.430000000000007,1,rocky,taranto,rocky,taranto:cp_015
+cp_015,Taranto,DeepLabV3+,129.07,141.5,12.430000000000007,1,rocky,taranto,rocky,taranto:cp_015
+cp_016,Pulsano,Canny-Otsu,16.26,249.5,233.24,1,rocky,taranto,rocky,taranto:cp_016
+cp_016,Pulsano,NDWI-Otsu,16.26,249.5,233.24,1,rocky,taranto,rocky,taranto:cp_016
+cp_016,Pulsano,U-Net,16.26,222.5,206.24,1,rocky,taranto,rocky,taranto:cp_016
+cp_016,Pulsano,DeepLabV3+,16.26,249.5,233.24,1,rocky,taranto,rocky,taranto:cp_016
+cp_017,Pulsano,Canny-Otsu,-139.1,-102.5,36.599999999999994,5,rocky,taranto,rocky,taranto:cp_017
+cp_017,Pulsano,NDWI-Otsu,-139.1,-102.5,36.599999999999994,7,rocky,taranto,rocky,taranto:cp_017
+cp_017,Pulsano,U-Net,-139.1,-102.5,36.599999999999994,1,rocky,taranto,rocky,taranto:cp_017
+cp_017,Pulsano,DeepLabV3+,-139.1,-56.5,82.6,1,rocky,taranto,rocky,taranto:cp_017
+cp_018,Pulsano,Canny-Otsu,-23.61,-8.5,15.11,1,rocky,taranto,rocky,taranto:cp_018
+cp_018,Pulsano,NDWI-Otsu,-23.61,-8.5,15.11,1,rocky,taranto,rocky,taranto:cp_018
+cp_018,Pulsano,U-Net,-23.61,-8.5,15.11,1,rocky,taranto,rocky,taranto:cp_018
+cp_018,Pulsano,DeepLabV3+,-23.61,-8.5,15.11,1,rocky,taranto,rocky,taranto:cp_018
+cp_019,Leporano,Canny-Otsu,-65.94,-46.5,19.439999999999998,1,rocky,taranto,rocky,taranto:cp_019
+cp_019,Leporano,NDWI-Otsu,-65.94,-46.5,19.439999999999998,1,rocky,taranto,rocky,taranto:cp_019
+cp_019,Leporano,U-Net,-65.94,-46.5,19.439999999999998,1,rocky,taranto,rocky,taranto:cp_019
+cp_019,Leporano,DeepLabV3+,-65.94,-11.5,54.44,1,rocky,taranto,rocky,taranto:cp_019
+cp_020,Leporano,Canny-Otsu,-138.8,-90.5,48.30000000000001,5,rocky,taranto,rocky,taranto:cp_020
+cp_020,Leporano,NDWI-Otsu,-138.8,-90.5,48.30000000000001,3,rocky,taranto,rocky,taranto:cp_020
+cp_020,Leporano,U-Net,-138.8,4.5,143.3,1,rocky,taranto,rocky,taranto:cp_020
+cp_020,Leporano,DeepLabV3+,-138.8,-27.5,111.30000000000001,1,rocky,taranto,rocky,taranto:cp_020
+cp_021,Taranto,Canny-Otsu,89.21,107.5,18.290000000000006,3,rocky,taranto,rocky,taranto:cp_021
+cp_021,Taranto,NDWI-Otsu,89.21,107.5,18.290000000000006,3,rocky,taranto,rocky,taranto:cp_021
+cp_021,Taranto,U-Net,89.21,107.5,18.290000000000006,1,rocky,taranto,rocky,taranto:cp_021
+cp_021,Taranto,DeepLabV3+,89.21,142.5,53.290000000000006,1,rocky,taranto,rocky,taranto:cp_021
+cp_022,Taranto,Canny-Otsu,-17.99,-19.5,-1.5100000000000016,1,rocky,taranto,rocky,taranto:cp_022
+cp_022,Taranto,NDWI-Otsu,-17.99,-19.5,-1.5100000000000016,1,rocky,taranto,rocky,taranto:cp_022
+cp_022,Taranto,U-Net,-17.99,-19.5,-1.5100000000000016,1,rocky,taranto,rocky,taranto:cp_022
+cp_022,Taranto,DeepLabV3+,-17.99,13.5,31.49,1,rocky,taranto,rocky,taranto:cp_022
+cp_023,Taranto,Canny-Otsu,63.32,89.5,26.18,1,rocky,taranto,rocky,taranto:cp_023
+cp_023,Taranto,NDWI-Otsu,63.32,89.5,26.18,1,rocky,taranto,rocky,taranto:cp_023
+cp_023,Taranto,U-Net,63.32,89.5,26.18,1,rocky,taranto,rocky,taranto:cp_023
+cp_023,Taranto,DeepLabV3+,63.32,119.5,56.18,1,rocky,taranto,rocky,taranto:cp_023
+cp_024,Taranto,Canny-Otsu,181.98,201.5,19.52000000000001,1,rocky,taranto,rocky,taranto:cp_024
+cp_024,Taranto,NDWI-Otsu,181.98,201.5,19.52000000000001,1,rocky,taranto,rocky,taranto:cp_024
+cp_024,Taranto,U-Net,181.98,201.5,19.52000000000001,1,rocky,taranto,rocky,taranto:cp_024
+cp_024,Taranto,DeepLabV3+,181.98,235.5,53.52000000000001,1,rocky,taranto,rocky,taranto:cp_024
+cp_025,Taranto,Canny-Otsu,-47.43,-13.5,33.93,1,sandy,taranto,sandy,taranto:cp_025
+cp_025,Taranto,NDWI-Otsu,-47.43,-13.5,33.93,1,sandy,taranto,sandy,taranto:cp_025
+cp_025,Taranto,U-Net,-47.43,-7.5,39.93,1,sandy,taranto,sandy,taranto:cp_025
+cp_025,Taranto,DeepLabV3+,-47.43,-7.5,39.93,1,sandy,taranto,sandy,taranto:cp_025
+cp_026,Taranto,Canny-Otsu,9.55,127.5,117.95,1,artificial,taranto,artificial,taranto:cp_026
+cp_026,Taranto,NDWI-Otsu,9.55,127.5,117.95,3,artificial,taranto,artificial,taranto:cp_026
+cp_026,Taranto,U-Net,9.55,165.5,155.95,1,artificial,taranto,artificial,taranto:cp_026
+cp_026,Taranto,DeepLabV3+,9.55,131.5,121.95,1,artificial,taranto,artificial,taranto:cp_026
+cp_027,Taranto,Canny-Otsu,-2.54,37.5,40.04,1,rocky,taranto,rocky,taranto:cp_027
+cp_027,Taranto,NDWI-Otsu,-2.54,37.5,40.04,1,rocky,taranto,rocky,taranto:cp_027
+cp_027,Taranto,U-Net,-2.54,7.5,10.04,1,rocky,taranto,rocky,taranto:cp_027
+cp_027,Taranto,DeepLabV3+,-2.54,37.5,40.04,1,rocky,taranto,rocky,taranto:cp_027
+cp_028,Taranto,Canny-Otsu,-25.9,-6.5,19.4,1,rocky,taranto,rocky,taranto:cp_028
+cp_028,Taranto,NDWI-Otsu,-25.9,-6.5,19.4,1,rocky,taranto,rocky,taranto:cp_028
+cp_028,Taranto,U-Net,-25.9,-14.5,11.399999999999999,1,rocky,taranto,rocky,taranto:cp_028
+cp_028,Taranto,DeepLabV3+,-25.9,-6.5,19.4,1,rocky,taranto,rocky,taranto:cp_028
+cp_029,Taranto,Canny-Otsu,-139.9,-162.5,-22.599999999999994,1,artificial,taranto,artificial,taranto:cp_029
+cp_029,Taranto,NDWI-Otsu,-139.9,-132.5,7.400000000000006,1,artificial,taranto,artificial,taranto:cp_029
+cp_029,Taranto,U-Net,-139.9,-132.5,7.400000000000006,1,artificial,taranto,artificial,taranto:cp_029
+cp_029,Taranto,DeepLabV3+,-139.9,-132.5,7.400000000000006,1,artificial,taranto,artificial,taranto:cp_029
+cp_030,Taranto,Canny-Otsu,-20.1,88.5,108.6,1,artificial,taranto,artificial,taranto:cp_030
+cp_030,Taranto,NDWI-Otsu,-20.1,88.5,108.6,1,artificial,taranto,artificial,taranto:cp_030
+cp_030,Taranto,U-Net,-20.1,88.5,108.6,1,artificial,taranto,artificial,taranto:cp_030
+cp_030,Taranto,DeepLabV3+,-20.1,58.5,78.6,1,artificial,taranto,artificial,taranto:cp_030
+cp_031,Taranto,Canny-Otsu,-16.8,,,0,rocky,taranto,rocky,taranto:cp_031
+cp_031,Taranto,NDWI-Otsu,-16.8,,,0,rocky,taranto,rocky,taranto:cp_031
+cp_031,Taranto,U-Net,-16.8,,,0,rocky,taranto,rocky,taranto:cp_031
+cp_031,Taranto,DeepLabV3+,-16.8,,,0,rocky,taranto,rocky,taranto:cp_031
+cp_032,Taranto,Canny-Otsu,-8.48,9.5,17.98,1,artificial,taranto,artificial,taranto:cp_032
+cp_032,Taranto,NDWI-Otsu,-8.48,9.5,17.98,1,artificial,taranto,artificial,taranto:cp_032
+cp_032,Taranto,U-Net,-8.48,9.5,17.98,1,artificial,taranto,artificial,taranto:cp_032
+cp_032,Taranto,DeepLabV3+,-8.48,-3.5,4.98,1,artificial,taranto,artificial,taranto:cp_032
+cp_033,Taranto,Canny-Otsu,-4.03,28.5,32.53,1,artificial,taranto,artificial,taranto:cp_033
+cp_033,Taranto,NDWI-Otsu,-4.03,28.5,32.53,1,artificial,taranto,artificial,taranto:cp_033
+cp_033,Taranto,U-Net,-4.03,-13.5,-9.469999999999999,1,artificial,taranto,artificial,taranto:cp_033
+cp_033,Taranto,DeepLabV3+,-4.03,28.5,32.53,2,artificial,taranto,artificial,taranto:cp_033
+cp_034,Taranto,Canny-Otsu,-129.33,6.5,135.83,1,artificial,taranto,artificial,taranto:cp_034
+cp_034,Taranto,NDWI-Otsu,-129.33,6.5,135.83,1,artificial,taranto,artificial,taranto:cp_034
+cp_034,Taranto,U-Net,-129.33,-18.5,110.83000000000001,1,artificial,taranto,artificial,taranto:cp_034
+cp_034,Taranto,DeepLabV3+,-129.33,6.5,135.83,1,artificial,taranto,artificial,taranto:cp_034
+cp_035,Taranto,Canny-Otsu,11.36,28.5,17.14,1,sandy,taranto,sandy,taranto:cp_035
+cp_035,Taranto,NDWI-Otsu,11.36,28.5,17.14,1,sandy,taranto,sandy,taranto:cp_035
+cp_035,Taranto,U-Net,11.36,28.5,17.14,1,sandy,taranto,sandy,taranto:cp_035
+cp_035,Taranto,DeepLabV3+,11.36,28.5,17.14,1,sandy,taranto,sandy,taranto:cp_035
+cp_036,Massafra,Canny-Otsu,-1.21,1.5,2.71,1,sandy,taranto,sandy,taranto:cp_036
+cp_036,Massafra,NDWI-Otsu,-1.21,1.5,2.71,1,sandy,taranto,sandy,taranto:cp_036
+cp_036,Massafra,U-Net,-1.21,31.5,32.71,1,sandy,taranto,sandy,taranto:cp_036
+cp_036,Massafra,DeepLabV3+,-1.21,1.5,2.71,1,sandy,taranto,sandy,taranto:cp_036
+cp_037,Massafra,Canny-Otsu,0.74,-5.5,-6.24,1,sandy,taranto,sandy,taranto:cp_037
+cp_037,Massafra,NDWI-Otsu,0.74,24.5,23.76,1,sandy,taranto,sandy,taranto:cp_037
+cp_037,Massafra,U-Net,0.74,24.5,23.76,1,sandy,taranto,sandy,taranto:cp_037
+cp_037,Massafra,DeepLabV3+,0.74,24.5,23.76,1,sandy,taranto,sandy,taranto:cp_037
+cp_038,Massafra,Canny-Otsu,3.78,15.5,11.72,1,sandy,taranto,sandy,taranto:cp_038
+cp_038,Massafra,NDWI-Otsu,3.78,20.5,16.72,1,sandy,taranto,sandy,taranto:cp_038
+cp_038,Massafra,U-Net,3.78,20.5,16.72,1,sandy,taranto,sandy,taranto:cp_038
+cp_038,Massafra,DeepLabV3+,3.78,15.5,11.72,1,sandy,taranto,sandy,taranto:cp_038
+cp_039,Palagiano,Canny-Otsu,-1.68,7.5,9.18,1,sandy,taranto,sandy,taranto:cp_039
+cp_039,Palagiano,NDWI-Otsu,-1.68,7.5,9.18,1,sandy,taranto,sandy,taranto:cp_039
+cp_039,Palagiano,U-Net,-1.68,19.5,21.18,1,sandy,taranto,sandy,taranto:cp_039
+cp_039,Palagiano,DeepLabV3+,-1.68,19.5,21.18,1,sandy,taranto,sandy,taranto:cp_039
+cp_040,Palagiano,Canny-Otsu,1.71,16.5,14.79,1,sandy,taranto,sandy,taranto:cp_040
+cp_040,Palagiano,NDWI-Otsu,1.71,16.5,14.79,1,sandy,taranto,sandy,taranto:cp_040
+cp_040,Palagiano,U-Net,1.71,16.5,14.79,1,sandy,taranto,sandy,taranto:cp_040
+cp_040,Palagiano,DeepLabV3+,1.71,16.5,14.79,1,sandy,taranto,sandy,taranto:cp_040
+cp_041,Palagiano,Canny-Otsu,0.81,-0.5,-1.31,1,sandy,taranto,sandy,taranto:cp_041
+cp_041,Palagiano,NDWI-Otsu,0.81,-0.5,-1.31,1,sandy,taranto,sandy,taranto:cp_041
+cp_041,Palagiano,U-Net,0.81,5.5,4.6899999999999995,1,sandy,taranto,sandy,taranto:cp_041
+cp_041,Palagiano,DeepLabV3+,0.81,5.5,4.6899999999999995,1,sandy,taranto,sandy,taranto:cp_041
+cp_042,Castellaneta,Canny-Otsu,4.72,18.5,13.780000000000001,1,sandy,taranto,sandy,taranto:cp_042
+cp_042,Castellaneta,NDWI-Otsu,4.72,18.5,13.780000000000001,1,sandy,taranto,sandy,taranto:cp_042
+cp_042,Castellaneta,U-Net,4.72,18.5,13.780000000000001,1,sandy,taranto,sandy,taranto:cp_042
+cp_042,Castellaneta,DeepLabV3+,4.72,29.5,24.78,1,sandy,taranto,sandy,taranto:cp_042
+cp_043,Castellaneta,Canny-Otsu,12.24,-8.5,-20.740000000000002,1,sandy,taranto,sandy,taranto:cp_043
+cp_043,Castellaneta,NDWI-Otsu,12.24,-8.5,-20.740000000000002,1,sandy,taranto,sandy,taranto:cp_043
+cp_043,Castellaneta,U-Net,12.24,-8.5,-20.740000000000002,1,sandy,taranto,sandy,taranto:cp_043
+cp_043,Castellaneta,DeepLabV3+,12.24,24.5,12.26,1,sandy,taranto,sandy,taranto:cp_043
+cp_044,Castellaneta,Canny-Otsu,13.46,0.5,-12.96,1,sandy,taranto,sandy,taranto:cp_044
+cp_044,Castellaneta,NDWI-Otsu,13.46,0.5,-12.96,1,sandy,taranto,sandy,taranto:cp_044
+cp_044,Castellaneta,U-Net,13.46,0.5,-12.96,1,sandy,taranto,sandy,taranto:cp_044
+cp_044,Castellaneta,DeepLabV3+,13.46,0.5,-12.96,1,sandy,taranto,sandy,taranto:cp_044
+cp_045,Castellaneta,Canny-Otsu,-0.64,-5.5,-4.86,1,sandy,taranto,sandy,taranto:cp_045
+cp_045,Castellaneta,NDWI-Otsu,-0.64,-5.5,-4.86,1,sandy,taranto,sandy,taranto:cp_045
+cp_045,Castellaneta,U-Net,-0.64,-5.5,-4.86,1,sandy,taranto,sandy,taranto:cp_045
+cp_045,Castellaneta,DeepLabV3+,-0.64,22.5,23.14,1,sandy,taranto,sandy,taranto:cp_045
+cp_046,Ginosa,Canny-Otsu,26.36,30.5,4.140000000000001,1,sandy,taranto,sandy,taranto:cp_046
+cp_046,Ginosa,NDWI-Otsu,26.36,30.5,4.140000000000001,1,sandy,taranto,sandy,taranto:cp_046
+cp_046,Ginosa,U-Net,26.36,-3.5,-29.86,1,sandy,taranto,sandy,taranto:cp_046
+cp_046,Ginosa,DeepLabV3+,26.36,30.5,4.140000000000001,1,sandy,taranto,sandy,taranto:cp_046
+cp_047,Ginosa,Canny-Otsu,1.01,-0.5,-1.51,1,sandy,taranto,sandy,taranto:cp_047
+cp_047,Ginosa,NDWI-Otsu,1.01,-0.5,-1.51,1,sandy,taranto,sandy,taranto:cp_047
+cp_047,Ginosa,U-Net,1.01,-0.5,-1.51,1,sandy,taranto,sandy,taranto:cp_047
+cp_047,Ginosa,DeepLabV3+,1.01,33.5,32.49,1,sandy,taranto,sandy,taranto:cp_047
+cp_048,Taranto,Canny-Otsu,-132.86,-107.5,25.360000000000014,1,rocky,taranto,rocky,taranto:cp_048
+cp_048,Taranto,NDWI-Otsu,-132.86,-107.5,25.360000000000014,1,rocky,taranto,rocky,taranto:cp_048
+cp_048,Taranto,U-Net,-132.86,-73.5,59.360000000000014,1,rocky,taranto,rocky,taranto:cp_048
+cp_048,Taranto,DeepLabV3+,-132.86,-73.5,59.360000000000014,1,rocky,taranto,rocky,taranto:cp_048
+cp_049,Taranto,Canny-Otsu,-24.4,-33.5,-9.100000000000001,1,rocky,taranto,rocky,taranto:cp_049
+cp_049,Taranto,NDWI-Otsu,-24.4,-26.5,-2.1000000000000014,1,rocky,taranto,rocky,taranto:cp_049
+cp_049,Taranto,U-Net,-24.4,0.5,24.9,1,rocky,taranto,rocky,taranto:cp_049
+cp_049,Taranto,DeepLabV3+,-24.4,34.5,58.9,1,rocky,taranto,rocky,taranto:cp_049
+cp_050,Taranto,Canny-Otsu,-9.92,-29.5,-19.58,4,artificial,taranto,artificial,taranto:cp_050
+cp_050,Taranto,NDWI-Otsu,-9.92,-29.5,-19.58,4,artificial,taranto,artificial,taranto:cp_050
+cp_050,Taranto,U-Net,-9.92,30.5,40.42,2,artificial,taranto,artificial,taranto:cp_050
+cp_050,Taranto,DeepLabV3+,-9.92,-29.5,-19.58,2,artificial,taranto,artificial,taranto:cp_050

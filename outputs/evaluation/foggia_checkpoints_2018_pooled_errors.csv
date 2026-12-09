@@ -1,0 +1,251 @@
+checkpoint,municipality,method,photo_along_m,map_along_m,error_m,crossings_on_transect,coast_type
+cp_001,Chieuti,reference_label,27.57,62.5,34.93,1,sandy
+cp_001,Chieuti,canny_otsu,27.57,31.5,3.9299999999999997,1,sandy
+cp_001,Chieuti,ndwi_otsu,27.57,62.5,34.93,1,sandy
+cp_001,Chieuti,U-Net pooled,27.57,62.5,34.93,1,sandy
+cp_001,Chieuti,DeepLabV3+ pooled,27.57,62.5,34.93,1,sandy
+cp_002,Chieuti,reference_label,21.44,25.5,4.059999999999999,1,sandy
+cp_002,Chieuti,canny_otsu,21.44,25.5,4.059999999999999,1,sandy
+cp_002,Chieuti,ndwi_otsu,21.44,25.5,4.059999999999999,1,sandy
+cp_002,Chieuti,U-Net pooled,21.44,55.5,34.06,1,sandy
+cp_002,Chieuti,DeepLabV3+ pooled,21.44,25.5,4.059999999999999,1,sandy
+cp_003,Serracapriola,reference_label,13.85,47.5,33.65,1,sandy
+cp_003,Serracapriola,canny_otsu,13.85,17.5,3.6500000000000004,1,sandy
+cp_003,Serracapriola,ndwi_otsu,13.85,47.5,33.65,1,sandy
+cp_003,Serracapriola,U-Net pooled,13.85,47.5,33.65,1,sandy
+cp_003,Serracapriola,DeepLabV3+ pooled,13.85,47.5,33.65,1,sandy
+cp_004,Serracapriola,reference_label,-69.22,-55.5,13.719999999999999,1,sandy
+cp_004,Serracapriola,canny_otsu,-69.22,-55.5,13.719999999999999,1,sandy
+cp_004,Serracapriola,ndwi_otsu,-69.22,-55.5,13.719999999999999,1,sandy
+cp_004,Serracapriola,U-Net pooled,-69.22,-25.5,43.72,1,sandy
+cp_004,Serracapriola,DeepLabV3+ pooled,-69.22,-25.5,43.72,1,sandy
+cp_005,Serracapriola,reference_label,-7.91,18.5,26.41,1,sandy
+cp_005,Serracapriola,canny_otsu,-7.91,18.5,26.41,1,sandy
+cp_005,Serracapriola,ndwi_otsu,-7.91,18.5,26.41,1,sandy
+cp_005,Serracapriola,U-Net pooled,-7.91,18.5,26.41,1,sandy
+cp_005,Serracapriola,DeepLabV3+ pooled,-7.91,18.5,26.41,1,sandy
+cp_006,Lesina,reference_label,-11.34,-4.5,6.84,1,sandy
+cp_006,Lesina,canny_otsu,-11.34,-23.5,-12.16,1,sandy
+cp_006,Lesina,ndwi_otsu,-11.34,-4.5,6.84,1,sandy
+cp_006,Lesina,U-Net pooled,-11.34,-4.5,6.84,1,sandy
+cp_006,Lesina,DeepLabV3+ pooled,-11.34,-4.5,6.84,1,sandy
+cp_007,Lesina,reference_label,8.02,23.5,15.48,1,sandy
+cp_007,Lesina,canny_otsu,8.02,23.5,15.48,1,sandy
+cp_007,Lesina,ndwi_otsu,8.02,23.5,15.48,1,sandy
+cp_007,Lesina,U-Net pooled,8.02,53.5,45.480000000000004,1,sandy
+cp_007,Lesina,DeepLabV3+ pooled,8.02,23.5,15.48,1,sandy
+cp_008,Lesina,reference_label,4.75,38.5,33.75,1,sandy
+cp_008,Lesina,canny_otsu,4.75,38.5,33.75,1,sandy
+cp_008,Lesina,ndwi_otsu,4.75,38.5,33.75,1,sandy
+cp_008,Lesina,U-Net pooled,4.75,38.5,33.75,1,sandy
+cp_008,Lesina,DeepLabV3+ pooled,4.75,38.5,33.75,1,sandy
+cp_009,Lesina,reference_label,23.2,55.5,32.3,1,sandy
+cp_009,Lesina,canny_otsu,23.2,25.5,2.3000000000000007,3,sandy
+cp_009,Lesina,ndwi_otsu,23.2,55.5,32.3,1,sandy
+cp_009,Lesina,U-Net pooled,23.2,55.5,32.3,1,sandy
+cp_009,Lesina,DeepLabV3+ pooled,23.2,55.5,32.3,1,sandy
+cp_010,Lesina,reference_label,25.77,43.5,17.73,1,sandy
+cp_010,Lesina,canny_otsu,25.77,12.5,-13.27,1,sandy
+cp_010,Lesina,ndwi_otsu,25.77,43.5,17.73,1,sandy
+cp_010,Lesina,U-Net pooled,25.77,43.5,17.73,1,sandy
+cp_010,Lesina,DeepLabV3+ pooled,25.77,43.5,17.73,1,sandy
+cp_011,Lesina,reference_label,9.0,56.5,47.5,1,sandy
+cp_011,Lesina,canny_otsu,9.0,26.5,17.5,1,sandy
+cp_011,Lesina,ndwi_otsu,9.0,56.5,47.5,1,sandy
+cp_011,Lesina,U-Net pooled,9.0,56.5,47.5,1,sandy
+cp_011,Lesina,DeepLabV3+ pooled,9.0,26.5,17.5,1,sandy
+cp_012,Lesina,reference_label,7.84,23.5,15.66,1,sandy
+cp_012,Lesina,canny_otsu,7.84,23.5,15.66,1,sandy
+cp_012,Lesina,ndwi_otsu,7.84,23.5,15.66,1,sandy
+cp_012,Lesina,U-Net pooled,7.84,23.5,15.66,1,sandy
+cp_012,Lesina,DeepLabV3+ pooled,7.84,54.5,46.66,1,sandy
+cp_013,San Nicandro Garganico,reference_label,-22.28,11.5,33.78,1,rocky
+cp_013,San Nicandro Garganico,canny_otsu,-22.28,11.5,33.78,1,rocky
+cp_013,San Nicandro Garganico,ndwi_otsu,-22.28,11.5,33.78,1,rocky
+cp_013,San Nicandro Garganico,U-Net pooled,-22.28,11.5,33.78,1,rocky
+cp_013,San Nicandro Garganico,DeepLabV3+ pooled,-22.28,11.5,33.78,1,rocky
+cp_014,Cagnano Varano,reference_label,-16.64,35.5,52.14,1,artificial
+cp_014,Cagnano Varano,canny_otsu,-16.64,35.5,52.14,1,artificial
+cp_014,Cagnano Varano,ndwi_otsu,-16.64,35.5,52.14,1,artificial
+cp_014,Cagnano Varano,U-Net pooled,-16.64,35.5,52.14,1,artificial
+cp_014,Cagnano Varano,DeepLabV3+ pooled,-16.64,35.5,52.14,1,artificial
+cp_015,Cagnano Varano,reference_label,1.37,42.5,41.13,1,sandy
+cp_015,Cagnano Varano,canny_otsu,1.37,12.5,11.129999999999999,1,sandy
+cp_015,Cagnano Varano,ndwi_otsu,1.37,42.5,41.13,1,sandy
+cp_015,Cagnano Varano,U-Net pooled,1.37,42.5,41.13,1,sandy
+cp_015,Cagnano Varano,DeepLabV3+ pooled,1.37,12.5,11.129999999999999,1,sandy
+cp_016,Ischitella,reference_label,1.54,33.5,31.96,1,sandy
+cp_016,Ischitella,canny_otsu,1.54,33.5,31.96,1,sandy
+cp_016,Ischitella,ndwi_otsu,1.54,33.5,31.96,1,sandy
+cp_016,Ischitella,U-Net pooled,1.54,63.5,61.96,1,sandy
+cp_016,Ischitella,DeepLabV3+ pooled,1.54,33.5,31.96,1,sandy
+cp_017,Ischitella,reference_label,70.89,107.5,36.61,1,sandy
+cp_017,Ischitella,canny_otsu,70.89,77.5,6.609999999999999,1,sandy
+cp_017,Ischitella,ndwi_otsu,70.89,107.5,36.61,1,sandy
+cp_017,Ischitella,U-Net pooled,70.89,77.5,6.609999999999999,1,sandy
+cp_017,Ischitella,DeepLabV3+ pooled,70.89,77.5,6.609999999999999,1,sandy
+cp_018,Rodi Garganico,reference_label,1.35,13.5,12.15,1,sandy
+cp_018,Rodi Garganico,canny_otsu,1.35,13.5,12.15,1,sandy
+cp_018,Rodi Garganico,ndwi_otsu,1.35,13.5,12.15,1,sandy
+cp_018,Rodi Garganico,U-Net pooled,1.35,13.5,12.15,1,sandy
+cp_018,Rodi Garganico,DeepLabV3+ pooled,1.35,13.5,12.15,1,sandy
+cp_019,Rodi Garganico,reference_label,28.72,56.5,27.78,1,sandy
+cp_019,Rodi Garganico,canny_otsu,28.72,25.5,-3.219999999999999,1,sandy
+cp_019,Rodi Garganico,ndwi_otsu,28.72,56.5,27.78,1,sandy
+cp_019,Rodi Garganico,U-Net pooled,28.72,56.5,27.78,1,sandy
+cp_019,Rodi Garganico,DeepLabV3+ pooled,28.72,56.5,27.78,1,sandy
+cp_020,Rodi Garganico,reference_label,2.02,20.5,18.48,1,sandy
+cp_020,Rodi Garganico,canny_otsu,2.02,20.5,18.48,1,sandy
+cp_020,Rodi Garganico,ndwi_otsu,2.02,20.5,18.48,1,sandy
+cp_020,Rodi Garganico,U-Net pooled,2.02,20.5,18.48,1,sandy
+cp_020,Rodi Garganico,DeepLabV3+ pooled,2.02,20.5,18.48,1,sandy
+cp_021,Vico del Gargano,reference_label,-5.51,1.5,7.01,1,sandy
+cp_021,Vico del Gargano,canny_otsu,-5.51,0.5,6.01,1,sandy
+cp_021,Vico del Gargano,ndwi_otsu,-5.51,1.5,7.01,1,sandy
+cp_021,Vico del Gargano,U-Net pooled,-5.51,0.5,6.01,1,sandy
+cp_021,Vico del Gargano,DeepLabV3+ pooled,-5.51,31.5,37.01,1,sandy
+cp_022,Vico del Gargano,reference_label,2.66,5.5,2.84,1,rocky
+cp_022,Vico del Gargano,canny_otsu,2.66,43.5,40.84,1,rocky
+cp_022,Vico del Gargano,ndwi_otsu,2.66,43.5,40.84,1,rocky
+cp_022,Vico del Gargano,U-Net pooled,2.66,-32.5,-35.16,1,rocky
+cp_022,Vico del Gargano,DeepLabV3+ pooled,2.66,-32.5,-35.16,1,rocky
+cp_023,Peschici,reference_label,47.91,73.5,25.590000000000003,1,rocky
+cp_023,Peschici,canny_otsu,47.91,59.5,11.590000000000003,1,rocky
+cp_023,Peschici,ndwi_otsu,47.91,73.5,25.590000000000003,1,rocky
+cp_023,Peschici,U-Net pooled,47.91,73.5,25.590000000000003,1,rocky
+cp_023,Peschici,DeepLabV3+ pooled,47.91,73.5,25.590000000000003,1,rocky
+cp_024,Peschici,reference_label,-149.21,-121.5,27.710000000000008,1,rocky
+cp_024,Peschici,canny_otsu,-149.21,-121.5,27.710000000000008,1,rocky
+cp_024,Peschici,ndwi_otsu,-149.21,-121.5,27.710000000000008,1,rocky
+cp_024,Peschici,U-Net pooled,-149.21,-88.5,60.71000000000001,1,rocky
+cp_024,Peschici,DeepLabV3+ pooled,-149.21,-88.5,60.71000000000001,1,rocky
+cp_025,Vieste,reference_label,-14.37,13.5,27.869999999999997,1,sandy
+cp_025,Vieste,canny_otsu,-14.37,2.5,16.869999999999997,1,sandy
+cp_025,Vieste,ndwi_otsu,-14.37,13.5,27.869999999999997,1,sandy
+cp_025,Vieste,U-Net pooled,-14.37,2.5,16.869999999999997,1,sandy
+cp_025,Vieste,DeepLabV3+ pooled,-14.37,71.5,85.87,1,sandy
+cp_026,Vieste,reference_label,21.79,32.5,10.71,1,sandy
+cp_026,Vieste,canny_otsu,21.79,32.5,10.71,1,sandy
+cp_026,Vieste,ndwi_otsu,21.79,32.5,10.71,1,sandy
+cp_026,Vieste,U-Net pooled,21.79,32.5,10.71,1,sandy
+cp_026,Vieste,DeepLabV3+ pooled,21.79,32.5,10.71,1,sandy
+cp_027,Vieste,reference_label,13.17,20.5,7.33,1,rocky
+cp_027,Vieste,canny_otsu,13.17,-12.5,-25.67,1,rocky
+cp_027,Vieste,ndwi_otsu,13.17,20.5,7.33,1,rocky
+cp_027,Vieste,U-Net pooled,13.17,-12.5,-25.67,1,rocky
+cp_027,Vieste,DeepLabV3+ pooled,13.17,-12.5,-25.67,1,rocky
+cp_028,Vieste,reference_label,-171.17,-146.5,24.669999999999987,5,rocky
+cp_028,Vieste,canny_otsu,-171.17,-177.5,-6.3300000000000125,5,rocky
+cp_028,Vieste,ndwi_otsu,-171.17,-146.5,24.669999999999987,3,rocky
+cp_028,Vieste,U-Net pooled,-171.17,-133.5,37.66999999999999,2,rocky
+cp_028,Vieste,DeepLabV3+ pooled,-171.17,96.5,267.66999999999996,1,rocky
+cp_029,Vieste,reference_label,2.55,-23.5,-26.05,1,sandy
+cp_029,Vieste,canny_otsu,2.55,-23.5,-26.05,1,sandy
+cp_029,Vieste,ndwi_otsu,2.55,-23.5,-26.05,1,sandy
+cp_029,Vieste,U-Net pooled,2.55,-23.5,-26.05,1,sandy
+cp_029,Vieste,DeepLabV3+ pooled,2.55,7.5,4.95,1,sandy
+cp_030,Vieste,reference_label,-125.75,-113.5,12.25,1,rocky
+cp_030,Vieste,canny_otsu,-125.75,-113.5,12.25,1,rocky
+cp_030,Vieste,ndwi_otsu,-125.75,-113.5,12.25,1,rocky
+cp_030,Vieste,U-Net pooled,-125.75,-143.5,-17.75,1,rocky
+cp_030,Vieste,DeepLabV3+ pooled,-125.75,-143.5,-17.75,1,rocky
+cp_031,Vieste,reference_label,-155.41,-108.5,46.91,3,rocky
+cp_031,Vieste,canny_otsu,-155.41,-108.5,46.91,3,rocky
+cp_031,Vieste,ndwi_otsu,-155.41,-18.5,136.91,1,rocky
+cp_031,Vieste,U-Net pooled,-155.41,-78.5,76.91,1,rocky
+cp_031,Vieste,DeepLabV3+ pooled,-155.41,-78.5,76.91,1,rocky
+cp_032,Vieste,reference_label,-45.18,-33.5,11.68,1,rocky
+cp_032,Vieste,canny_otsu,-45.18,-33.5,11.68,1,rocky
+cp_032,Vieste,ndwi_otsu,-45.18,-33.5,11.68,1,rocky
+cp_032,Vieste,U-Net pooled,-45.18,-23.5,21.68,1,rocky
+cp_032,Vieste,DeepLabV3+ pooled,-45.18,13.5,58.68,1,rocky
+cp_033,Mattinata,reference_label,-20.14,1.5,21.64,1,rocky
+cp_033,Mattinata,canny_otsu,-20.14,-32.5,-12.36,1,rocky
+cp_033,Mattinata,ndwi_otsu,-20.14,1.5,21.64,1,rocky
+cp_033,Mattinata,U-Net pooled,-20.14,1.5,21.64,1,rocky
+cp_033,Mattinata,DeepLabV3+ pooled,-20.14,1.5,21.64,1,rocky
+cp_034,Mattinata,reference_label,12.16,11.5,-0.6600000000000001,1,rocky
+cp_034,Mattinata,canny_otsu,12.16,11.5,-0.6600000000000001,1,rocky
+cp_034,Mattinata,ndwi_otsu,12.16,11.5,-0.6600000000000001,1,rocky
+cp_034,Mattinata,U-Net pooled,12.16,11.5,-0.6600000000000001,1,rocky
+cp_034,Mattinata,DeepLabV3+ pooled,12.16,41.5,29.34,1,rocky
+cp_035,Mattinata,reference_label,-46.3,-30.5,15.799999999999997,1,rocky
+cp_035,Mattinata,canny_otsu,-46.3,-30.5,15.799999999999997,1,rocky
+cp_035,Mattinata,ndwi_otsu,-46.3,-30.5,15.799999999999997,1,rocky
+cp_035,Mattinata,U-Net pooled,-46.3,-61.5,-15.200000000000003,1,rocky
+cp_035,Mattinata,DeepLabV3+ pooled,-46.3,-30.5,15.799999999999997,1,rocky
+cp_036,Mattinata,reference_label,-0.71,-2.5,-1.79,1,sandy
+cp_036,Mattinata,canny_otsu,-0.71,-2.5,-1.79,1,sandy
+cp_036,Mattinata,ndwi_otsu,-0.71,-2.5,-1.79,1,sandy
+cp_036,Mattinata,U-Net pooled,-0.71,-2.5,-1.79,1,sandy
+cp_036,Mattinata,DeepLabV3+ pooled,-0.71,-2.5,-1.79,1,sandy
+cp_037,Mattinata,reference_label,17.21,7.5,-9.71,1,sandy
+cp_037,Mattinata,canny_otsu,17.21,7.5,-9.71,1,sandy
+cp_037,Mattinata,ndwi_otsu,17.21,7.5,-9.71,1,sandy
+cp_037,Mattinata,U-Net pooled,17.21,7.5,-9.71,1,sandy
+cp_037,Mattinata,DeepLabV3+ pooled,17.21,7.5,-9.71,1,sandy
+cp_038,Monte Sant'Angelo,reference_label,20.31,12.5,-7.809999999999999,1,rocky
+cp_038,Monte Sant'Angelo,canny_otsu,20.31,12.5,-7.809999999999999,1,rocky
+cp_038,Monte Sant'Angelo,ndwi_otsu,20.31,12.5,-7.809999999999999,1,rocky
+cp_038,Monte Sant'Angelo,U-Net pooled,20.31,12.5,-7.809999999999999,1,rocky
+cp_038,Monte Sant'Angelo,DeepLabV3+ pooled,20.31,12.5,-7.809999999999999,1,rocky
+cp_039,Monte Sant'Angelo,reference_label,-69.21,-67.5,1.7099999999999937,1,sandy
+cp_039,Monte Sant'Angelo,canny_otsu,-69.21,-67.5,1.7099999999999937,1,sandy
+cp_039,Monte Sant'Angelo,ndwi_otsu,-69.21,-67.5,1.7099999999999937,1,sandy
+cp_039,Monte Sant'Angelo,U-Net pooled,-69.21,-67.5,1.7099999999999937,1,sandy
+cp_039,Monte Sant'Angelo,DeepLabV3+ pooled,-69.21,-50.5,18.709999999999994,1,sandy
+cp_040,Manfredonia,reference_label,-13.39,-19.5,-6.109999999999999,1,artificial
+cp_040,Manfredonia,canny_otsu,-13.39,-19.5,-6.109999999999999,3,artificial
+cp_040,Manfredonia,ndwi_otsu,-13.39,-19.5,-6.109999999999999,1,artificial
+cp_040,Manfredonia,U-Net pooled,-13.39,-19.5,-6.109999999999999,1,artificial
+cp_040,Manfredonia,DeepLabV3+ pooled,-13.39,-19.5,-6.109999999999999,1,artificial
+cp_041,Manfredonia,reference_label,-117.89,-18.5,99.39,2,artificial
+cp_041,Manfredonia,canny_otsu,-117.89,,,0,artificial
+cp_041,Manfredonia,ndwi_otsu,-117.89,-18.5,99.39,2,artificial
+cp_041,Manfredonia,U-Net pooled,-117.89,,,0,artificial
+cp_041,Manfredonia,DeepLabV3+ pooled,-117.89,,,0,artificial
+cp_042,Manfredonia,reference_label,92.84,92.5,-0.3400000000000034,1,artificial
+cp_042,Manfredonia,canny_otsu,92.84,92.5,-0.3400000000000034,1,artificial
+cp_042,Manfredonia,ndwi_otsu,92.84,92.5,-0.3400000000000034,1,artificial
+cp_042,Manfredonia,U-Net pooled,92.84,92.5,-0.3400000000000034,1,artificial
+cp_042,Manfredonia,DeepLabV3+ pooled,92.84,92.5,-0.3400000000000034,1,artificial
+cp_043,Manfredonia,reference_label,2.32,-6.5,-8.82,1,sandy
+cp_043,Manfredonia,canny_otsu,2.32,-6.5,-8.82,1,sandy
+cp_043,Manfredonia,ndwi_otsu,2.32,-6.5,-8.82,1,sandy
+cp_043,Manfredonia,U-Net pooled,2.32,-6.5,-8.82,1,sandy
+cp_043,Manfredonia,DeepLabV3+ pooled,2.32,-6.5,-8.82,1,sandy
+cp_044,Manfredonia,reference_label,9.98,4.5,-5.48,1,sandy
+cp_044,Manfredonia,canny_otsu,9.98,4.5,-5.48,1,sandy
+cp_044,Manfredonia,ndwi_otsu,9.98,4.5,-5.48,1,sandy
+cp_044,Manfredonia,U-Net pooled,9.98,4.5,-5.48,1,sandy
+cp_044,Manfredonia,DeepLabV3+ pooled,9.98,4.5,-5.48,1,sandy
+cp_045,Manfredonia,reference_label,4.76,10.5,5.74,1,sandy
+cp_045,Manfredonia,canny_otsu,4.76,10.5,5.74,1,sandy
+cp_045,Manfredonia,ndwi_otsu,4.76,10.5,5.74,1,sandy
+cp_045,Manfredonia,U-Net pooled,4.76,10.5,5.74,1,sandy
+cp_045,Manfredonia,DeepLabV3+ pooled,4.76,41.5,36.74,1,sandy
+cp_046,Manfredonia,reference_label,10.21,17.5,7.289999999999999,1,sandy
+cp_046,Manfredonia,canny_otsu,10.21,17.5,7.289999999999999,1,sandy
+cp_046,Manfredonia,ndwi_otsu,10.21,17.5,7.289999999999999,1,sandy
+cp_046,Manfredonia,U-Net pooled,10.21,17.5,7.289999999999999,1,sandy
+cp_046,Manfredonia,DeepLabV3+ pooled,10.21,49.5,39.29,1,sandy
+cp_047,Zapponeta,reference_label,-12.97,12.5,25.47,1,sandy
+cp_047,Zapponeta,canny_otsu,-12.97,-22.5,-9.53,1,sandy
+cp_047,Zapponeta,ndwi_otsu,-12.97,12.5,25.47,1,sandy
+cp_047,Zapponeta,U-Net pooled,-12.97,-22.5,-9.53,1,sandy
+cp_047,Zapponeta,DeepLabV3+ pooled,-12.97,-22.5,-9.53,1,sandy
+cp_048,Zapponeta,reference_label,2.71,19.5,16.79,1,artificial
+cp_048,Zapponeta,canny_otsu,2.71,-17.5,-20.21,1,artificial
+cp_048,Zapponeta,ndwi_otsu,2.71,19.5,16.79,1,artificial
+cp_048,Zapponeta,U-Net pooled,2.71,19.5,16.79,1,artificial
+cp_048,Zapponeta,DeepLabV3+ pooled,2.71,-17.5,-20.21,1,artificial
+cp_049,Zapponeta,reference_label,15.89,56.5,40.61,1,sandy
+cp_049,Zapponeta,canny_otsu,15.89,25.5,9.61,1,sandy
+cp_049,Zapponeta,ndwi_otsu,15.89,56.5,40.61,1,sandy
+cp_049,Zapponeta,U-Net pooled,15.89,56.5,40.61,1,sandy
+cp_049,Zapponeta,DeepLabV3+ pooled,15.89,56.5,40.61,1,sandy
+cp_050,Zapponeta,reference_label,-3.98,21.5,25.48,1,sandy
+cp_050,Zapponeta,canny_otsu,-3.98,21.5,25.48,1,sandy
+cp_050,Zapponeta,ndwi_otsu,-3.98,21.5,25.48,1,sandy
+cp_050,Zapponeta,U-Net pooled,-3.98,21.5,25.48,1,sandy
+cp_050,Zapponeta,DeepLabV3+ pooled,-3.98,21.5,25.48,1,sandy

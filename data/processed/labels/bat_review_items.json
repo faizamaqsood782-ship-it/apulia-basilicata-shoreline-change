@@ -1,0 +1,430 @@
+{
+ "items": [
+  {
+   "id": "2024-2",
+   "year": 2024,
+   "region_id": 2,
+   "role": "training",
+   "area_ha": 1934.9,
+   "municipality": "Margherita di Savoia",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 98,
+   "draft_land_pct": 2,
+   "lat": 41.39783,
+   "lon": 16.05701,
+   "image": "2024_2.png"
+  },
+  {
+   "id": "2024-13",
+   "year": 2024,
+   "region_id": 13,
+   "role": "training",
+   "area_ha": 140.6,
+   "municipality": "Margherita di Savoia",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 99,
+   "draft_land_pct": 1,
+   "lat": 41.38347,
+   "lon": 16.11795,
+   "image": "2024_13.png"
+  },
+  {
+   "id": "2024-14",
+   "year": 2024,
+   "region_id": 14,
+   "role": "training",
+   "area_ha": 16.1,
+   "municipality": "Margherita di Savoia",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree"
+   ],
+   "draft_water_pct": 94,
+   "draft_land_pct": 6,
+   "lat": 41.38003,
+   "lon": 16.13816,
+   "image": "2024_14.png"
+  },
+  {
+   "id": "2024-26",
+   "year": 2024,
+   "region_id": 26,
+   "role": "training",
+   "area_ha": 15.8,
+   "municipality": "Barletta",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.32914,
+   "lon": 16.2873,
+   "image": "2024_26.png"
+  },
+  {
+   "id": "2024-33",
+   "year": 2024,
+   "region_id": 33,
+   "role": "training",
+   "area_ha": 11.3,
+   "municipality": "Trani",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.26923,
+   "lon": 16.43996,
+   "image": "2024_33.png"
+  },
+  {
+   "id": "2024-36",
+   "year": 2024,
+   "region_id": 36,
+   "role": "training",
+   "area_ha": 9.7,
+   "municipality": "Bisceglie",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.25437,
+   "lon": 16.48224,
+   "image": "2024_36.png"
+  },
+  {
+   "id": "2024-22",
+   "year": 2024,
+   "region_id": 22,
+   "role": "training",
+   "area_ha": 8.5,
+   "municipality": "Margherita di Savoia",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.3604,
+   "lon": 16.19485,
+   "image": "2024_22.png"
+  },
+  {
+   "id": "2024-25",
+   "year": 2024,
+   "region_id": 25,
+   "role": "training",
+   "area_ha": 7.5,
+   "municipality": "Barletta",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.3281,
+   "lon": 16.29571,
+   "image": "2024_25.png"
+  },
+  {
+   "id": "2024-30",
+   "year": 2024,
+   "region_id": 30,
+   "role": "training",
+   "area_ha": 4.9,
+   "municipality": "Trani",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.28037,
+   "lon": 16.42444,
+   "image": "2024_30.png"
+  },
+  {
+   "id": "2024-12",
+   "year": 2024,
+   "region_id": 12,
+   "role": "training",
+   "area_ha": 2.6,
+   "municipality": "Margherita di Savoia",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.38872,
+   "lon": 16.13383,
+   "image": "2024_12.png"
+  },
+  {
+   "id": "2024-29",
+   "year": 2024,
+   "region_id": 29,
+   "role": "training",
+   "area_ha": 2.5,
+   "municipality": "Trani",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.28391,
+   "lon": 16.42201,
+   "image": "2024_29.png"
+  },
+  {
+   "id": "2024-38",
+   "year": 2024,
+   "region_id": 38,
+   "role": "training",
+   "area_ha": 2.4,
+   "municipality": "Bisceglie",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.24688,
+   "lon": 16.50767,
+   "image": "2024_38.png"
+  },
+  {
+   "id": "2024-31",
+   "year": 2024,
+   "region_id": 31,
+   "role": "training",
+   "area_ha": 2.2,
+   "municipality": "Trani",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.27947,
+   "lon": 16.42066,
+   "image": "2024_31.png"
+  },
+  {
+   "id": "2018-2",
+   "year": 2018,
+   "region_id": 2,
+   "role": "test",
+   "area_ha": 2251.1,
+   "municipality": "Margherita di Savoia",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland"
+   ],
+   "draft_water_pct": 98,
+   "draft_land_pct": 2,
+   "lat": 41.39773,
+   "lon": 16.06759,
+   "image": "2018_2.png"
+  },
+  {
+   "id": "2018-23",
+   "year": 2018,
+   "region_id": 23,
+   "role": "test",
+   "area_ha": 16.1,
+   "municipality": "Barletta",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.32914,
+   "lon": 16.2873,
+   "image": "2018_23.png"
+  },
+  {
+   "id": "2018-8",
+   "year": 2018,
+   "region_id": 8,
+   "role": "test",
+   "area_ha": 15.3,
+   "municipality": "Margherita di Savoia",
+   "reasons": [
+    "water separated from the sea",
+    "water indices disagree"
+   ],
+   "draft_water_pct": 94,
+   "draft_land_pct": 6,
+   "lat": 41.38003,
+   "lon": 16.13834,
+   "image": "2018_8.png"
+  },
+  {
+   "id": "2018-30",
+   "year": 2018,
+   "region_id": 30,
+   "role": "test",
+   "area_ha": 11.8,
+   "municipality": "Trani",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.26923,
+   "lon": 16.43996,
+   "image": "2018_30.png"
+  },
+  {
+   "id": "2018-34",
+   "year": 2018,
+   "region_id": 34,
+   "role": "test",
+   "area_ha": 10.0,
+   "municipality": "Bisceglie",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.25437,
+   "lon": 16.48224,
+   "image": "2018_34.png"
+  },
+  {
+   "id": "2018-22",
+   "year": 2018,
+   "region_id": 22,
+   "role": "test",
+   "area_ha": 8.0,
+   "municipality": "Barletta",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.3281,
+   "lon": 16.29553,
+   "image": "2018_22.png"
+  },
+  {
+   "id": "2018-19",
+   "year": 2018,
+   "region_id": 19,
+   "role": "test",
+   "area_ha": 6.4,
+   "municipality": "Margherita di Savoia",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.36026,
+   "lon": 16.19574,
+   "image": "2018_19.png"
+  },
+  {
+   "id": "2018-26",
+   "year": 2018,
+   "region_id": 26,
+   "role": "test",
+   "area_ha": 4.9,
+   "municipality": "Trani",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.28051,
+   "lon": 16.42444,
+   "image": "2018_26.png"
+  },
+  {
+   "id": "2018-35",
+   "year": 2018,
+   "region_id": 35,
+   "role": "test",
+   "area_ha": 2.8,
+   "municipality": "Bisceglie",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.24702,
+   "lon": 16.50749,
+   "image": "2018_35.png"
+  },
+  {
+   "id": "2018-5",
+   "year": 2018,
+   "region_id": 5,
+   "role": "test",
+   "area_ha": 2.7,
+   "municipality": "Margherita di Savoia",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.38872,
+   "lon": 16.13329,
+   "image": "2018_5.png"
+  },
+  {
+   "id": "2018-25",
+   "year": 2018,
+   "region_id": 25,
+   "role": "test",
+   "area_ha": 2.5,
+   "municipality": "Trani",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.28391,
+   "lon": 16.42201,
+   "image": "2018_25.png"
+  },
+  {
+   "id": "2018-27",
+   "year": 2018,
+   "region_id": 27,
+   "role": "test",
+   "area_ha": 2.1,
+   "municipality": "Trani",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 41.27961,
+   "lon": 16.42066,
+   "image": "2018_27.png"
+  },
+  {
+   "id": "2018-32",
+   "year": 2018,
+   "region_id": 32,
+   "role": "test",
+   "area_ha": 2.1,
+   "municipality": "Trani",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 41.26219,
+   "lon": 16.4518,
+   "image": "2018_32.png"
+  }
+ ]
+}

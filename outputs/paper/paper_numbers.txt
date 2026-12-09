@@ -1,0 +1,273 @@
+== Accuracy, 2018 maps vs 2019 orthophoto waterline ==
+     group     method  checkpoints  no_crossing  bias_m  median_signed_m  mae_m  median_abs_m  rmse_m  within_30m_pct  within_60m_pct
+     sandy Canny-Otsu          139            0    11.5             11.6   16.2          13.2    20.3            86.3            98.6
+     sandy  NDWI-Otsu          139            0    17.6             17.1   20.3          18.2    24.6            77.7            97.8
+     sandy      U-Net          139            0    18.5             18.5   21.9          20.7    26.1            71.9            98.6
+     sandy DeepLabV3+          139            0    24.2             25.7   26.3          25.8    31.5            59.0            95.7
+     rocky Canny-Otsu          151            1    33.0             29.7   35.0          30.2    45.6            49.3            92.7
+     rocky  NDWI-Otsu          151            1    39.1             34.6   40.3          35.3    52.7            44.0            86.0
+     rocky      U-Net          151            1    30.4             26.3   34.4          27.1    44.5            55.3            88.7
+     rocky DeepLabV3+          151            1    41.0             38.6   44.7          38.8    57.6            38.0            78.7
+artificial Canny-Otsu           60            1    31.8             23.6   46.1          30.8    64.3            49.2            76.3
+artificial  NDWI-Otsu           60            0    40.2             31.1   54.1          32.5    73.5            40.0            73.3
+artificial      U-Net           60            3    36.5             26.7   48.6          29.7    69.8            50.9            73.7
+artificial DeepLabV3+           60            5    37.9             29.5   52.9          38.2    70.7            43.6            61.8
+       all Canny-Otsu          350            2    24.2             19.9   29.3          22.3    42.0            64.1            92.2
+       all  NDWI-Otsu          350            1    30.7             25.7   34.7          26.2    48.6            56.7            88.5
+       all      U-Net          350            4    26.6             23.6   31.7          25.6    44.0            61.3            90.2
+       all DeepLabV3+          350            6    33.7             30.3   38.6          31.5    51.4            47.4            82.8
+checkpoints per coast type: {'rocky': 151, 'sandy': 139, 'artificial': 60}
+
+== Paired bootstrap of |error| difference (B=10000, seed=20261201) ==
+     group                  comparison  pairs  mean_diff_m  ci_low_m  ci_high_m  share_canny_better_pct
+     sandy      Canny-Otsu minus U-Net    139        -5.74     -7.94      -3.60                   30.22
+     sandy Canny-Otsu minus DeepLabV3+    139       -10.17    -13.21      -7.25                   45.32
+     sandy  Canny-Otsu minus NDWI-Otsu    139        -4.18     -5.88      -2.60                   22.30
+     rocky      Canny-Otsu minus U-Net    150         0.59     -3.05       4.18                   20.00
+     rocky Canny-Otsu minus DeepLabV3+    150        -9.79    -15.37      -4.79                   40.00
+     rocky  Canny-Otsu minus NDWI-Otsu    150        -5.31     -8.29      -2.82                   15.33
+artificial      Canny-Otsu minus U-Net     57        -1.94    -10.18       5.46                   22.81
+artificial Canny-Otsu minus DeepLabV3+     55        -5.09    -17.34       6.24                   34.55
+artificial  Canny-Otsu minus NDWI-Otsu     59        -7.17    -13.61      -1.87                   23.73
+       all      Canny-Otsu minus U-Net    346        -2.37     -4.54      -0.15                   24.57
+       all Canny-Otsu minus DeepLabV3+    344        -9.19    -12.51      -6.08                   41.28
+       all  Canny-Otsu minus NDWI-Otsu    348        -5.18     -6.94      -3.60                   19.54
+
+== Bari, Sentinel-2 2019 vs Landsat 2018 (Canny-Otsu) ==
+                                  method  bias_m  median_error_m  std_m  mae_m  within_15m_pct  within_30m_pct  within_60m_pct
+              Sentinel-2 2019 Canny-Otsu    12.2            10.4   12.0   12.8            65.0            90.0            99.0
+Landsat 2018 Canny-Otsu (zone threshold)    34.2            31.5   24.9   36.4            11.0            43.0            91.0
+
+== 2018 test, mIoU in the 300 m coastal strip (pooled models) ==
+           sector  ndwi_otsu  canny_otsu  unet  deeplabv3plus
+           Foggia      0.995       0.968 0.961          0.942
+              BAT      0.990       0.961 0.962          0.947
+             Bari      0.961       0.984 0.958          0.933
+         Brindisi      0.982       0.984 0.957          0.931
+            Lecce      0.956       0.963 0.958          0.931
+          Taranto      0.985       0.985 0.968          0.943
+Ionian Basilicata      0.999       0.965 0.975          0.953
+
+== Sectors ==
+           sector  coast_km  tide_m  E_tide_m  U_L57_m  U_L89_m  U_S2_m  transects_total  usable_landsat_1990_2009  flagged_landsat_1990_2009  usable_sentinel2  flagged_sentinel2  pct_sandy  pct_rocky  pct_artificial  pct_river  pct_unknown
+           Foggia    170.46    0.42      21.0    59.72    34.79   26.57             1661                      1530                         88              1415                246      63.89      30.39            5.72       0.00         0.00
+              BAT     49.96    0.43      21.5    59.89    35.09   26.97              513                       453                         60               375                138      47.47      19.73           32.27       0.53         0.00
+             Bari     91.40    0.43      21.5    59.89    35.09   26.97              869                       725                        138               669                200       9.12      73.09            7.77       0.00        10.01
+         Brindisi     96.42    0.43      21.5    59.89    35.09   26.97              800                       689                         82               626                169      39.94      55.59            4.47       0.00         0.00
+            Lecce    218.23    0.28      14.0    57.63    31.06   21.47             2057                      1834                        213              1780                267      29.66      67.98            2.19       0.17         0.00
+          Taranto    113.32    0.25      12.5    57.28    30.42   20.52             1023                       883                        134               836                187      60.65      35.05            4.31       0.00         0.00
+Ionian Basilicata     36.90    0.25      12.5    57.28    30.42   20.52              393                       341                         48               290                 99      92.41       1.03            0.00       6.55         0.00
+
+== Rates, main series (robust = significant and same sign in all 7 threshold variants) ==
+               series            sector  usable  mean_LRR  median_LRR  variant_mean_min  variant_mean_max  mean_NSM  pct_erosion_sig  pct_erosion_robust  pct_accretion_sig  pct_accretion_robust  robust_of_sig_erosion_pct  robust_of_sig_accretion_pct  robust_erosion_km  robust_accretion_km
+Landsat 5/7 1990-2009            Foggia    1530      0.01        0.00             -0.00              0.36     -1.54             2.88                2.88               2.35                  2.35                     100.00                       100.00                4.4                  3.6
+Landsat 5/7 1990-2009               BAT     453      0.02        0.00              0.02              0.33     -1.24             8.17                8.17               7.51                  7.51                     100.00                       100.00                3.7                  3.4
+Landsat 5/7 1990-2009              Bari     725     -0.08        0.00             -0.08              0.38     -2.75             0.69                0.69               0.00                  0.00                     100.00                          NaN                0.5                  0.0
+Landsat 5/7 1990-2009          Brindisi     689     -0.32       -0.04             -0.33              0.01     -8.41             1.45                1.31               0.29                  0.29                      90.00                       100.00                0.9                  0.2
+Landsat 5/7 1990-2009             Lecce    1834     -0.04        0.00             -0.07              0.20     -2.47             1.31                1.20               0.87                  0.87                      91.67                       100.00                2.2                  1.6
+Landsat 5/7 1990-2009           Taranto     883     -0.05        0.00             -0.09              0.33     -2.46             0.68                0.23               0.68                  0.68                      33.33                       100.00                0.2                  0.6
+Landsat 5/7 1990-2009 Ionian Basilicata     341     -1.32       -0.88             -1.32             -0.33    -30.32            24.34               24.05               1.76                  1.76                      98.80                       100.00                8.2                  0.6
+Landsat 5/7 1990-2009            Region    6455     -0.13        0.00               NaN               NaN     -4.30             3.24                3.11               1.55                  1.55                      96.17                       100.00               20.1                 10.0
+ Sentinel-2 2016-2024            Foggia    1415     -0.05        0.00             -0.10             -0.03     -2.59             9.68                8.98               7.63                  7.42                      92.70                        97.22               12.7                 10.5
+ Sentinel-2 2016-2024               BAT     375     -0.19       -0.19             -0.46             -0.06     -3.84            13.87               11.73               8.00                  7.47                      84.62                        93.33                4.4                  2.8
+ Sentinel-2 2016-2024              Bari     669     -0.09        0.00             -0.24             -0.06     -2.19             1.79                1.79               0.45                  0.30                     100.00                        66.67                1.2                  0.2
+ Sentinel-2 2016-2024          Brindisi     626     -0.03        0.00             -0.18             -0.03     -1.16             3.19                3.19               0.96                  0.96                     100.00                       100.00                2.0                  0.6
+ Sentinel-2 2016-2024             Lecce    1780     -0.23       -0.03             -0.23             -0.15     -1.37             9.49                9.27               0.90                  0.84                      97.63                        93.75               16.5                  1.5
+ Sentinel-2 2016-2024           Taranto     836      0.40        0.24              0.26              0.40      4.83             1.67                1.67              12.20                 11.96                     100.00                        98.04                1.4                 10.0
+ Sentinel-2 2016-2024 Ionian Basilicata     290     -1.98       -1.74             -1.98             -0.50     -8.02            43.45               38.28               4.83                  2.76                      88.10                        57.14               11.1                  0.8
+ Sentinel-2 2016-2024            Region    5991     -0.15        0.00               NaN               NaN     -1.34             8.85                8.23               4.66                  4.41                      93.02                        94.62               49.3                 26.4
+
+== Rates by coast type ==
+               series coast_type  usable  mean_LRR  median_LRR  p10_LRR  p90_LRR  pct_erosion_robust  pct_accretion_robust  share_of_robust_erosion_pct
+Landsat 5/7 1990-2009      sandy    2790     -0.27        0.00    -1.41     0.92                6.16                  2.69                        85.57
+Landsat 5/7 1990-2009      rocky    2968     -0.04        0.00    -0.79     0.53                0.30                  0.44                         4.48
+Landsat 5/7 1990-2009 artificial     593      0.21        0.00    -0.87     1.40                1.52                  2.02                         4.48
+Landsat 5/7 1990-2009      river      31     -2.97       -1.89    -7.12     0.29               35.48                  0.00                         5.47
+ Sentinel-2 2016-2024      sandy    2696     -0.28       -0.09    -1.67     1.10               14.43                  7.27                        78.90
+ Sentinel-2 2016-2024      rocky    2847     -0.00        0.00    -0.47     0.47                2.18                  1.97                        12.58
+ Sentinel-2 2016-2024 artificial     357     -0.21       -0.12    -1.12     0.48                8.12                  3.08                         5.88
+ Sentinel-2 2016-2024      river      24     -1.58       -1.68    -4.08     0.35               37.50                  4.17                         1.83
+
+== Municipalities (>= 20 usable transects), Landsat 5/7 1990-2009, sorted by main mean LRR ==
+                    sector           municipality  transects  mean_LRR_main  mean_LRR_min_variant  mean_LRR_max_variant  pct_erosion_main  pct_erosion_robust  pct_accretion_main  pct_accretion_robust
+Matera (Ionian Basilicata)             Rotondella         26          -5.15                 -5.15                 -4.17             80.77               80.77                0.00                  0.00
+Matera (Ionian Basilicata)               Policoro         65          -1.94                 -1.94                 -0.55             21.54               21.54                0.00                  0.00
+Matera (Ionian Basilicata)               Bernalda         72          -1.90                 -1.93                 -1.54             38.89               38.89                0.00                  0.00
+                    Foggia          Serracapriola         73          -1.81                 -1.83                 -1.53             32.88               32.88                0.00                  0.00
+Matera (Ionian Basilicata)        Scanzano Jonico         74          -0.70                 -0.70                 -0.04             14.86               14.86                8.11                  8.11
+                       BAT               Barletta        129          -0.55                 -0.57                 -0.35             15.50               15.50                0.78                  0.78
+Matera (Ionian Basilicata)               Pisticci         66          -0.52                 -0.64                  0.00             13.64               12.12                0.00                  0.00
+                    Foggia              Zapponeta        109          -0.50                 -0.50                  0.00              5.50                5.50                0.00                  0.00
+                  Brindisi               Brindisi        234          -0.47                 -0.49                 -0.11              2.56                2.56                0.00                  0.00
+                     Lecce                 Ugento        102          -0.39                 -0.39                 -0.14              9.80                9.80                2.94                  2.94
+                  Brindisi                 Ostuni        137          -0.35                 -0.39                 -0.01              0.73                0.00                0.00                  0.00
+                     Lecce                  Lecce        203          -0.33                 -0.33                 -0.02              1.97                1.97                0.00                  0.00
+                   Taranto                Lizzano         39          -0.28                 -0.44                 -0.07              0.00                0.00                0.00                  0.00
+                  Brindisi              Carovigno        121          -0.28                 -0.35                 -0.01              0.83                0.83                0.00                  0.00
+                     Lecce                Vernole         83          -0.28                 -0.28                  0.16              2.41                1.20                0.00                  0.00
+                      Bari           Mola di Bari        104          -0.27                 -0.35                 -0.05              0.96                0.96                0.00                  0.00
+                   Taranto             Torricella         24          -0.26                 -0.27                  0.12              0.00                0.00                0.00                  0.00
+                     Lecce                  Salve         68          -0.25                 -0.26                 -0.03              0.00                0.00                0.00                  0.00
+                     Lecce                 Racale         36          -0.24                 -0.24                  0.19              0.00                0.00                0.00                  0.00
+                      Bari       Polignano a Mare        118          -0.23                 -0.36                  0.30              0.00                0.00                0.00                  0.00
+                  Brindisi                 Fasano        132          -0.23                 -0.23                  0.09              0.76                0.76                0.00                  0.00
+                    Foggia            Manfredonia        141          -0.22                 -0.22                  0.34              4.26                4.26                1.42                  1.42
+                     Lecce              Squinzano         33          -0.18                 -0.24                  0.05              0.00                0.00                0.00                  0.00
+                     Lecce             Melendugno        100          -0.18                 -0.22                  0.08              1.00                1.00                0.00                  0.00
+                   Taranto               Massafra         51          -0.17                 -0.23                  0.20              3.92                1.96                0.00                  0.00
+                   Taranto               Manduria        125          -0.16                 -0.21                  0.11              0.00                0.00                2.40                  2.40
+                     Lecce                Otranto        234          -0.15                 -0.20                  0.11              1.28                1.28                0.00                  0.00
+                     Lecce          Porto Cesareo        121          -0.14                 -0.16                  0.13              0.00                0.00                0.83                  0.83
+                   Taranto               Maruggio        106          -0.13                 -0.22                  0.42              0.94                0.00                0.00                  0.00
+                   Taranto              Palagiano         61          -0.12                 -0.16                  0.26              0.00                0.00                0.00                  0.00
+                   Taranto                Pulsano         51          -0.12                 -0.12                  0.45              0.00                0.00                0.00                  0.00
+                     Lecce              Gallipoli        137          -0.10                 -0.10                  0.12              0.73                0.73                0.00                  0.00
+                   Taranto               Leporano         42          -0.08                 -0.08                  0.25              2.38                2.38                0.00                  0.00
+                  Brindisi            Torchiarolo         37          -0.07                 -0.07                  0.25              2.70                2.70                0.00                  0.00
+                      Bari               Molfetta         64          -0.07                 -0.07                  0.41              3.12                3.12                0.00                  0.00
+                   Taranto           Castellaneta         89          -0.05                 -0.09                  0.27              0.00                0.00                0.00                  0.00
+                    Foggia       Vico del Gargano         45          -0.05                 -0.05                  0.38              0.00                0.00                0.00                  0.00
+                      Bari               Monopoli        128          -0.04                 -0.04                  0.28              0.00                0.00                0.00                  0.00
+                    Foggia              Mattinata        152          -0.03                 -0.04                  0.24              0.66                0.66                0.00                  0.00
+                    Foggia San Nicandro Garganico         47          -0.02                 -0.11                  0.14              0.00                0.00                0.00                  0.00
+                     Lecce                  PatÃ¹         34          -0.01                 -0.03                  0.13              0.00                0.00                0.00                  0.00
+                      Bari             Giovinazzo         75          -0.00                 -0.00                  0.53              0.00                0.00                0.00                  0.00
+                      Bari                   Bari        236           0.04                 -0.01                  0.64              0.85                0.85                0.00                  0.00
+                     Lecce                 NardÃ²        155           0.04                 -0.01                  0.37              0.65                0.00                0.00                  0.00
+                     Lecce                Alliste         56           0.04                 -0.02                  0.19              0.00                0.00                0.00                  0.00
+                    Foggia                Chieuti         70           0.07                 -0.01                  0.31              1.43                1.43                1.43                  1.43
+                    Foggia         Cagnano Varano         64           0.11                  0.11                  0.94              1.56                1.56                0.00                  0.00
+                    Foggia      Monte Sant'Angelo         93           0.11                  0.10                  0.36              0.00                0.00                0.00                  0.00
+                   Taranto                Taranto        243           0.12                  0.06                  0.59              0.82                0.00                0.82                  0.82
+                    Foggia               Peschici         99           0.12                  0.09                  0.46              0.00                0.00                1.01                  1.01
+                   Taranto                 Ginosa         52           0.13                  0.13                  0.63              0.00                0.00                1.92                  1.92
+                       BAT   Margherita di Savoia        157           0.14                  0.14                  0.49             10.83               10.83               19.11                 19.11
+                     Lecce    Santa Cesarea Terme         84           0.15                  0.15                  0.53              0.00                0.00                0.00                  0.00
+                     Lecce   Castrignano del Capo         58           0.16                  0.08                  0.35              0.00                0.00                0.00                  0.00
+                    Foggia                 Vieste        239           0.17                  0.10                  0.44              0.00                0.00                3.77                  3.77
+                     Lecce                Corsano         38           0.28                  0.23                  0.54              0.00                0.00                0.00                  0.00
+                  Brindisi   San Pietro Vernotico         28           0.32                  0.32                  0.71              0.00                0.00                7.14                  7.14
+                       BAT                  Trani         94           0.33                  0.30                  0.71              0.00                0.00                3.19                  3.19
+                     Lecce                   Diso         21           0.33                  0.26                  0.49              0.00                0.00                0.00                  0.00
+                     Lecce                Tricase         61           0.35                  0.35                  0.60              0.00                0.00                4.92                  4.92
+                       BAT              Bisceglie         73           0.37                  0.37                  0.68              0.00                0.00                0.00                  0.00
+                    Foggia                 Lesina        243           0.38                  0.34                  0.71              2.06                2.06                4.53                  4.53
+                    Foggia         Rodi Garganico         86           0.39                  0.39                  0.86              0.00                0.00                9.30                  9.30
+                    Foggia             Ischitella         69           0.52                  0.50                  1.25              0.00                0.00                5.80                  5.80
+                     Lecce      Gagliano del Capo         88           0.66                  0.55                  0.78              0.00                0.00                1.14                  1.14
+                     Lecce                 Castro         36           0.76                  0.53                  0.95              0.00                0.00               19.44                 19.44
+Matera (Ionian Basilicata)              Nova Siri         38           0.88                  0.88                  3.88              0.00                0.00                0.00                  0.00
+
+== Municipalities (>= 20 usable transects), Sentinel-2 2016-2024, sorted by main mean LRR ==
+                    sector           municipality  transects  mean_LRR_main  mean_LRR_min_variant  mean_LRR_max_variant  pct_erosion_main  pct_erosion_robust  pct_accretion_main  pct_accretion_robust
+Matera (Ionian Basilicata)               Bernalda         61          -3.20                 -3.20                 -1.75             68.85               68.85                0.00                  0.00
+Matera (Ionian Basilicata)               Pisticci         52          -2.65                 -2.65                  1.46             38.46               17.31                0.00                  0.00
+Matera (Ionian Basilicata)        Scanzano Jonico         72          -1.97                 -1.97                 -0.75             38.89               38.89                0.00                  0.00
+                    Foggia          Serracapriola         69          -1.47                 -1.52                 -1.43             44.93               44.93                0.00                  0.00
+Matera (Ionian Basilicata)               Policoro         57          -1.36                 -1.36                 -0.52             43.86               38.60               10.53                  8.77
+                     Lecce                Vernole         82          -0.79                 -0.79                 -0.50             39.02               37.80                0.00                  0.00
+                     Lecce                 Ugento        104          -0.72                 -0.72                 -0.63             21.15               21.15                0.00                  0.00
+                  Brindisi   San Pietro Vernotico         21          -0.56                 -0.67                 -0.51              9.52                9.52                0.00                  0.00
+                       BAT   Margherita di Savoia        110          -0.42                 -1.27                 -0.24             20.00               17.27                3.64                  3.64
+                    Foggia              Zapponeta         93          -0.41                 -0.64                 -0.41             20.43               16.13                0.00                  0.00
+                     Lecce                  Salve         68          -0.38                 -0.40                 -0.29             17.65               17.65                1.47                  1.47
+                     Lecce                  Lecce        193          -0.35                 -0.35                 -0.27             12.44               12.44                1.55                  1.55
+                      Bari               Molfetta         64          -0.31                 -0.46                 -0.29              3.12                3.12                0.00                  0.00
+                    Foggia                Chieuti         70          -0.30                 -0.37                 -0.30             11.43               11.43                2.86                  2.86
+                    Foggia            Manfredonia        117          -0.28                 -0.30                  0.03             22.22               18.80               12.82                 12.82
+                     Lecce              Squinzano         32          -0.25                 -0.36                 -0.25              6.25                6.25                0.00                  0.00
+                     Lecce          Porto Cesareo        116          -0.24                 -0.24                 -0.19              6.90                6.90                0.00                  0.00
+                       BAT              Bisceglie         71          -0.23                 -0.28                 -0.15              4.23                4.23                0.00                  0.00
+                  Brindisi            Torchiarolo         34          -0.22                 -0.37                  0.08             17.65               17.65                0.00                  0.00
+                     Lecce                Otranto        229          -0.22                 -0.22                 -0.11             11.35               10.48                2.18                  2.18
+                     Lecce             Melendugno         98          -0.22                 -0.30                 -0.21              7.14                7.14                1.02                  1.02
+                     Lecce              Gallipoli        131          -0.21                 -0.21                 -0.14              5.34                5.34                0.76                  0.00
+                       BAT                  Trani         86          -0.19                 -0.20                 -0.09              6.98                6.98                2.33                  2.33
+                      Bari             Giovinazzo         75          -0.19                 -0.32                 -0.14              1.33                1.33                0.00                  0.00
+                    Foggia San Nicandro Garganico         47          -0.15                 -0.21                 -0.15              4.26                4.26                0.00                  0.00
+                      Bari           Mola di Bari         93          -0.15                 -0.24                 -0.10              2.15                2.15                0.00                  0.00
+                     Lecce                 NardÃ²        146          -0.14                 -0.16                 -0.03             10.27               10.27                2.05                  2.05
+                      Bari       Polignano a Mare        108          -0.12                 -0.28                 -0.10              2.78                2.78                0.93                  0.93
+                     Lecce                  PatÃ¹         34          -0.12                 -0.12                 -0.05              0.00                0.00                0.00                  0.00
+                    Foggia               Peschici         92          -0.11                 -0.14                 -0.05              1.09                1.09                0.00                  0.00
+                     Lecce                   Diso         21          -0.10                 -0.12                 -0.06              4.76                4.76                0.00                  0.00
+                     Lecce                 Racale         35          -0.09                 -0.09                 -0.04              0.00                0.00                0.00                  0.00
+                     Lecce   Castrignano del Capo         54          -0.09                 -0.09                  0.02              3.70                3.70                0.00                  0.00
+                  Brindisi                 Ostuni        124          -0.08                 -0.21                 -0.07              2.42                2.42                0.00                  0.00
+                     Lecce                Tricase         59          -0.08                 -0.08                  0.01              5.08                5.08                0.00                  0.00
+                     Lecce                Alliste         56          -0.03                 -0.03                  0.04              3.57                1.79                0.00                  0.00
+                  Brindisi               Brindisi        218          -0.02                 -0.21                 -0.02              3.21                3.21                1.83                  1.83
+                      Bari                   Bari        210          -0.01                 -0.23                  0.01              1.90                1.90                0.48                  0.00
+                    Foggia         Rodi Garganico         81          -0.01                 -0.04                  0.04              9.88                9.88                9.88                  9.88
+                     Lecce                 Castro         34          -0.01                 -0.01                  0.32              0.00                0.00                0.00                  0.00
+                     Lecce    Santa Cesarea Terme         80           0.00                  0.00                  0.15              0.00                0.00                0.00                  0.00
+                   Taranto                Lizzano         39           0.00                 -0.07                  0.03              0.00                0.00                0.00                  0.00
+                     Lecce                Corsano         38           0.01                  0.01                  0.18              0.00                0.00                2.63                  2.63
+                  Brindisi                 Fasano        119           0.02                 -0.12                  0.02              0.84                0.84                1.68                  1.68
+                    Foggia      Monte Sant'Angelo         90           0.03                  0.02                  0.07              5.56                5.56                3.33                  3.33
+                     Lecce      Gagliano del Capo         88           0.05                  0.05                  0.22              0.00                0.00                1.14                  1.14
+                      Bari               Monopoli        119           0.06                 -0.07                  0.06              0.00                0.00                0.84                  0.84
+                       BAT               Barletta        108           0.07                 -0.08                  0.22             19.44               14.81               22.22                 20.37
+                   Taranto             Torricella         24           0.08                 -0.06                  0.10              0.00                0.00                0.00                  0.00
+                   Taranto               Manduria        124           0.09                 -0.09                  0.09              1.61                1.61                2.42                  2.42
+                    Foggia         Cagnano Varano         51           0.10                 -0.05                  0.14              3.92                3.92               11.76                  9.80
+                  Brindisi              Carovigno        110           0.11                 -0.05                  0.12              0.91                0.91                0.00                  0.00
+                    Foggia              Mattinata        139           0.12                  0.07                  0.18              5.04                3.60                6.47                  5.76
+                   Taranto               Maruggio        100           0.12                  0.00                  0.13              1.00                1.00                3.00                  3.00
+                    Foggia                 Vieste        226           0.16                 -0.05                  0.17              4.87                4.87               11.95                 11.50
+                    Foggia             Ischitella         61           0.19                  0.14                  0.25              4.92                4.92                8.20                  8.20
+                   Taranto                Taranto        209           0.22                  0.17                  0.40              3.35                3.35                7.18                  6.70
+                    Foggia                 Lesina        234           0.23                  0.19                  0.24              5.98                5.98               11.97                 11.97
+                   Taranto               Leporano         40           0.26                  0.22                  0.29              0.00                0.00               12.50                 12.50
+                    Foggia       Vico del Gargano         45           0.29                  0.01                  0.29              0.00                0.00               11.11                 11.11
+                   Taranto                Pulsano         48           0.37                  0.26                  0.37              0.00                0.00                6.25                  6.25
+                   Taranto                 Ginosa         51           0.51                  0.16                  0.54              7.84                7.84               21.57                 21.57
+Matera (Ionian Basilicata)              Nova Siri         31           0.56                  0.25                  1.60              3.23                0.00               25.81                  9.68
+                   Taranto               Massafra         51           0.92                  0.75                  1.11              0.00                0.00               25.49                 25.49
+                   Taranto           Castellaneta         89           0.95                  0.50                  0.95              0.00                0.00               22.47                 22.47
+                   Taranto              Palagiano         61           1.30                  0.57                  1.30              0.00                0.00               47.54                 45.90
+
+== Region-wide shares by series (main method) ==
+                                   series  transects  mean_LRR  pct_erosion  pct_accretion  pct_no_change
+Landsat 1990-2024 (crosses sensor change)     6123.0      0.45         4.35          29.81          65.85
+                    Landsat 5/7 1990-2009     6455.0     -0.13         3.24           1.55          95.21
+                    Landsat 8/9 2014-2024     6165.0     -0.49         0.65           0.18          99.17
+                     Sentinel-2 2016-2024     5991.0     -0.15         8.84           4.66          86.50
+pure step of -16.0 m at 2014 -> LRR -0.58 m/yr over the 8 Landsat years
+pure step of -11.4 m at 2014 -> LRR -0.41 m/yr over the 8 Landsat years
+pure step of +20.0 m at 2014 -> LRR +0.73 m/yr over the 8 Landsat years
+Metaponto per-image sensor offsets vs Sentinel-2:
+    sensor  reference  offset_m   pairs  offset_vs_s2_m
+sentinel_2          -       0.0     NaN             0.0
+ landsat_8 sentinel_2     -16.0 29045.0           -16.0
+ landsat_9 sentinel_2     -15.3 14949.0           -15.3
+ landsat_7  landsat_8       9.0  2963.0            -7.0
+ landsat_5  landsat_7       2.4  5336.0            -4.6
+
+== Yearly Otsu thresholds, Sentinel-2 ==
+sector    BAT   Bari  Brindisi  Foggia  Ionian Basilicata  Lecce  Taranto
+year                                                                     
+2016   -0.008  0.005    -0.049   0.027             -0.090 -0.040    0.009
+2017   -0.013  0.041    -0.012   0.019             -0.082 -0.033    0.023
+2018   -0.047  0.027    -0.048   0.016             -0.110 -0.046    0.003
+2019   -0.058  0.052    -0.013   0.010             -0.113 -0.028    0.015
+2020   -0.038  0.046    -0.013   0.034             -0.112 -0.029    0.031
+2021   -0.035  0.027    -0.027   0.042             -0.133 -0.061    0.000
+2022   -0.035  0.052     0.009   0.036             -0.108 -0.031    0.024
+2023   -0.059  0.025    -0.024   0.018             -0.161 -0.055    0.018
+2024   -0.025  0.051    -0.022   0.024             -0.091 -0.038    0.031
+between-sector correlation of yearly S2 thresholds: median 0.22, range -0.26 to 0.81
+Foggia             sentinel2          corr(threshold, median position) = +nan (years with a position: 9)
+Foggia             landsat_1990_2009  corr(threshold, median position) = +nan (years with a position: 5)
+BAT                sentinel2          corr(threshold, median position) = +0.43 (years with a position: 9)
+BAT                landsat_1990_2009  corr(threshold, median position) = +nan (years with a position: 5)
+Bari               sentinel2          corr(threshold, median position) = +nan (years with a position: 9)
+Bari               landsat_1990_2009  corr(threshold, median position) = +nan (years with a position: 5)
+Brindisi           sentinel2          corr(threshold, median position) = +nan (years with a position: 9)
+Brindisi           landsat_1990_2009  corr(threshold, median position) = +nan (years with a position: 5)
+Lecce              sentinel2          corr(threshold, median position) = +nan (years with a position: 9)
+Lecce              landsat_1990_2009  corr(threshold, median position) = +nan (years with a position: 5)
+Taranto            sentinel2          corr(threshold, median position) = +0.43 (years with a position: 9)
+Taranto            landsat_1990_2009  corr(threshold, median position) = +nan (years with a position: 5)
+Ionian Basilicata  sentinel2          corr(threshold, median position) = +0.85 (years with a position: 9)
+Ionian Basilicata  landsat_1990_2009  corr(threshold, median position) = +0.82 (years with a position: 5)

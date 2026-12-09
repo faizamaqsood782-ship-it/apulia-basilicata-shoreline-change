@@ -1,0 +1,10 @@
+year,sensor,threshold,pieces,length_km,weak_view_px_in_zone
+2016,sentinel_2,0.009,1,149.07,0
+2017,sentinel_2,0.0234,1,149.84,0
+2018,sentinel_2,0.0034,1,148.25,0
+2019,sentinel_2,0.0147,1,150.67,0
+2020,sentinel_2,0.0309,1,150.6,0
+2021,sentinel_2,0.0002,1,150.61,0
+2022,sentinel_2,0.0236,1,151.09,0
+2023,sentinel_2,0.0175,1,150.88,0
+2024,sentinel_2,0.031,1,151.27,0

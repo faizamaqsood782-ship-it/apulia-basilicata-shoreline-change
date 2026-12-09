@@ -1,0 +1,1217 @@
+{
+ "items": [
+  {
+   "id": "2024-4",
+   "year": 2024,
+   "region_id": 4,
+   "role": "training",
+   "area_ha": 1991.2,
+   "municipality": "Taranto",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.4851,
+   "lon": 17.27429,
+   "image": "2024_4.png"
+  },
+  {
+   "id": "2024-24",
+   "year": 2024,
+   "region_id": 24,
+   "role": "training",
+   "area_ha": 127.3,
+   "municipality": "Taranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 40.45145,
+   "lon": 17.15429,
+   "image": "2024_24.png"
+  },
+  {
+   "id": "2024-56",
+   "year": 2024,
+   "region_id": 56,
+   "role": "training",
+   "area_ha": 17.7,
+   "municipality": "Manduria",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.30182,
+   "lon": 17.73227,
+   "image": "2024_56.png"
+  },
+  {
+   "id": "2024-6",
+   "year": 2024,
+   "region_id": 6,
+   "role": "training",
+   "area_ha": 17.4,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.48896,
+   "lon": 17.17903,
+   "image": "2024_6.png"
+  },
+  {
+   "id": "2024-11",
+   "year": 2024,
+   "region_id": 11,
+   "role": "training",
+   "area_ha": 9.9,
+   "municipality": "Taranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47656,
+   "lon": 17.22676,
+   "image": "2024_11.png"
+  },
+  {
+   "id": "2024-30",
+   "year": 2024,
+   "region_id": 30,
+   "role": "training",
+   "area_ha": 8.9,
+   "municipality": "Taranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 3,
+   "draft_land_pct": 97,
+   "lat": 40.43874,
+   "lon": 17.1767,
+   "image": "2024_30.png"
+  },
+  {
+   "id": "2024-28",
+   "year": 2024,
+   "region_id": 28,
+   "role": "training",
+   "area_ha": 7.5,
+   "municipality": "Taranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.44078,
+   "lon": 17.24662,
+   "image": "2024_28.png"
+  },
+  {
+   "id": "2024-43",
+   "year": 2024,
+   "region_id": 43,
+   "role": "training",
+   "area_ha": 7.2,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.38596,
+   "lon": 17.27201,
+   "image": "2024_43.png"
+  },
+  {
+   "id": "2024-57",
+   "year": 2024,
+   "region_id": 57,
+   "role": "training",
+   "area_ha": 7.2,
+   "municipality": "Manduria",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.30019,
+   "lon": 17.74967,
+   "image": "2024_57.png"
+  },
+  {
+   "id": "2024-8",
+   "year": 2024,
+   "region_id": 8,
+   "role": "training",
+   "area_ha": 7.1,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47959,
+   "lon": 17.18138,
+   "image": "2024_8.png"
+  },
+  {
+   "id": "2024-35",
+   "year": 2024,
+   "region_id": 35,
+   "role": "training",
+   "area_ha": 7.1,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.41053,
+   "lon": 17.20354,
+   "image": "2024_35.png"
+  },
+  {
+   "id": "2024-17",
+   "year": 2024,
+   "region_id": 17,
+   "role": "training",
+   "area_ha": 6.9,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47497,
+   "lon": 17.20441,
+   "image": "2024_17.png"
+  },
+  {
+   "id": "2024-16",
+   "year": 2024,
+   "region_id": 16,
+   "role": "training",
+   "area_ha": 6.2,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47498,
+   "lon": 17.21078,
+   "image": "2024_16.png"
+  },
+  {
+   "id": "2024-14",
+   "year": 2024,
+   "region_id": 14,
+   "role": "training",
+   "area_ha": 5.8,
+   "municipality": "Taranto",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47696,
+   "lon": 17.22022,
+   "image": "2024_14.png"
+  },
+  {
+   "id": "2024-49",
+   "year": 2024,
+   "region_id": 49,
+   "role": "training",
+   "area_ha": 5.8,
+   "municipality": "Pulsano",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.35512,
+   "lon": 17.35469,
+   "image": "2024_49.png"
+  },
+  {
+   "id": "2024-15",
+   "year": 2024,
+   "region_id": 15,
+   "role": "training",
+   "area_ha": 5.8,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47584,
+   "lon": 17.21523,
+   "image": "2024_15.png"
+  },
+  {
+   "id": "2024-33",
+   "year": 2024,
+   "region_id": 33,
+   "role": "training",
+   "area_ha": 5.3,
+   "municipality": "Taranto",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 3,
+   "draft_land_pct": 97,
+   "lat": 40.43026,
+   "lon": 17.23867,
+   "image": "2024_33.png"
+  },
+  {
+   "id": "2024-53",
+   "year": 2024,
+   "region_id": 53,
+   "role": "training",
+   "area_ha": 5.0,
+   "municipality": "Pulsano",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.34133,
+   "lon": 17.38141,
+   "image": "2024_53.png"
+  },
+  {
+   "id": "2024-27",
+   "year": 2024,
+   "region_id": 27,
+   "role": "training",
+   "area_ha": 4.9,
+   "municipality": "Taranto",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 93,
+   "draft_land_pct": 7,
+   "lat": 40.44281,
+   "lon": 17.25323,
+   "image": "2024_27.png"
+  },
+  {
+   "id": "2024-41",
+   "year": 2024,
+   "region_id": 41,
+   "role": "training",
+   "area_ha": 4.7,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.39024,
+   "lon": 17.26084,
+   "image": "2024_41.png"
+  },
+  {
+   "id": "2024-60",
+   "year": 2024,
+   "region_id": 60,
+   "role": "training",
+   "area_ha": 4.5,
+   "municipality": "Manduria",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.29227,
+   "lon": 17.7647,
+   "image": "2024_60.png"
+  },
+  {
+   "id": "2024-9",
+   "year": 2024,
+   "region_id": 9,
+   "role": "training",
+   "area_ha": 4.5,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.47858,
+   "lon": 17.20594,
+   "image": "2024_9.png"
+  },
+  {
+   "id": "2024-19",
+   "year": 2024,
+   "region_id": 19,
+   "role": "training",
+   "area_ha": 4.3,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47481,
+   "lon": 17.19839,
+   "image": "2024_19.png"
+  },
+  {
+   "id": "2024-38",
+   "year": 2024,
+   "region_id": 38,
+   "role": "training",
+   "area_ha": 4.1,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.39494,
+   "lon": 17.25517,
+   "image": "2024_38.png"
+  },
+  {
+   "id": "2024-54",
+   "year": 2024,
+   "region_id": 54,
+   "role": "training",
+   "area_ha": 3.2,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.33298,
+   "lon": 17.39983,
+   "image": "2024_54.png"
+  },
+  {
+   "id": "2024-58",
+   "year": 2024,
+   "region_id": 58,
+   "role": "training",
+   "area_ha": 3.1,
+   "municipality": "Manduria",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 97,
+   "draft_land_pct": 3,
+   "lat": 40.29713,
+   "lon": 17.74796,
+   "image": "2024_58.png"
+  },
+  {
+   "id": "2024-31",
+   "year": 2024,
+   "region_id": 31,
+   "role": "training",
+   "area_ha": 3.1,
+   "municipality": "Taranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.43469,
+   "lon": 17.23316,
+   "image": "2024_31.png"
+  },
+  {
+   "id": "2024-36",
+   "year": 2024,
+   "region_id": 36,
+   "role": "training",
+   "area_ha": 3.0,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.40201,
+   "lon": 17.23225,
+   "image": "2024_36.png"
+  },
+  {
+   "id": "2024-13",
+   "year": 2024,
+   "region_id": 13,
+   "role": "training",
+   "area_ha": 2.8,
+   "municipality": "Taranto",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.47789,
+   "lon": 17.19991,
+   "image": "2024_13.png"
+  },
+  {
+   "id": "2024-47",
+   "year": 2024,
+   "region_id": 47,
+   "role": "training",
+   "area_ha": 2.6,
+   "municipality": "Leporano",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.36709,
+   "lon": 17.31077,
+   "image": "2024_47.png"
+  },
+  {
+   "id": "2024-18",
+   "year": 2024,
+   "region_id": 18,
+   "role": "training",
+   "area_ha": 2.5,
+   "municipality": "Taranto",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47382,
+   "lon": 17.19358,
+   "image": "2024_18.png"
+  },
+  {
+   "id": "2024-52",
+   "year": 2024,
+   "region_id": 52,
+   "role": "training",
+   "area_ha": 2.4,
+   "municipality": "Pulsano",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.3463,
+   "lon": 17.37628,
+   "image": "2024_52.png"
+  },
+  {
+   "id": "2024-5",
+   "year": 2024,
+   "region_id": 5,
+   "role": "training",
+   "area_ha": 2.4,
+   "municipality": "Taranto",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.49402,
+   "lon": 17.17601,
+   "image": "2024_5.png"
+  },
+  {
+   "id": "2024-61",
+   "year": 2024,
+   "region_id": 61,
+   "role": "training",
+   "area_ha": 2.4,
+   "municipality": "Maruggio",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.29622,
+   "lon": 17.56387,
+   "image": "2024_61.png"
+  },
+  {
+   "id": "2024-26",
+   "year": 2024,
+   "region_id": 26,
+   "role": "training",
+   "area_ha": 2.3,
+   "municipality": "Taranto",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.44655,
+   "lon": 17.24858,
+   "image": "2024_26.png"
+  },
+  {
+   "id": "2024-59",
+   "year": 2024,
+   "region_id": 59,
+   "role": "training",
+   "area_ha": 2.3,
+   "municipality": "Manduria",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.29534,
+   "lon": 17.75477,
+   "image": "2024_59.png"
+  },
+  {
+   "id": "2024-45",
+   "year": 2024,
+   "region_id": 45,
+   "role": "training",
+   "area_ha": 2.2,
+   "municipality": "Leporano",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.37126,
+   "lon": 17.30491,
+   "image": "2024_45.png"
+  },
+  {
+   "id": "2018-4",
+   "year": 2018,
+   "region_id": 4,
+   "role": "test",
+   "area_ha": 1988.5,
+   "municipality": "Taranto",
+   "reasons": [
+    "water separated from the sea",
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.4851,
+   "lon": 17.27429,
+   "image": "2018_4.png"
+  },
+  {
+   "id": "2018-29",
+   "year": 2018,
+   "region_id": 29,
+   "role": "test",
+   "area_ha": 127.7,
+   "municipality": "Taranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 4,
+   "draft_land_pct": 96,
+   "lat": 40.45132,
+   "lon": 17.15429,
+   "image": "2018_29.png"
+  },
+  {
+   "id": "2018-62",
+   "year": 2018,
+   "region_id": 62,
+   "role": "test",
+   "area_ha": 17.6,
+   "municipality": "Manduria",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.30182,
+   "lon": 17.73227,
+   "image": "2018_62.png"
+  },
+  {
+   "id": "2018-8",
+   "year": 2018,
+   "region_id": 8,
+   "role": "test",
+   "area_ha": 17.4,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.48896,
+   "lon": 17.17903,
+   "image": "2018_8.png"
+  },
+  {
+   "id": "2018-14",
+   "year": 2018,
+   "region_id": 14,
+   "role": "test",
+   "area_ha": 10.0,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47643,
+   "lon": 17.22675,
+   "image": "2018_14.png"
+  },
+  {
+   "id": "2018-35",
+   "year": 2018,
+   "region_id": 35,
+   "role": "test",
+   "area_ha": 9.0,
+   "municipality": "Taranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 3,
+   "draft_land_pct": 97,
+   "lat": 40.43887,
+   "lon": 17.1767,
+   "image": "2018_35.png"
+  },
+  {
+   "id": "2018-63",
+   "year": 2018,
+   "region_id": 63,
+   "role": "test",
+   "area_ha": 7.4,
+   "municipality": "Manduria",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.30019,
+   "lon": 17.74967,
+   "image": "2018_63.png"
+  },
+  {
+   "id": "2018-10",
+   "year": 2018,
+   "region_id": 10,
+   "role": "test",
+   "area_ha": 7.3,
+   "municipality": "Taranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47947,
+   "lon": 17.18067,
+   "image": "2018_10.png"
+  },
+  {
+   "id": "2018-33",
+   "year": 2018,
+   "region_id": 33,
+   "role": "test",
+   "area_ha": 7.3,
+   "municipality": "Taranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.44078,
+   "lon": 17.24662,
+   "image": "2018_33.png"
+  },
+  {
+   "id": "2018-17",
+   "year": 2018,
+   "region_id": 17,
+   "role": "test",
+   "area_ha": 7.2,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47597,
+   "lon": 17.21541,
+   "image": "2018_17.png"
+  },
+  {
+   "id": "2018-49",
+   "year": 2018,
+   "region_id": 49,
+   "role": "test",
+   "area_ha": 7.2,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.38596,
+   "lon": 17.27201,
+   "image": "2018_49.png"
+  },
+  {
+   "id": "2018-21",
+   "year": 2018,
+   "region_id": 21,
+   "role": "test",
+   "area_ha": 7.1,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47483,
+   "lon": 17.20441,
+   "image": "2018_21.png"
+  },
+  {
+   "id": "2018-40",
+   "year": 2018,
+   "region_id": 40,
+   "role": "test",
+   "area_ha": 6.9,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.41039,
+   "lon": 17.20354,
+   "image": "2018_40.png"
+  },
+  {
+   "id": "2018-19",
+   "year": 2018,
+   "region_id": 19,
+   "role": "test",
+   "area_ha": 6.3,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47511,
+   "lon": 17.21079,
+   "image": "2018_19.png"
+  },
+  {
+   "id": "2018-55",
+   "year": 2018,
+   "region_id": 55,
+   "role": "test",
+   "area_ha": 6.0,
+   "municipality": "Pulsano",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.35512,
+   "lon": 17.35469,
+   "image": "2018_55.png"
+  },
+  {
+   "id": "2018-16",
+   "year": 2018,
+   "region_id": 16,
+   "role": "test",
+   "area_ha": 5.4,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47696,
+   "lon": 17.22022,
+   "image": "2018_16.png"
+  },
+  {
+   "id": "2018-12",
+   "year": 2018,
+   "region_id": 12,
+   "role": "test",
+   "area_ha": 5.2,
+   "municipality": "Taranto",
+   "reasons": [
+    "water separated from the sea",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.47842,
+   "lon": 17.20045,
+   "image": "2018_12.png"
+  },
+  {
+   "id": "2018-38",
+   "year": 2018,
+   "region_id": 38,
+   "role": "test",
+   "area_ha": 5.0,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.43026,
+   "lon": 17.23849,
+   "image": "2018_38.png"
+  },
+  {
+   "id": "2018-59",
+   "year": 2018,
+   "region_id": 59,
+   "role": "test",
+   "area_ha": 4.9,
+   "municipality": "Pulsano",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.34133,
+   "lon": 17.38141,
+   "image": "2018_59.png"
+  },
+  {
+   "id": "2018-11",
+   "year": 2018,
+   "region_id": 11,
+   "role": "test",
+   "area_ha": 4.9,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.47858,
+   "lon": 17.20612,
+   "image": "2018_11.png"
+  },
+  {
+   "id": "2018-47",
+   "year": 2018,
+   "region_id": 47,
+   "role": "test",
+   "area_ha": 4.8,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.39024,
+   "lon": 17.26084,
+   "image": "2018_47.png"
+  },
+  {
+   "id": "2018-69",
+   "year": 2018,
+   "region_id": 69,
+   "role": "test",
+   "area_ha": 4.5,
+   "municipality": "Manduria",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.29227,
+   "lon": 17.7647,
+   "image": "2018_69.png"
+  },
+  {
+   "id": "2018-23",
+   "year": 2018,
+   "region_id": 23,
+   "role": "test",
+   "area_ha": 4.2,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.47481,
+   "lon": 17.19857,
+   "image": "2018_23.png"
+  },
+  {
+   "id": "2018-44",
+   "year": 2018,
+   "region_id": 44,
+   "role": "test",
+   "area_ha": 4.1,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.39494,
+   "lon": 17.25517,
+   "image": "2018_44.png"
+  },
+  {
+   "id": "2018-34",
+   "year": 2018,
+   "region_id": 34,
+   "role": "test",
+   "area_ha": 4.1,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.44253,
+   "lon": 17.25358,
+   "image": "2018_34.png"
+  },
+  {
+   "id": "2018-60",
+   "year": 2018,
+   "region_id": 60,
+   "role": "test",
+   "area_ha": 3.2,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.33298,
+   "lon": 17.39983,
+   "image": "2018_60.png"
+  },
+  {
+   "id": "2018-36",
+   "year": 2018,
+   "region_id": 36,
+   "role": "test",
+   "area_ha": 3.1,
+   "municipality": "Taranto",
+   "reasons": [
+    "land separated from the mainland",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.43469,
+   "lon": 17.23316,
+   "image": "2018_36.png"
+  },
+  {
+   "id": "2018-42",
+   "year": 2018,
+   "region_id": 42,
+   "role": "test",
+   "area_ha": 3.0,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.40201,
+   "lon": 17.23225,
+   "image": "2018_42.png"
+  },
+  {
+   "id": "2018-53",
+   "year": 2018,
+   "region_id": 53,
+   "role": "test",
+   "area_ha": 2.8,
+   "municipality": "Leporano",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.36709,
+   "lon": 17.31077,
+   "image": "2018_53.png"
+  },
+  {
+   "id": "2018-64",
+   "year": 2018,
+   "region_id": 64,
+   "role": "test",
+   "area_ha": 2.7,
+   "municipality": "Manduria",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.29699,
+   "lon": 17.74795,
+   "image": "2018_64.png"
+  },
+  {
+   "id": "2018-58",
+   "year": 2018,
+   "region_id": 58,
+   "role": "test",
+   "area_ha": 2.4,
+   "municipality": "Pulsano",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.3463,
+   "lon": 17.37628,
+   "image": "2018_58.png"
+  },
+  {
+   "id": "2018-51",
+   "year": 2018,
+   "region_id": 51,
+   "role": "test",
+   "area_ha": 2.3,
+   "municipality": "Leporano",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.37126,
+   "lon": 17.30491,
+   "image": "2018_51.png"
+  },
+  {
+   "id": "2018-67",
+   "year": 2018,
+   "region_id": 67,
+   "role": "test",
+   "area_ha": 2.3,
+   "municipality": "Manduria",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.29534,
+   "lon": 17.75477,
+   "image": "2018_67.png"
+  },
+  {
+   "id": "2018-70",
+   "year": 2018,
+   "region_id": 70,
+   "role": "test",
+   "area_ha": 2.3,
+   "municipality": "Maruggio",
+   "reasons": [
+    "differs from ISTAT coastline",
+    "few clear images"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.29622,
+   "lon": 17.56387,
+   "image": "2018_70.png"
+  },
+  {
+   "id": "2018-31",
+   "year": 2018,
+   "region_id": 31,
+   "role": "test",
+   "area_ha": 2.2,
+   "municipality": "Taranto",
+   "reasons": [
+    "water indices disagree",
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 0,
+   "draft_land_pct": 100,
+   "lat": 40.44655,
+   "lon": 17.24858,
+   "image": "2018_31.png"
+  },
+  {
+   "id": "2018-6",
+   "year": 2018,
+   "region_id": 6,
+   "role": "test",
+   "area_ha": 2.2,
+   "municipality": "Taranto",
+   "reasons": [
+    "water separated from the sea"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.49401,
+   "lon": 17.17619,
+   "image": "2018_6.png"
+  },
+  {
+   "id": "2018-13",
+   "year": 2018,
+   "region_id": 13,
+   "role": "test",
+   "area_ha": 2.1,
+   "municipality": "Taranto",
+   "reasons": [
+    "differs from ISTAT coastline"
+   ],
+   "draft_water_pct": 100,
+   "draft_land_pct": 0,
+   "lat": 40.47834,
+   "lon": 17.21178,
+   "image": "2018_13.png"
+  }
+ ]
+}
