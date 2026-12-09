@@ -12,7 +12,7 @@ study:
   screening_bbox: [16.58, 40.07, 16.93, 40.45]
 
 earth_engine:
-  project: "827614670517"
+  project: "your-ee-project"  # your Google Cloud project for Earth Engine
 
 # ---- Bari-style analysis (annual composites, as in Khurram et al. 2025) ----
 composite:

@@ -12,7 +12,7 @@ study:
   screening_bbox: [16.50, 40.85, 17.45, 41.28]
 
 earth_engine:
-  project: "827614670517"
+  project: "your-ee-project"  # your Google Cloud project for Earth Engine
 
 composite:
   months: [1, 12]

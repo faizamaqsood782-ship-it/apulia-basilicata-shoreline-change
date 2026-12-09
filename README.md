@@ -78,8 +78,8 @@ for several sectors in turn.
 
 Run the tests with `python -m pytest tests`.
 
-Steps 3 and 9 use Google Earth Engine: set your own Cloud project in the `earth_engine: project:` field of
-each file in `config/`, and authenticate once with `earthengine authenticate`.
+Steps 3 and 9 use Google Earth Engine: replace `your-ee-project` in the `earth_engine: project:` field of
+each file in `config/` with your own Google Cloud project, and authenticate once with `earthengine authenticate`.
 
 ## Files not in this repository
 
@@ -98,3 +98,8 @@ each file in `config/`, and authenticate once with `earthengine authenticate`.
 - Coastal lithology (Assetto costiero 2006) and tidal constituents: ISPRA.
 - Orthophotos 2019: AGEA and Regione Puglia.
 - Rivers, reservoirs and dams: © OpenStreetMap contributors, Open Database Licence (ODbL).
+
+## Licence
+
+The code is released under the MIT Licence (see `LICENSE`). The third-party input data keep the licences
+of their providers listed above.
