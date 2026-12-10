@@ -1,4 +1,4 @@
-# COAST: an evaluate-then-select framework for threshold and deep-learning shoreline extraction, applied to the microtidal coasts of Apulia and Basilicata (1990–2024)
+# COAST: A Hybrid Approach to Shoreline Extraction and Long-Term Change Assessment on Microtidal Coasts in Southern Italy
 
 Faiza Hasin, Michele Mossa, Mario Alessandro Bochicchio, Francesco Nirchio
 
@@ -7,7 +7,9 @@ Code, data and results of the paper and its Supplementary Material. The study ma
 100 m, and measures how much of the apparent shoreline change comes from the imagery and the method rather
 than from the coast.
 
-COAST (Canny–Otsu and Artificial-intelligence Shoreline Tracking) is an evaluate-then-select workflow:
+COAST (Canny–Otsu and Artificial-intelligence Shoreline Tracking) is an evaluate-then-select workflow. It is
+hybrid in that it runs both the threshold and the network family and lets independent evidence choose between
+them; it does not merge their outputs.
 
 1. extract shorelines with both an unsupervised edge-guided threshold and supervised networks;
 2. score both blind against independent waterline checkpoints, stratified by coast type;

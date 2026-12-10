@@ -1,4 +1,4 @@
-%% Manuscript: COAST, an evaluate-then-select framework for shoreline extraction; Apulia and Basilicata, 1990--2024.
+%% Manuscript: COAST: A Hybrid Approach to Shoreline Extraction and Long-Term Change Assessment on Microtidal Coasts in Southern Italy
 %% Compiles on Overleaf with pdfLaTeX (or locally with Tectonic). Figures in ./figures, references in references.bib.
 %% v6 (December 2026).
 \documentclass[preprint,11pt,authoryear]{elsarticle}
@@ -39,7 +39,7 @@
 
 \begin{frontmatter}
 
-\title{COAST: an evaluate-then-select framework for threshold and deep-learning shoreline extraction, applied to the microtidal coasts of Apulia and Basilicata (1990--2024)}
+\title{COAST: A Hybrid Approach to Shoreline Extraction and Long-Term Change Assessment on Microtidal Coasts in Southern Italy}
 
 \author[a]{Faiza Hasin\corref{cor1}}
 \author[a]{Michele Mossa}
@@ -217,7 +217,7 @@ Rivers, reservoirs, dams & OpenStreetMap, Overpass API \citep{osm2026} & extract
 \subsection{The COAST framework}
 \label{sec:coast}
 
-COAST (Canny--Otsu and Artificial-intelligence Shoreline Tracking) is an evaluate-then-select workflow rather than a single extractor (Fig.~\ref{fig:workflow}). For each coast it
+COAST (Canny--Otsu and Artificial-intelligence Shoreline Tracking) is an evaluate-then-select workflow rather than a single extractor (Fig.~\ref{fig:workflow}). It is hybrid in that it runs both the threshold and the network family and lets independent evidence choose between them; it does not merge their outputs. For each coast it
 \begin{enumerate}
 \item[(i)] extracts shorelines with both an unsupervised edge-guided threshold (Section~\ref{sec:canny}) and supervised networks (Section~\ref{sec:cnn});
 \item[(ii)] scores both against blind, independent waterline checkpoints stratified by coast type (Section~\ref{sec:accuracy});
