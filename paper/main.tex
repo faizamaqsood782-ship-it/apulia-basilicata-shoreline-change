@@ -1,6 +1,6 @@
-%% Manuscript: how much satellite-derived shoreline change is real? Apulia and Ionian Basilicata, 1990--2024.
+%% Manuscript: COAST, an evaluate-then-select framework for shoreline extraction; Apulia and Basilicata, 1990--2024.
 %% Compiles on Overleaf with pdfLaTeX (or locally with Tectonic). Figures in ./figures, references in references.bib.
-%% v5 (December 2026).
+%% v6 (December 2026).
 \documentclass[preprint,11pt,authoryear]{elsarticle}
 
 \usepackage[a4paper,hmargin=2.2cm,vmargin=2.0cm]{geometry}
@@ -15,6 +15,7 @@
 \usepackage{tikz}
 \usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
 \usepackage[hidelinks]{hyperref}
+\usepackage{xurl}% lets long URLs break at any character
 \usepackage{caption}
 \usepackage{lineno}% continuous line numbers for review
 \captionsetup{font=small,labelfont=bf}
@@ -38,7 +39,7 @@
 
 \begin{frontmatter}
 
-\title{How much satellite-derived shoreline change is real? Sensor, threshold and validation artefacts on the micro-tidal coasts of Apulia and Ionian Basilicata (1990--2024)}
+\title{COAST: an evaluate-then-select framework for threshold and deep-learning shoreline extraction, applied to the microtidal coasts of Apulia and Basilicata (1990--2024)}
 
 \author[a]{Faiza Hasin\corref{cor1}}
 \author[a]{Michele Mossa}
@@ -50,7 +51,7 @@
 \affiliation[c]{organization={Agenzia Spaziale Italiana (ASI), Italian Space Agency},city={Matera},country={Italy}}
 
 \begin{abstract}
-Satellite-derived shorelines are increasingly used to plan coastal defence, but part of their apparent change can come from the imagery rather than the coast. We mapped annual shorelines along the mainland coast of Apulia and the Ionian coast of Basilicata (776.7\,km, 7,316 transects at 100\,m) from Landsat (1990--2009) and Sentinel-2 (2016--2024) composites, and quantified three sources of such artefacts. (i)~Against 350 waterline points digitised blind on 20\,cm orthophotos, an edge-guided Otsu threshold on NDWI (Canny--Otsu) was more accurate on sandy coast than U-Net and DeepLabV3+ networks trained on NDWI-derived labels (Landsat mean absolute error 16.2 against 21.9 and 26.3\,m), whereas label agreement ranked them differently. Sentinel-2 reduced the sandy-coast error to 6.3\,m. (ii)~A Landsat record crossing the TM/ETM+ to OLI change classed 29.8\% of transects as significantly accreting, against 1.5\% (Landsat 5/7) and 4.7\% (Sentinel-2) in sensor-consistent series: composite OLI shorelines lay a median 12\,m seaward of TM/ETM+ ones, which alone implies $+0.4$\,\myr. (iii)~Year-to-year changes of the adaptive threshold shifted whole sectors, an error the per-transect confidence interval cannot see. Counting only trends that are significant and keep their sign under seven threshold variants, 8.2\% of usable transects (49\,km) eroded over 2016--2024 and 4.4\% (26\,km) accreted, against a background of about 2\% on rocky coast. Erosion concentrates on sandy coast: Ionian Basilicata ($-1.98$\,\myr with the main method, $-0.91$\,\myr as the median across variants), the Fortore mouth and the Salento Adriatic beaches. We recommend sensor-consistent series, independent accuracy tests by coast type, and threshold-sensitivity bands for engineering use.
+Part of the shoreline change mapped from satellites can come from the imagery and the extraction method rather than the coast. We present COAST, an evaluate-then-select framework: shorelines are extracted with both an unsupervised threshold and supervised networks, scored blind against independent waterline checkpoints by coast type, and the method is selected with a rule fixed before testing. We applied it to the mainland coast of Apulia and the Ionian coast of Basilicata (777\,km, 7,316 transects) with Landsat (1990--2009) and Sentinel-2 (2016--2024) composites. (i)~Against 350 waterline points digitised on 20\,cm orthophotos, an edge-guided Otsu threshold on NDWI (Canny--Otsu) was more accurate on sandy coast than U-Net and DeepLabV3+ networks trained on NDWI-derived labels (Landsat mean absolute error 16.2 against 21.9 and 26.3\,m) and tied with U-Net on rocky coast, so the rule selected Canny--Otsu everywhere; label agreement ranked the methods differently. Sentinel-2 reduced the sandy-coast error to 6.3\,m. (ii)~A Landsat record crossing the TM/ETM+ to OLI change classed 29.8\% of transects as significantly accreting, against 1.5\% (Landsat 5/7) and 4.7\% (Sentinel-2) in sensor-consistent series. (iii)~Year-to-year changes of the adaptive threshold shifted whole sectors, an error invisible to per-transect confidence intervals. Counting only trends that keep their sign under seven threshold variants, 8.2\% of usable transects (49\,km) eroded over 2016--2024 and 4.4\% (26\,km) accreted, against about 2\% on rocky coast. Erosion concentrates on sandy coast: Ionian Basilicata ($-0.91$\,\myr median across variants), the Fortore mouth and the Salento Adriatic beaches. We recommend evaluate-then-select method choice, sensor-consistent series and threshold-sensitivity bands for engineering use.
 \end{abstract}
 
 \begin{keyword}
@@ -65,7 +66,7 @@ Shoreline change \sep Satellite-derived shorelines \sep Sentinel-2 \sep Landsat 
 
 Erosion affects a large share of the sandy coasts of the world \citep{luijendijk2018,mentaschi2018} and is a long-standing problem on the low Mediterranean coasts of southern Italy, where reduced river sediment supply, urbanisation of the back coast and piecemeal defence works interact \citep{pranzini2015}. Coastal engineers in charge of such coasts need rates of shoreline change that are spatially continuous, repeatable and accompanied by an honest statement of their uncertainty, because those rates decide where nourishment, breakwaters or managed retreat are justified.
 
-Open satellite archives now make such rates possible at regional scale. Landsat imagery reaches back to the 1980s at 30\,m and Sentinel-2 adds 10\,m imagery from 2015, and cloud platforms such as Google Earth Engine \citep{gorelick2017} remove most of the processing burden. CoastSat and CoastSeg extract shorelines from every clear image \citep{vos2019coastsat,fitzpatrick2024}, Digital Earth Australia Coastlines maps a continent from annual composites contoured at sub-pixel precision \citep{bishoptaylor2021}, and national frameworks stress consistent processing across missions \citep{hung2026natshore}. Satellite monitoring is expected to become operational and to be coupled with forecast models \citep{vitousek2023}. In the central Mediterranean such shorelines have been validated on microtidal Sicilian beaches \citep{caldareri2024,caldareri2025}, used to assess erosion at Ugento in Apulia \citep{zachopoulos2025} and to reconstruct and forecast the retreat of the Ionian coast of Basilicata \citep{colonna2026}. In parallel, convolutional networks are promoted for land--water segmentation \citep{seale2022}; a recent study in Malaysia combined U-Net and DeepLabV3+ with the Digital Shoreline Analysis System (DSAS) and found U-Net more precise at the boundary than thresholding \citep{khurram2025}.
+Open satellite archives now make such rates possible at regional scale. Landsat imagery reaches back to the 1980s at 30\,m and Sentinel-2 adds 10\,m imagery from 2015, and cloud platforms such as Google Earth Engine \citep{gorelick2017} remove most of the processing burden. CoastSat and CoastSeg extract shorelines from every clear image \citep{vos2019coastsat,fitzpatrick2024}, Digital Earth Australia Coastlines maps a continent from annual composites contoured at sub-pixel precision \citep{bishoptaylor2021}, and national frameworks stress consistent processing across missions \citep{hung2026natshore}. Satellite monitoring is expected to become operational and to be coupled with forecast models \citep{vitousek2023}. In the central Mediterranean such shorelines have been validated on microtidal Sicilian beaches \citep{caldareri2024,caldareri2025}, used to assess erosion at Ugento in Apulia \citep{zachopoulos2025} and to reconstruct and forecast the retreat of the Ionian coast of Basilicata \citep{colonna2026}. In parallel, convolutional networks are promoted for land--water segmentation \citep{seale2022}; a recent study in Malaysia combined U-Net and DeepLabV3+ with the Digital Shoreline Analysis System (DSAS) and found U-Net more precise than thresholding when both were scored against NDWI-derived labels corrected on the same imagery \citep{khurram2025}.
 
 Three issues limit how far such rates can be trusted for engineering decisions.
 \begin{enumerate}
@@ -83,7 +84,7 @@ This study addresses these issues on a regional coast of 777\,km: the mainland c
 
 The contributions are:
 \begin{enumerate}
-\item evidence that agreement with image-derived labels and errors against an independent waterline rank extraction methods differently, with a blind, coast-type-stratified test design based on paired bootstrap differences;
+\item COAST, an evaluate-then-select framework for choosing between threshold and network shoreline extraction: both are run, scored blind against independent waterline checkpoints stratified by coast type, and selected with a paired-bootstrap rule fixed in advance; applying it showed that agreement with image-derived labels and errors against an independent waterline rank the methods differently;
 \item a measurement of the offsets between sensor families in the composite pipeline itself, and of the false accretion they create in a record that crosses the TM/ETM+ to OLI change;
 \item a quantification of the error that a yearly threshold shares across a sector, a reporting rule that keeps only trends robust to the threshold choice, and sector rates whose confidence interval includes the shared yearly error;
 \item a transect-level assessment of the whole region, made with one method, one parameter set and one uncertainty model.
@@ -173,33 +174,61 @@ Rivers, reservoirs, dams & OpenStreetMap, Overpass API \citep{osm2026} & extract
 \centering
 \begin{tikzpicture}[
   font=\scriptsize,
-  stp/.style={draw, rounded corners=3pt, align=center, text width=2.85cm, minimum height=2.6cm,
-              fill=blue!6, inner sep=4pt, anchor=north,
+  stp/.style={draw, rounded corners=3pt, align=center, text width=2.15cm, minimum height=3.9cm,
+              fill=blue!6, inner sep=3pt, anchor=north,
               execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  br/.style={stp, minimum height=1.85cm},
+  sel/.style={stp, fill=orange!12},
   last/.style={stp, fill=green!8},
-  test/.style={draw, rounded corners=3pt, align=center, text width=7.0cm, fill=orange!12, inner sep=4pt,
+  test/.style={draw, rounded corners=3pt, align=center, text width=6.2cm, fill=orange!12, inner sep=4pt,
                execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
   num/.style={circle, draw, fill=white, font=\scriptsize\bfseries, inner sep=1.5pt, minimum size=0.45cm},
   lab/.style={font=\scriptsize, inner sep=3pt},
   arr/.style={-{Stealth[length=2.2mm]}, thick}]
-% Five steps from left to right, tops aligned; the accuracy test sits a fixed distance below the lowest box.
+% Six steps from left to right, tops aligned. Step 2 has two parallel branches; step 3 (selection) is fed by the
+% checkpoints from below and passes the selected method to step 4.
 \node[stp]  (s1) at (0,0)     {\textbf{Yearly composites}\\[3pt] Landsat 5/7 (30\,m, 1990--2009) and \mbox{Sentinel-2} (10\,m, 2016--2024): one annual median composite per year};
-\node[stp]  (s2) at (3.35,0)  {\textbf{Shoreline per year}\\[3pt] water/land threshold on NDWI, found near the coast (\mbox{Canny--Otsu}, Fig.~\ref{fig:cannyotsu})};
-\node[stp]  (s3) at (6.7,0)   {\textbf{Change rates}\\[3pt] transects every 100\,m; regression rate (LRR) within one satellite family};
-\node[stp]  (s4) at (10.05,0) {\textbf{Robustness check}\\[3pt] redo with 7 thresholds; keep a trend only if its sign never changes};
-\node[last] (s5) at (13.4,0)  {\textbf{Results}\\[3pt] erosion and accretion maps; rates by municipality, sector and coast type};
-\foreach \i in {1,...,5} { \node[num, anchor=south, yshift=2pt] at (s\i.north) {\i}; }
-\foreach \i/\j in {1/2,2/3,3/4,4/5} { \draw[arr] (s\i.east) -- (s\j.west); }
-\path (5.025,0 |- s2.south) ++(0,-1.0) coordinate (tpos); % 1 cm below box 2, centred under boxes 2-3
-\node[test, anchor=north] (t) at (tpos) {\textbf{Accuracy test:} 350 waterline points on aerial photos; \mbox{Canny--Otsu} more accurate than U-Net and DeepLabV3+};
-\draw[arr, dashed] (t.north -| s2.south) -- node[lab, left, align=right]{method\\chosen} (s2.south);
-\draw[arr, dashed] (t.north -| s3.south) -- node[lab, right, align=left]{shoreline\\error ($E_\mathrm{pix}$)} (s3.south);
+\node[br]   (s2a) at (2.75,0) {\textbf{Threshold branch}\\[2pt] \mbox{Canny--Otsu} on NDWI; unsupervised};
+\node[br, anchor=north] (s2b) at ([yshift=-0.2cm]s2a.south) {\textbf{Network branch}\\[2pt] U-Net, DeepLabV3+, supervised};
+\node[sel]  (s3) at (5.5,0)   {\textbf{Select}\\[3pt] paired errors at the checkpoints by coast type; rule fixed in advance; tie: threshold};
+\node[stp]  (s4) at (8.25,0)  {\textbf{Change rates}\\[3pt] selected method, one per series and stretch; transects every 100\,m; LRR within one satellite family};
+\node[stp]  (s5) at (11.0,0)  {\textbf{Robustness check}\\[3pt] redo with 7 thresholds; keep a trend only if its sign never changes};
+\node[last] (s6) at (13.75,0) {\textbf{Results}\\[3pt] erosion and accretion maps; rates by municipality, sector and coast type};
+\node[num, anchor=south, yshift=2pt] at (s1.north) {1};
+\node[num, anchor=south, yshift=2pt] at (s2a.north) {2};
+\node[num, anchor=south, yshift=2pt] at (s3.north) {3};
+\node[num, anchor=south, yshift=2pt] at (s4.north) {4};
+\node[num, anchor=south, yshift=2pt] at (s5.north) {5};
+\node[num, anchor=south, yshift=2pt] at (s6.north) {6};
+\draw[arr] (s1.east |- s2a.east) -- (s2a.west);
+\draw[arr] (s1.east |- s2b.east) -- (s2b.west);
+\draw[arr] (s2a.east) -- (s3.west |- s2a.east);
+\draw[arr] (s2b.east) -- (s3.west |- s2b.east);
+\foreach \i/\j in {3/4,4/5,5/6} { \draw[arr] (s\i.east) -- (s\j.west); }
+\path (6.875,0 |- s2b.south) ++(0,-0.55) coordinate (tpos); % below the network branch, centred under steps 3-4
+\node[test, anchor=north] (t) at (tpos) {\textbf{Checkpoints:} 350 waterline points digitised blind on 2019 orthophotos, by coast type (sandy, rocky, artificial)};
+\draw[arr, dashed] (t.north -| s3.south) -- node[lab, left, align=right]{scores} (s3.south);
+\draw[arr, dashed] (t.north -| s4.south) -- node[lab, right, align=left]{shoreline\\error ($E_\mathrm{pix}$)} (s4.south);
 \end{tikzpicture}
-\caption{Workflow in five steps. Blue: steps that produce the reported shorelines and rates; green: products. Orange: the independent orthophoto test (Section~\ref{sec:accuracy}), which selected Canny--Otsu over the threshold and network alternatives and set the pixel error term $E_\mathrm{pix}$ of Eq.~(\ref{eq:U}). Step~2 is detailed in Fig.~\ref{fig:cannyotsu}. Cloud masking, sensor-consistent series, transect filters and the DSAS statistics are described in this section; coast type comes from the ISPRA 2006 lithology, checked with a Sentinel-2 spectral rule (Section~\ref{sec:coasttype}).}
+\caption{The COAST workflow in six steps. Blue: steps that produce the shorelines and rates; orange: the evaluate-then-select step and the independent orthophoto checkpoints that feed it (Sections~\ref{sec:coast} and~\ref{sec:accuracy}); green: products. Both extraction branches are run on the same composites; the selection rule chose \mbox{Canny--Otsu} on every coast type here, and the checkpoints also set the pixel error term $E_\mathrm{pix}$ of Eq.~(\ref{eq:U}). The threshold branch is detailed in Fig.~\ref{fig:cannyotsu}. Cloud masking, sensor-consistent series, transect filters and the DSAS statistics are described in this section; coast type comes from the ISPRA 2006 lithology, checked with a Sentinel-2 spectral rule (Section~\ref{sec:coasttype}).}
 \label{fig:workflow}
 \end{figure}
 
-Figure~\ref{fig:workflow} summarises the workflow; each step is described below.
+\subsection{The COAST framework}
+\label{sec:coast}
+
+COAST (Canny--Otsu and Artificial-intelligence Shoreline Tracking) is an evaluate-then-select workflow rather than a single extractor (Fig.~\ref{fig:workflow}). For each coast it
+\begin{enumerate}
+\item[(i)] extracts shorelines with both an unsupervised edge-guided threshold (Section~\ref{sec:canny}) and supervised networks (Section~\ref{sec:cnn});
+\item[(ii)] scores both against blind, independent waterline checkpoints stratified by coast type (Section~\ref{sec:accuracy});
+\item[(iii)] selects the method per coast type (or per sector) and sensor with a decision rule fixed before testing: an alternative replaces the threshold only if its error is lower and the 95\% bootstrap confidence interval of the paired difference excludes zero; in a tie the threshold is kept, because it needs no training, no labels and fewer parameters;
+\item[(iv)] applies the selected method unchanged across a sensor-consistent series.
+\end{enumerate}
+Two constraints keep the selection from creating artefacts of its own. A change of method between dates would enter the regression as a step, exactly like a change of sensor (Section~\ref{sec:series}), and different methods on neighbouring stretches would create steps between adjacent transects. COAST therefore uses one method per series and per coastal stretch, and before two methods are combined anywhere their offset is measured at the checkpoints as the paired difference in signed error.
+
+For the network branch to be a credible competitor, COAST trains it on labels independent of the threshold (for example digitised on orthophotos), with several random seeds, and scores it at checkpoints in zones not used for training. The network branch used here is a minimal version: threshold-derived labels, one seed and one model pooled across sectors (Section~\ref{sec:cnn}). On the Apulian and Ionian Basilicata coasts the rule selected Canny--Otsu everywhere (Section~\ref{sec:res_acc}). On other coasts, for example turbid or foam-covered ones, or with independent labels, the same rule may select a network; this has to be tested case by case.
+
+Each step of Fig.~\ref{fig:workflow} is described below.
 
 \subsection{Annual composites}
 \label{sec:composites}
@@ -283,7 +312,7 @@ Checkpoints were placed at equal spacing along the reference coastline: 100 in t
 
 Each candidate water map of 2018 (Canny--Otsu, NDWI--Otsu, U-Net, DeepLabV3+) was sampled every metre along each checkpoint transect. The land--water crossing nearest the click gives the error, positive when the map shoreline lies seaward of the photo waterline. This is the same along-transect measure that DSAS uses. The Sentinel-2 shorelines of 2019 (the photo year) and 2018 were scored in the same way at all 350 checkpoints, on the extracted shoreline lines; on the 2018 Landsat shoreline, line-based and map-based scores agreed within 15\,m at 90\% of checkpoints (median difference 2.3\,m). Landsat composites exist only for the series years, so the Landsat test uses 2018.
 
-We report the mean signed error (bias), the mean (MAE) and median absolute error, and the share of checkpoints within 30\,m (one Landsat pixel), overall and by coast type. Two methods are compared by the paired difference in absolute error at the same checkpoints. Its 95\% confidence interval comes from a percentile bootstrap \citep{efron1993} with 10,000 resamples of checkpoints (seed 20261201). Pairing removes most of the between-checkpoint variance on rocky and artificial coast. Before the test we fixed a decision rule: the network would be used on sandy coast only if its sandy-coast error were significantly lower than that of Canny--Otsu, with the confidence interval of the paired difference excluding zero.
+We report the mean signed error (bias), the mean (MAE) and median absolute error, and the share of checkpoints within 30\,m (one Landsat pixel), overall and by coast type. Two methods are compared by the paired difference in absolute error at the same checkpoints. Its 95\% confidence interval comes from a percentile bootstrap \citep{efron1993} with 10,000 resamples of checkpoints (seed 20261201). Pairing removes most of the between-checkpoint variance on rocky and artificial coast. Before the test we fixed a decision rule: the network would be used on sandy coast only if its sandy-coast error were significantly lower than that of Canny--Otsu, with the confidence interval of the paired difference excluding zero. The COAST rule (Section~\ref{sec:coast}) generalises it to every coast type, sector and alternative method, with a tie going to the threshold. For each pair of methods we also report their offset, the paired difference in signed error, and the number of checkpoints needed to detect a paired difference of 5\,m with 80\% power, $n=\left[(z_{0.975}+z_{0.80})\,s_d/5\,\mathrm{m}\right]^2$, where $s_d$ is the standard deviation of the paired differences.
 
 \subsection{Transects and shoreline positions}
 \label{sec:transects}
@@ -358,7 +387,9 @@ The workflow uses Python~3.11 with earthengine-api~1.7, rasterio~1.4, GeoPandas~
 
 All four methods placed the 2018 Landsat shoreline seaward of the 2019 photo waterline (Fig.~\ref{fig:accuracy}a, Table~\ref{tab:accuracy}). The bias was smallest on sandy coast ($+11.5$\,m for Canny--Otsu) and close to one pixel on rocky coast ($+33.0$\,m). The bias did not depend on which way the coast faces ($R^2\leq0.07$ at Bari), so it is not an image shift. Likely causes are mixed land--water pixels and foam at the foot of rocks, which lower NDWI.
 
-On sandy coast, Canny--Otsu was the most accurate Landsat method. Its MAE was 16.2\,m, against 21.9\,m for U-Net and 26.3\,m for DeepLabV3+, and 86\% of its checkpoints lay within 30\,m, against 72\% and 59\%. The paired difference in absolute error was $-5.7$\,m against U-Net (95\% CI $-7.9$ to $-3.6$), $-10.2$\,m against DeepLabV3+ ($-13.2$ to $-7.3$) and $-4.2$\,m against NDWI--Otsu ($-5.9$ to $-2.6$) (Fig.~\ref{fig:accuracy}b). On rocky coast Canny--Otsu and U-Net did not differ (paired difference $+0.6$\,m, CI $-3.1$ to $+4.2$), and both beat DeepLabV3+ and NDWI--Otsu. On artificial coast, errors were large and variable for every method (MAE 46--54\,m), and the confidence intervals of the network comparisons include zero. Over all 350 checkpoints Canny--Otsu was more accurate than U-Net by 2.4\,m (CI $-4.5$ to $-0.2$). Under the pre-set rule (Section~\ref{sec:accuracy}) the network was therefore not adopted, and Canny--Otsu is used for all sectors, years and sensors. Using one method everywhere also avoids method switches between neighbouring transects and within a series.
+On sandy coast, Canny--Otsu was the most accurate Landsat method. Its MAE was 16.2\,m, against 21.9\,m for U-Net and 26.3\,m for DeepLabV3+, and 86\% of its checkpoints lay within 30\,m, against 72\% and 59\%. The paired difference in absolute error was $-5.7$\,m against U-Net (95\% CI $-7.9$ to $-3.6$), $-10.2$\,m against DeepLabV3+ ($-13.2$ to $-7.3$) and $-4.2$\,m against NDWI--Otsu ($-5.9$ to $-2.6$) (Fig.~\ref{fig:accuracy}b). On rocky coast Canny--Otsu and U-Net did not differ (paired difference $+0.6$\,m, CI $-3.1$ to $+4.2$), and both beat DeepLabV3+ and NDWI--Otsu. On artificial coast, errors were large and variable for every method (MAE 46--54\,m), and the confidence intervals of the network comparisons include zero. Over all 350 checkpoints Canny--Otsu was more accurate than U-Net by 2.4\,m (CI $-4.5$ to $-0.2$). Under the COAST rule (Section~\ref{sec:coast}) Canny--Otsu was therefore selected on every coast type: by clear superiority on sandy coast, and by the tie rule on rocky and artificial coast. It is used for all sectors, years and sensors.
+
+Applied by sector, the rule separated clear winners from ties (Table~S7). Canny--Otsu was clearly more accurate than U-Net only at Foggia (paired difference $-9.2$\,m, CI $-13.1$ to $-5.4$). In the other five sectors the interval included zero, and at Lecce U-Net even had the lower MAE (33.9 against 37.8\,m); there the threshold was kept by the tie rule, not because it was better. Choosing different methods by coast type would also have cost consistency: on sandy coast U-Net shorelines lay 7.0\,m (CI 4.3 to 9.6) seaward of Canny--Otsu ones, about 60\% of the TM/ETM+ to OLI offset (Section~\ref{sec:res_sensor}), a step that would enter any series or stretch where the methods were mixed. With the observed spread of the paired differences, detecting a 5\,m difference between Canny--Otsu and U-Net needs about 56 checkpoints on sandy, 160 on rocky and 280 on artificial coast; the sandy sample (139) meets this, the rocky one (150) nearly does, and the artificial one (57) does not, so the artificial-coast ties are weak evidence.
 
 Scored on the NDWI-derived 2018 labels instead (mean IoU within 300\,m of the coast), U-Net reached 0.957--0.975 and DeepLabV3+ 0.931--0.953, against 0.961--0.985 for Canny--Otsu (Table~\ref{tab:miou}). NDWI--Otsu, the method that made the labels, scored highest or joint highest in four of seven sectors, although it was clearly less accurate than Canny--Otsu at the checkpoints. Label agreement and independent waterline error therefore rank the methods differently.
 
@@ -580,7 +611,7 @@ Coast type separates the regional signal (Fig.~\ref{fig:hotspots}b). Sandy trans
 
 \subsection{Why thresholding beat the networks here}
 
-The result contrasts with \citet{khurram2025}, who found U-Net more precise than thresholding at the boundary. Three factors probably explain the difference in our setting.
+The result contrasts with \citet{khurram2025}, who found U-Net more precise than thresholding. Their training labels and test reference were, however, made by NDWI thresholding with manual correction on the same imagery, the kind of reference that our test shows to be misleading (Table~\ref{tab:miou}), so the two results are not directly comparable and do not show that networks win on other coasts. Three factors probably explain the difference in our setting.
 
 First, the reference matters. Against NDWI-derived labels all methods score $\geq$0.93 mean IoU, and the method that made the labels often scores best (Table~\ref{tab:miou}). Only an independent waterline reveals the systematic seaward bias of every method and how it differs between sandy and rocky coast. This is the more general finding: label agreement is a misleading criterion for choosing a shoreline method.
 
@@ -588,7 +619,7 @@ Second, a network trained on labels made by thresholding can at best learn the t
 
 Third, the comparison is stratified. On rocky coast U-Net equalled Canny--Otsu. Its disadvantage is on sandy coast, where most change happens and where a few metres matter for rates.
 
-The comparison therefore applies to networks trained on threshold-derived labels, with one seed and a standard loss. About four in five checkpoints lie in coast stretches whose 2024 tiles were used for training, which, if anything, favours the networks. Networks may still help where the spectral contrast at the waterline is weak, as on turbid or foam-covered coasts, or with labels digitised from independent high-resolution imagery. The test design used here offers a way to decide this case by case.
+The comparison therefore applies to the minimal network branch of COAST: threshold-derived labels, one seed and a standard loss. About four in five checkpoints lie in coast stretches whose 2024 tiles were used for training, which, if anything, favours the networks. A full network branch would use labels digitised on independent high-resolution imagery, several seeds, and checkpoints in zones not seen in training. Networks may then win where the spectral contrast at the waterline is weak, as on turbid or foam-covered coasts. COAST does not assume either outcome. It decides case by case, and the ties found on rocky coast and in five of six sectors (Table~S7) show that the rule distinguishes a clear winner from a tie rather than always favouring the threshold.
 
 \subsection{Artefacts that look like coastal change}
 
@@ -619,7 +650,7 @@ The near-absence of robust change on the rocky coasts of Bari, Brindisi and Adri
 \begin{enumerate}
 \item[(i)] \textit{Water level.} The tidal term of Eq.~(\ref{eq:U}) uses the full spring range and an assumed foreshore slope of 0.02, and it ignores wave set-up, run-up and surge, which in these microtidal seas can exceed the astronomical tide. Water levels at the acquisition times of the clear scenes, satellite-derived beach slopes \citep{vos2020slopes} and an empirical run-up term \citep{stockdon2006} would make $U$ a calibrated error. The classification itself does not use $U$.
 \item[(ii)] \textit{Validation.} One analyst digitised the waterline; a second analyst on a subset would quantify digitising error. The water level at flight time was not available for the 2019 photos. Ionian Basilicata has no checkpoints, and the Landsat 5/7 shorelines, on which the 1990--2009 results rest, are not validated against independent evidence.
-\item[(iii)] \textit{Networks.} They were trained on threshold-derived labels with one seed and binary cross-entropy, tested on Landsat only, and the checkpoint scores were not split into held-out and training zones.
+\item[(iii)] \textit{Networks.} They were trained on threshold-derived labels with one seed and binary cross-entropy, tested on Landsat only, and the checkpoint scores were not split into held-out and training zones. This is the minimal network branch of COAST (Section~\ref{sec:coast}); the general decision rule was formulated after the sandy-coast rule had been fixed and applied.
 \item[(iv)] \textit{Temporal sampling.} The Landsat dates replicate \citet{khurram2025}; annual Landsat composites would increase the power of the 1990--2009 series, which depends strongly on single dates. The 2016 Sentinel-2 composites rest on few clear views, and the Taranto accretion rate depends partly on them.
 \item[(v)] \textit{Contouring.} The shoreline follows pixel edges. Contouring the NDWI field at the threshold, as CoastSat and DEA Coastlines do \citep{vos2019coastsat,bishoptaylor2021}, would give sub-pixel lines and probably smaller pixel errors.
 \item[(vi)] \textit{Coast type.} The ISPRA lithology describes the coast of 2006, so stretches armoured or nourished since then may carry an outdated class.
@@ -633,16 +664,16 @@ The near-absence of robust change on the rocky coasts of Bari, Brindisi and Adri
 
 We assessed shoreline change along 777\,km of the Apulian and Ionian Basilicata coasts with open imagery and open code, and quantified how much of an apparent rate can come from the imagery rather than the coast.
 \begin{enumerate}
-\item Against 350 blind orthophoto waterline points, an edge-guided Otsu threshold on NDWI was more accurate than U-Net and DeepLabV3+ networks trained on NDWI-derived labels on sandy coast (Landsat MAE 16.2 vs 21.9 and 26.3\,m) and equal to U-Net on rocky coast. Agreement with image-derived labels did not reveal this. Sentinel-2 composites reduced the sandy-coast error to 6.3\,m and the overall error from 29.3 to 12.3\,m.
+\item The COAST evaluate-then-select rule chose an edge-guided Otsu threshold on NDWI on every coast type. Against 350 blind orthophoto waterline points it was more accurate than U-Net and DeepLabV3+ networks trained on NDWI-derived labels on sandy coast (Landsat MAE 16.2 vs 21.9 and 26.3\,m) and tied with U-Net on rocky coast. Agreement with image-derived labels did not reveal this. Sentinel-2 composites reduced the sandy-coast error to 6.3\,m and the overall error from 29.3 to 12.3\,m.
 \item A Landsat record that crosses the TM/ETM+ to OLI change produced significant accretion on 29.8\% of transects, against 1.5\% (Landsat 5/7) and 4.7\% (Sentinel-2) within sensor-consistent series, because composite OLI shorelines lie about 12\,m seaward of TM/ETM+ ones. The sign of such offsets depends on the extraction pipeline, so rates must be computed within one sensor family or after offset correction with the production pipeline.
 \item Year-to-year changes of an adaptive threshold shift whole sectors and are invisible to the per-transect confidence interval. The sign of significant trends was robust for about 93\% of transects; their size varied by up to a factor of four on sandy coast.
 \item Robust erosion affected 8.2\% of usable transects (49\,km) in 2016--2024, against a background of about 2\% on rocky coast, mostly on sandy beaches: Ionian Basilicata ($-0.5$ to $-2.0$\,\myr, median across variants $-0.9$\,\myr), the Fortore mouth and the Salento Adriatic beaches. Bernalda, Policoro and Serracapriola eroded in both observed windows. The western Gulf of Taranto accreted.
 \end{enumerate}
-For engineering use we recommend that satellite shoreline-change studies (a)~report rates within sensor-consistent series, (b)~validate shorelines against independent evidence, stratified by coast type, and (c)~report the sign of change only where it is robust to the extraction settings, and its size as a sensitivity band with a central value.
+For engineering use we recommend that satellite shoreline-change studies (a)~report rates within sensor-consistent series, (b)~choose the extraction method by evaluate-then-select: candidate methods scored blind against independent waterline evidence, stratified by coast type, with a decision rule fixed in advance and one method per series and stretch, and (c)~report the sign of change only where it is robust to the extraction settings, and its size as a sensitivity band with a central value.
 
 {\small
 \section*{Data and code availability}
-Code (including the Google Earth Engine scripts and the open Python DSAS implementation), configuration files, the checkpoint clicks, shorelines, transect tables and the KML change maps are available to the editor and reviewers on request and will be deposited in a public repository with a DOI on acceptance. Imagery is not redistributed and can be retrieved from the product identifiers in Table~\ref{tab:data}.
+The code, configuration files and results of this study are available at \url{https://github.com/faizamaqsood782-ship-it/apulia-basilicata-shoreline-change}. The repository contains the Google Earth Engine scripts that build the annual composites, the shoreline extraction, the open Python implementation of the DSAS statistics, the network training and evaluation scripts, the method-selection test, the 350 checkpoints with the digitised waterline, the annual shorelines, the transects and rate tables of every series, the robust-trend classes, the KML change maps, and the data behind every figure and table of the paper and the Supplementary Material. The annual composites are not included because of their size; they can be rebuilt with the scripts from the product identifiers in Table~\ref{tab:data}. The 2019 orthophotos used for the checkpoints (AGEA, Regione Puglia) are not redistributed.
 
 \section*{CRediT authorship contribution statement}
 \textbf{Faiza Hasin:} Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Validation, Visualization, Writing -- original draft. \textbf{Michele Mossa:} Conceptualization, Methodology, Supervision, Project administration, Funding acquisition, Writing -- review \& editing. \textbf{Mario Alessandro Bochicchio:} Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Validation, Visualization, Supervision, Writing -- review \& editing. \textbf{Francesco Nirchio:} Resources, Methodology, Data curation, Validation, Visualization, Writing -- review \& editing.

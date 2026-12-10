@@ -316,6 +316,33 @@ Municipality & $n$ & LRR & Ero. & Acc. & $n$ & LRR & Ero. & Acc.\\
 \end{longtable}
 \endgroup
 
+\begin{table}[!htbp]
+\centering
+\caption{The COAST selection rule applied by coast type and by sector (Landsat 2018 water maps, paired checkpoints). $n$: checkpoints where both methods cross the transect. $\Delta$: mean paired difference in absolute error, Canny--Otsu minus U-Net, with its 95\% bootstrap interval (negative: Canny--Otsu closer to the photo). Rule: an alternative replaces the threshold only if its interval lies entirely above zero; a tie keeps the threshold. DL: verdict for DeepLabV3+ by the same rule. Offset: mean paired difference in signed error, U-Net minus Canny--Otsu (positive: U-Net shoreline further seaward), the step a switch of method would introduce. $n_{5}$: checkpoints needed to detect a 5\,m paired difference with 80\% power. Thr.: threshold better; tie: interval includes zero.}
+\label{tab:S7}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrlrlr}
+\toprule
+ & & \multicolumn{2}{c}{MAE (m)} & & \multicolumn{2}{c}{Verdict} & & \\
+\cmidrule(lr){3-4}\cmidrule(lr){6-7}
+Stratum & $n$ & Canny--Otsu & U-Net & $\Delta$ (m) [95\% CI] & U-Net & DL & Offset (m) [95\% CI] & $n_{5}$\\
+\midrule
+Sandy & 139 & 16.2 & 21.9 & $-5.7$ [$-7.9$, $-3.6$] & thr. & thr. & $+7.0$ [$+4.3$, $+9.6$] & 56\\
+Rocky & 150 & 35.0 & 34.4 & $+0.6$ [$-3.1$, $+4.2$] & tie & thr. & $-2.6$ [$-7.1$, $+2.4$] & 159\\
+Artificial & 57 & 46.7 & 48.6 & $-1.9$ [$-10.2$, $+5.5$] & tie & tie & $+3.3$ [$-10.3$, $+14.9$] & 281\\
+All & 346 & 29.3 & 31.7 & $-2.4$ [$-4.5$, $-0.2$] & thr. & thr. & $+2.3$ [$-0.9$, $+5.4$] & 139\\
+\midrule
+Foggia & 49 & 14.7 & 23.9 & $-9.2$ [$-13.1$, $-5.4$] & thr. & thr. & $+9.1$ [$+2.9$, $+14.7$] & 60\\
+BAT & 50 & 22.8 & 24.6 & $-1.7$ [$-5.6$, $+2.6$] & tie & tie & $+6.0$ [$+1.0$, $+11.1$] & 69\\
+Bari & 99 & 36.3 & 37.3 & $-1.0$ [$-5.1$, $+3.1$] & tie & thr. & $+0.5$ [$-4.1$, $+5.3$] & 136\\
+Brindisi & 49 & 29.8 & 34.0 & $-4.3$ [$-9.2$, $+0.6$] & tie & thr. & $-3.4$ [$-17.2$, $+5.7$] & 96\\
+Lecce & 50 & 37.8 & 33.9 & $+4.0$ [$-5.6$, $+12.5$] & tie & tie & $-2.5$ [$-13.4$, $+10.5$] & 346\\
+Taranto & 49 & 27.2 & 30.9 & $-3.6$ [$-9.4$, $+1.2$] & tie & thr. & $+5.6$ [$-0.3$, $+12.3$] & 113\\
+\bottomrule
+\end{tabular}
+\end{table}
+
 
 \clearpage
 \begin{figure}[!htbp]

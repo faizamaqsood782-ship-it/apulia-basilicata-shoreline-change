@@ -1,4 +1,4 @@
-# COAST: A Hybrid Approach to Shoreline Extraction and Long-Term Change Assessment on Microtidal Coasts in Southern Italy
+# COAST: an evaluate-then-select framework for threshold and deep-learning shoreline extraction, applied to the microtidal coasts of Apulia and Basilicata (1990–2024)
 
 Faiza Hasin, Michele Mossa, Mario Alessandro Bochicchio, Francesco Nirchio
 
@@ -6,6 +6,17 @@ Code, data and results of the paper and its Supplementary Material. The study ma
 777 km of the mainland coast of Apulia and the Ionian coast of Basilicata (Italy), on 7,316 transects at
 100 m, and measures how much of the apparent shoreline change comes from the imagery and the method rather
 than from the coast.
+
+COAST (Canny–Otsu and Artificial-intelligence Shoreline Tracking) is an evaluate-then-select workflow:
+
+1. extract shorelines with both an unsupervised edge-guided threshold and supervised networks;
+2. score both blind against independent waterline checkpoints, stratified by coast type;
+3. select the method per coast type (or sector) with a rule fixed in advance: an alternative replaces the
+   threshold only if the 95% bootstrap interval of the paired error difference shows it is better; a tie
+   keeps the threshold;
+4. apply the selected method unchanged across a sensor-consistent series, one method per series and stretch.
+
+On these coasts the rule selected Canny–Otsu everywhere.
 
 | Series | Imagery | Shorelines | Use |
 |---|---|---|---|
@@ -47,7 +58,8 @@ outputs/models/         training histories of the pooled U-Net and DeepLabV3+
 outputs/engine/         per-image MNDWI shoreline positions and sensor offsets (Ionian Basilicata)
 outputs/coast_type/     coast type of every transect
 outputs/regional/       rates by sector, municipality and region; threshold sensitivity
-outputs/review/         sensor-offset, shared-error, leave-one-date-out and supplementary-table data
+outputs/review/         method selection by coast type and sector, sensor offsets, shared error,
+                        leave-one-date-out tests and supplementary-table data
 outputs/maps/           erosion/accretion lines as KML for Google Earth
 outputs/paper/          the figures of the paper and Supplementary, the tables behind them, and
                         paper_numbers.txt (every number quoted in the text)
@@ -69,7 +81,7 @@ for several sectors in turn.
 | 4. Shorelines | `extract_shorelines.py` (Canny–Otsu), `shoreline_uncertainty.py` |
 | 5. Transects and rates | `prepare_dsas_inputs.py`, `transect_analysis.py`, `rates_on_dsas_transects.py`, `dsas_rates_from_project.py` |
 | 6. Coast type | `coast_type.py` |
-| 7. Accuracy test | `prepare_shoreline_checkpoints.py`, `shoreline_checkpoint_app.py`, `score_checkpoints.py`, `summarise_checkpoints.py` |
+| 7. Accuracy test and method selection | `prepare_shoreline_checkpoints.py`, `shoreline_checkpoint_app.py`, `score_checkpoints.py`, `summarise_checkpoints.py`, `method_selection.py` |
 | 8. Networks | `prepare_draft_labels.py`, `prepare_review_chips.py`, `label_review_app.py`, `apply_label_decisions.py`, `tiling.py`, `train_segmentation.py`, `predict_water_maps.py`, `evaluate_segmentation.py`, `segmentation_eval.py` |
 | 9. Sensor offsets | `shoreline_engine.py`, `engine_transects.py`, `review_analyses.py` |
 | 10. Threshold robustness | `check_local_threshold.py`, `summarise_threshold_check.py`, `review_s2_leave_one_out.py`, `leave_one_date_out.py` |
